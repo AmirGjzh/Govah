@@ -1,0 +1,232 @@
+{
+  "total": 174,
+  "by_professor": {
+    "آرمين سليمي بدر": {
+      "total": 6,
+      "by_source": {
+        "ostadio": 6
+      }
+    },
+    "احمدعلی آبین": {
+      "total": 2,
+      "by_source": {
+        "ostadio": 2
+      }
+    },
+    "اسلام ناظمی": {
+      "total": 3,
+      "by_source": {
+        "ostadio": 2,
+        "telegram": 1
+      }
+    },
+    "الهام چشمی خانی خانقاه": {
+      "total": 3,
+      "by_source": {
+        "telegram": 3
+      }
+    },
+    "حامد ملک": {
+      "total": 6,
+      "by_source": {
+        "ostadio": 6
+      }
+    },
+    "حسن حقیقی": {
+      "total": 7,
+      "by_source": {
+        "ostadio": 6,
+        "telegram": 1
+      }
+    },
+    "حمیدرضا مهدیانی": {
+      "total": 10,
+      "by_source": {
+        "ostadio": 5,
+        "telegram": 5
+      }
+    },
+    "دارا رحمتی": {
+      "total": 3,
+      "by_source": {
+        "telegram": 3
+      }
+    },
+    "راضیه سالاری فرد": {
+      "total": 2,
+      "by_source": {
+        "telegram": 2
+      }
+    },
+    "رامک قوامی زاده میبدی": {
+      "total": 9,
+      "by_source": {
+        "ostadio": 4,
+        "telegram": 5
+      }
+    },
+    "سید حسین عطارزاده نیاکی": {
+      "total": 7,
+      "by_source": {
+        "ostadio": 6,
+        "telegram": 1
+      }
+    },
+    "سید محمد حسینی": {
+      "total": 1,
+      "by_source": {
+        "telegram": 1
+      }
+    },
+    "صادق علی اکبری": {
+      "total": 14,
+      "by_source": {
+        "ostadio": 10,
+        "telegram": 4
+      }
+    },
+    "علی جهانیان": {
+      "total": 7,
+      "by_source": {
+        "ostadio": 7
+      }
+    },
+    "علی ذاکرالحسینی": {
+      "total": 2,
+      "by_source": {
+        "ostadio": 2
+      }
+    },
+    "علیرضا شاملی سندی": {
+      "total": 3,
+      "by_source": {
+        "ostadio": 3
+      }
+    },
+    "علیرضا طالب پور": {
+      "total": 2,
+      "by_source": {
+        "ostadio": 1,
+        "telegram": 1
+      }
+    },
+    "فرشاد صفایی سمنانی": {
+      "total": 8,
+      "by_source": {
+        "ostadio": 7,
+        "telegram": 1
+      }
+    },
+    "فریدون شمس علیئی": {
+      "total": 2,
+      "by_source": {
+        "ostadio": 2
+      }
+    },
+    "قاسم جابری پور": {
+      "total": 3,
+      "by_source": {
+        "ostadio": 3
+      }
+    },
+    "مائده مشرف دهکردی": {
+      "total": 1,
+      "by_source": {
+        "telegram": 1
+      }
+    },
+    "مجتبی وحیدی اصل": {
+      "total": 12,
+      "by_source": {
+        "ostadio": 9,
+        "telegram": 3
+      }
+    },
+    "محبوبه ریاحی مدوار": {
+      "total": 1,
+      "by_source": {
+        "telegram": 1
+      }
+    },
+    "محبوبه صمدی": {
+      "total": 3,
+      "by_source": {
+        "telegram": 3
+      }
+    },
+    "محسن ابراهیمی مقدم": {
+      "total": 3,
+      "by_source": {
+        "ostadio": 3
+      }
+    },
+    "محمود فضلعلی": {
+      "total": 2,
+      "by_source": {
+        "ostadio": 2
+      }
+    },
+    "محمود نشاطی": {
+      "total": 7,
+      "by_source": {
+        "ostadio": 7
+      }
+    },
+    "مقصود عباسپور": {
+      "total": 3,
+      "by_source": {
+        "ostadio": 2,
+        "telegram": 1
+      }
+    },
+    "منیره عبدوس": {
+      "total": 9,
+      "by_source": {
+        "ostadio": 8,
+        "telegram": 1
+      }
+    },
+    "مهران علیدوست نیا": {
+      "total": 1,
+      "by_source": {
+        "telegram": 1
+      }
+    },
+    "مهرنوش شمس فرد": {
+      "total": 4,
+      "by_source": {
+        "ostadio": 4
+      }
+    },
+    "هادی طباطبایی ملاذی": {
+      "total": 1,
+      "by_source": {
+        "ostadio": 1
+      }
+    },
+    "هادی فراهانی": {
+      "total": 10,
+      "by_source": {
+        "ostadio": 10
+      }
+    },
+    "کیوان ناوی": {
+      "total": 11,
+      "by_source": {
+        "ostadio": 10,
+        "telegram": 1
+      }
+    },
+    "یاسر شکفته": {
+      "total": 6,
+      "by_source": {
+        "ostadio": 4,
+        "telegram": 2
+      }
+    }
+  },
+  "sources": {
+    "ostadio": 132,
+    "telegram": 42
+  }
+}

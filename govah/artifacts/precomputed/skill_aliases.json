@@ -1,0 +1,258 @@
+{
+  "python": [
+    "python",
+    "پایتون",
+    "py",
+    "django rest",
+    "flask"
+  ],
+  "java": [
+    "java",
+    "جاوا"
+  ],
+  "javascript": [
+    "javascript",
+    "js",
+    "جاوااسکریپت",
+    "جاوا اسکریپت",
+    "es6"
+  ],
+  "typescript": [
+    "typescript",
+    "ts"
+  ],
+  "c++": [
+    "c++",
+    "cpp",
+    "سی پلاس پلاس",
+    "c/c++"
+  ],
+  "c#": [
+    "c#",
+    "csharp",
+    "سی شارپ"
+  ],
+  "go": [
+    "golang",
+    "go lang",
+    "گولنگ"
+  ],
+  "rust": [
+    "rust"
+  ],
+  "php": [
+    "php",
+    "laravel"
+  ],
+  "sql": [
+    "sql",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "microsoft sql server",
+    "sql server",
+    "oracle",
+    "پایگاه داده"
+  ],
+  "mongodb": [
+    "mongodb",
+    "mongo"
+  ],
+  "redis": [
+    "redis"
+  ],
+  "docker": [
+    "docker",
+    "داکر",
+    "container"
+  ],
+  "kubernetes": [
+    "kubernetes",
+    "k8s",
+    "کوبرنتیز",
+    "کوبرنتیس"
+  ],
+  "git": [
+    "git",
+    "گیت",
+    "github",
+    "gitlab"
+  ],
+  "linux": [
+    "linux",
+    "لینوکس",
+    "bash",
+    "shell"
+  ],
+  "react": [
+    "react",
+    "reactjs",
+    "ریکت",
+    "next.js",
+    "nextjs"
+  ],
+  "vue": [
+    "vue",
+    "vuejs",
+    "nuxt"
+  ],
+  "angular": [
+    "angular"
+  ],
+  "nodejs": [
+    "node",
+    "nodejs",
+    "node.js",
+    "express"
+  ],
+  "django": [
+    "django"
+  ],
+  "fastapi": [
+    "fastapi",
+    "fast api"
+  ],
+  "spring": [
+    "spring",
+    "spring boot",
+    "springboot"
+  ],
+  ".net": [
+    ".net",
+    ".net core",
+    "dotnet",
+    "asp.net",
+    "aspnet"
+  ],
+  "machine_learning": [
+    "machine learning",
+    "ml",
+    "یادگیری ماشین",
+    "ماشین لرنینگ",
+    "deep learning",
+    "یادگیری عمیق",
+    "pytorch",
+    "tensorflow",
+    "scikit",
+    "sklearn"
+  ],
+  "nlp": [
+    "nlp",
+    "پردازش زبان",
+    "natural language",
+    "transformers",
+    "llm"
+  ],
+  "computer_vision": [
+    "computer vision",
+    "opencv",
+    "بینایی ماشین",
+    "بینایی کامپیوتر"
+  ],
+  "data_science": [
+    "data science",
+    "علم داده",
+    "دیتاساینس",
+    "data analysis",
+    "pandas",
+    "numpy",
+    "power bi",
+    "tableau"
+  ],
+  "algorithms": [
+    "algorithms",
+    "الگوریتم",
+    "ساختمان داده",
+    "data structures"
+  ],
+  "networks": [
+    "networking",
+    "شبکه",
+    "network",
+    "ccna",
+    "tcp/ip"
+  ],
+  "security": [
+    "security",
+    "امنیت",
+    "cyber",
+    "pentest",
+    "owasp",
+    "appsec"
+  ],
+  "devops": [
+    "devops",
+    "ci/cd",
+    "jenkins",
+    "gitlab ci",
+    "terraform",
+    "ansible",
+    "site reliability"
+  ],
+  "cloud": [
+    "aws",
+    "azure",
+    "gcp",
+    "cloud",
+    "ابر"
+  ],
+  "kafka": [
+    "kafka",
+    "apache kafka"
+  ],
+  "android": [
+    "android",
+    "اندروید",
+    "kotlin"
+  ],
+  "ios": [
+    "ios",
+    "swift"
+  ],
+  "flutter": [
+    "flutter",
+    "فلاتر",
+    "dart"
+  ],
+  "ui_ux": [
+    "ui/ux",
+    "ui ux",
+    "figma",
+    "adobe xd",
+    "طراحی رابط",
+    "user experience"
+  ],
+  "matlab": [
+    "matlab",
+    "متلب"
+  ],
+  "elasticsearch": [
+    "elasticsearch",
+    "elastic"
+  ],
+  "graphql": [
+    "graphql"
+  ],
+  "microservices": [
+    "microservices",
+    "microservice",
+    "میکروسرویس"
+  ],
+  "rabbitmq": [
+    "rabbitmq",
+    "amqp"
+  ],
+  "spark": [
+    "spark",
+    "apache spark",
+    "pyspark"
+  ],
+  "hadoop": [
+    "hadoop"
+  ],
+  "selenium": [
+    "selenium",
+    "cypress",
+    "playwright"
+  ]
+}

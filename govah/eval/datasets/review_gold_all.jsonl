@@ -1,0 +1,85 @@
+{"id": "g1_0", "text": "نمره دهی خیلی سخت بود و میانترم نمره پایین داد", "aspects": ["grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g1"}
+{"id": "g1_1", "text": "توصیه نمیکنم این استاد رو", "aspects": ["recommendation"], "polarity": "negative", "label_source": "gold", "parent_id": "g1"}
+{"id": "g2_0", "text": "نحوه تدریس عالی و جزوه مفیدی دارن", "aspects": ["teaching_quality", "materials"], "polarity": "positive", "label_source": "gold", "parent_id": "g2"}
+{"id": "g2_1", "text": "اخلاقشون هم خیلی خوبه", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g2"}
+{"id": "g3_0", "text": "روی حضور غیاب حساسن و غیبت زیاد نمره کم میکنه", "aspects": ["attendance", "grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g3"}
+{"id": "g3_1", "text": "امتحان ها هم سنگین بود", "aspects": ["exams", "difficulty"], "polarity": "negative", "label_source": "gold", "parent_id": "g3"}
+{"id": "g4_0", "text": "پروژه های ترم خیلی زمان بر بود", "aspects": ["projects", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g4"}
+{"id": "g4_1", "text": "ولی تدریس مسلط و روان بود", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g4"}
+{"id": "g5_0", "text": "درس نظریه زبان‌ها و ماشین‌ها رو باهاشون داشتم", "aspects": ["other"], "polarity": "neutral", "label_source": "gold", "parent_id": "g5"}
+{"id": "g5_1", "text": "کلاس خشک نبود", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g5"}
+{"id": "g6_0", "text": "میانترم ۱۰ نمره و پایانترم ۱۲ نمره بود", "aspects": ["assessment_contract"], "polarity": "neutral", "label_source": "gold", "parent_id": "g6"}
+{"id": "g6_1", "text": "بارم بندی شفاف بود ولی حجم کار بالا", "aspects": ["assessment_contract", "workload"], "polarity": "mixed", "label_source": "gold", "parent_id": "g6"}
+{"id": "g7_0", "text": "پیشنهاد میکنم باهاشون برنامه سازی پیشرفته بردارید", "aspects": ["recommendation"], "polarity": "positive", "label_source": "gold", "parent_id": "g7"}
+{"id": "g7_1", "text": "تدریس مفهومی و منظم", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g7"}
+{"id": "g8_0", "text": "حضور غیاب نمیکنه", "aspects": ["attendance"], "polarity": "positive", "label_source": "gold", "parent_id": "g8"}
+{"id": "g8_1", "text": "با اسلاید درس میده", "aspects": ["materials", "teaching_quality"], "polarity": "neutral", "label_source": "gold", "parent_id": "g8"}
+{"id": "g8_2", "text": "امتحان در سطح اسلایداس", "aspects": ["exams"], "polarity": "neutral", "label_source": "gold", "parent_id": "g8"}
+{"id": "g8_3", "text": "خوش اخلاق و خوش برخورد و با سواد", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g8"}
+{"id": "g8_4", "text": "پروژه نیمه سنگین", "aspects": ["projects", "workload"], "polarity": "mixed", "label_source": "gold", "parent_id": "g8"}
+{"id": "g9_0", "text": "بسیار هم بد تدریس میکنند", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g9"}
+{"id": "g10_0", "text": "به محتوای درس تسلط ندارن و خیلی اوقات تدریسشون مفهوم نیست", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g10"}
+{"id": "g10_1", "text": "دربرابر سوالهای دانشجوها هم خیلی حوصله جواب دادن ندارن", "aspects": ["behavior", "teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g10"}
+{"id": "g11_0", "text": "هرگز هرگز و به هیچ عنوان سعی کنید سمت درس های ایشون نرید", "aspects": ["recommendation"], "polarity": "negative", "label_source": "gold", "parent_id": "g11"}
+{"id": "g11_1", "text": "مگر اینکه بتونید کل ترم خودتون رو وقف تمرین ها، پروژه و امتحانات این استاد بکنید", "aspects": ["projects", "exams", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g11"}
+{"id": "g12_0", "text": "امتحان پایانترمش خیلی سخت و تقریبا همش حفظی بود", "aspects": ["exams", "difficulty"], "polarity": "negative", "label_source": "gold", "parent_id": "g12"}
+{"id": "g12_1", "text": "حجم کتابش خیلی زیاد بود", "aspects": ["materials", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g12"}
+{"id": "g13_0", "text": "به نظرم تدریس استاد خیلی خوب هست", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g13"}
+{"id": "g13_1", "text": "ارفاق هم خیلی نمیکنند", "aspects": ["grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g13"}
+{"id": "g14_0", "text": "تدریسشون بسیار عالیست", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g14"}
+{"id": "g14_1", "text": "با وجود سختی امتحانشون بسیار منطقی نمره میدهند", "aspects": ["exams", "grading", "difficulty"], "polarity": "mixed", "label_source": "gold", "parent_id": "g14"}
+{"id": "g15_0", "text": "به نظرم استاد باسواد و محترمی هستن", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g15"}
+{"id": "g15_1", "text": "خیلی هم خوب درس میدن", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g15"}
+{"id": "g15_2", "text": "تی‌ای ها و پروژه چندان جالب نبود متاسفانه", "aspects": ["projects"], "polarity": "negative", "label_source": "gold", "parent_id": "g15"}
+{"id": "g16_0", "text": "استاد مهربان و خوش اخلاقی هستن", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g16"}
+{"id": "g16_1", "text": "فوق العاده بد تدریس می کنن", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g16"}
+{"id": "g16_2", "text": "امتحاناتشون بسیار مشکل و در نمره دادن هم چیزی در حد فاجعه هستن", "aspects": ["exams", "grading", "difficulty"], "polarity": "negative", "label_source": "gold", "parent_id": "g16"}
+{"id": "g17_0", "text": "خوش اخلاقه و تدریسش جالبه", "aspects": ["behavior", "teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g17"}
+{"id": "g17_1", "text": "ولی واقعا بد نمره میده و خودش به درس تسلط نداره", "aspects": ["grading", "teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g17"}
+{"id": "g18_0", "text": "این درس بی‌نهایت بی‌برنامه بود و کلا وقت تلفی بود", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g18"}
+{"id": "g18_1", "text": "البته سنگین هم نبود و پاس کردنش راحت بود", "aspects": ["difficulty"], "polarity": "positive", "label_source": "gold", "parent_id": "g18"}
+{"id": "g19_0", "text": "شیوه تدریس ایشون از روی اسلاید های خودشون بوده", "aspects": ["teaching_quality", "materials"], "polarity": "neutral", "label_source": "gold", "parent_id": "g19"}
+{"id": "g19_1", "text": "کلا خوب تدریس می کنن ممکنه برای بعضی ها خشک باشه", "aspects": ["teaching_quality"], "polarity": "mixed", "label_source": "gold", "parent_id": "g19"}
+{"id": "g20_0", "text": "استاد خیلی خوب سعی میکرد مطالب رو تدریس کنه", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g20"}
+{"id": "g20_1", "text": "نظم عجیبی سرکلاس بود", "aspects": ["behavior", "teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g20"}
+{"id": "g21_0", "text": "استاد سر کلاس حضور غیاب نمیکنن", "aspects": ["attendance"], "polarity": "positive", "label_source": "gold", "parent_id": "g21"}
+{"id": "g21_1", "text": "نحوه تدریس خیلی خوبه و اگر گوش بدید به راحتی متوجه میشید", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g21"}
+{"id": "g22_0", "text": "نمره دهی افتضاح بود و اعتراض قبول نمیکردن", "aspects": ["grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g22"}
+{"id": "g22_1", "text": "تدریس هم خسته کننده بود", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g22"}
+{"id": "g22_2", "text": "توصیه نمیکنم", "aspects": ["recommendation"], "polarity": "negative", "label_source": "gold", "parent_id": "g22"}
+{"id": "g23_0", "text": "نحوه تدریسشون عالی و فن بیان خوبی دارن", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g23"}
+{"id": "g23_1", "text": "کلاس مفیدی بود", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g23"}
+{"id": "g24_0", "text": "منبع درس کتاب موریس مانو بود و جزوه سر کلاس میگفتن بنویسید", "aspects": ["materials"], "polarity": "neutral", "label_source": "gold", "parent_id": "g24"}
+{"id": "g24_1", "text": "بارم میانترم ۸ نمره و پروژه ۴ نمره", "aspects": ["assessment_contract", "projects"], "polarity": "neutral", "label_source": "gold", "parent_id": "g24"}
+{"id": "g25_0", "text": "تکالیف هفتگی زیاد بود و حجم کار واقعا بالا", "aspects": ["projects", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g25"}
+{"id": "g25_1", "text": "ولی نمره دهی منصفانه و ارفاق داشتند", "aspects": ["grading"], "polarity": "positive", "label_source": "gold", "parent_id": "g25"}
+{"id": "g26_0", "text": "کوئیزهای سر کلاس سخت بود", "aspects": ["exams", "difficulty"], "polarity": "negative", "label_source": "gold", "parent_id": "g26"}
+{"id": "g26_1", "text": "ولی نمونه سوال امتحان پایانترم مفید بود", "aspects": ["exams", "materials"], "polarity": "positive", "label_source": "gold", "parent_id": "g26"}
+{"id": "g27_0", "text": "برخورد استاد با دانشجو محترمانه است و تبعیض قائل نمیشه", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g27"}
+{"id": "g27_1", "text": "پیشنهاد میکنم بردارید", "aspects": ["recommendation"], "polarity": "positive", "label_source": "gold", "parent_id": "g27"}
+{"id": "g28_0", "text": "آزمایشگاه خیلی زمان بر و سنگین بود", "aspects": ["projects", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g28"}
+{"id": "g28_1", "text": "تمرینات هم هر هفته باید تحویل میدادیم", "aspects": ["projects", "workload"], "polarity": "negative", "label_source": "gold", "parent_id": "g28"}
+{"id": "g29_0", "text": "سطح درس بالا و مفاهیم گنگ بیان میشد", "aspects": ["difficulty", "teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g29"}
+{"id": "g29_1", "text": "اسلایدها هم ناقص بود", "aspects": ["materials"], "polarity": "negative", "label_source": "gold", "parent_id": "g29"}
+{"id": "g30_0", "text": "نمره دهی دست باز بود و میانگین نمره کلاس بالا", "aspects": ["grading"], "polarity": "positive", "label_source": "gold", "parent_id": "g30"}
+{"id": "g30_1", "text": "حضور و غیاب اجباری نبود", "aspects": ["attendance"], "polarity": "positive", "label_source": "gold", "parent_id": "g30"}
+{"id": "g31_0", "text": "سیلابس شفاف نبود و منبع مشخصی معرفی نکردند", "aspects": ["materials"], "polarity": "negative", "label_source": "gold", "parent_id": "g31"}
+{"id": "g31_1", "text": "فقط چند تا پاورپوینت دادن", "aspects": ["materials"], "polarity": "negative", "label_source": "gold", "parent_id": "g31"}
+{"id": "g32_0", "text": "درس مدارهای منطقی باهاشون داشتم", "aspects": ["other"], "polarity": "neutral", "label_source": "gold", "parent_id": "g32"}
+{"id": "g32_1", "text": "میانترم حذف بود و همه نمره روی پایانترم و پروژه", "aspects": ["assessment_contract", "exams", "projects"], "polarity": "neutral", "label_source": "gold", "parent_id": "g32"}
+{"id": "g33_0", "text": "سخت گیر نمره هستن و اعتراض فایده نداره", "aspects": ["grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g33"}
+{"id": "g33_1", "text": "برندارید مگر مجبورید", "aspects": ["recommendation"], "polarity": "negative", "label_source": "gold", "parent_id": "g33"}
+{"id": "g34_0", "text": "کلاس خشک نبود و انتقال مطلب عالی", "aspects": ["teaching_quality"], "polarity": "positive", "label_source": "gold", "parent_id": "g34"}
+{"id": "g34_1", "text": "جزوه مرتب و ویدیو هم داشتن", "aspects": ["materials"], "polarity": "positive", "label_source": "gold", "parent_id": "g34"}
+{"id": "g35_0", "text": "حجم کار سبک بود و وقت زیادی نمیگرفت", "aspects": ["workload"], "polarity": "positive", "label_source": "gold", "parent_id": "g35"}
+{"id": "g35_1", "text": "امتحان هم نسبتا آسان بود", "aspects": ["exams", "difficulty"], "polarity": "positive", "label_source": "gold", "parent_id": "g35"}
+{"id": "g36_0", "text": "رو غیبت حساسیت زیادی ندارند و نمره حضور خیلی کم است", "aspects": ["attendance", "grading"], "polarity": "positive", "label_source": "gold", "parent_id": "g36"}
+{"id": "g36_1", "text": "ولی تدریس ضعیف بود", "aspects": ["teaching_quality"], "polarity": "negative", "label_source": "gold", "parent_id": "g36"}
+{"id": "g37_0", "text": "بهترین استاد گروه هستند از تمامی جهات", "aspects": ["teaching_quality", "behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g37"}
+{"id": "g37_1", "text": "پیشنهاد میکنم حتما باهاشون درس بردارید", "aspects": ["recommendation"], "polarity": "positive", "label_source": "gold", "parent_id": "g37"}
+{"id": "g38_0", "text": "پروژه‌های ترم خیلی سنگین بود و بخش زیادی از نمره روی پروژه بود", "aspects": ["projects", "workload", "assessment_contract"], "polarity": "negative", "label_source": "gold", "parent_id": "g38"}
+{"id": "g38_1", "text": "ارفاق نداشتند", "aspects": ["grading"], "polarity": "negative", "label_source": "gold", "parent_id": "g38"}
+{"id": "g39_0", "text": "فن بیان ضعیف و از روی پاور میخوندن", "aspects": ["teaching_quality", "materials"], "polarity": "negative", "label_source": "gold", "parent_id": "g39"}
+{"id": "g39_1", "text": "کلاس خسته کننده و گنگ بود", "aspects": ["teaching_quality", "difficulty"], "polarity": "negative", "label_source": "gold", "parent_id": "g39"}
+{"id": "g40_0", "text": "در کل استاد خوبی هستن من از برخورد این استاد خوشم میاد", "aspects": ["behavior"], "polarity": "positive", "label_source": "gold", "parent_id": "g40"}
+{"id": "g40_1", "text": "و نمره منصفانه میدن", "aspects": ["grading"], "polarity": "positive", "label_source": "gold", "parent_id": "g40"}

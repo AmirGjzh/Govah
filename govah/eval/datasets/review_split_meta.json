@@ -1,0 +1,32 @@
+{
+  "n_gold_reviews": 40,
+  "n_gold_units": 85,
+  "n_train": 552,
+  "n_train_silver": 511,
+  "n_train_gold": 41,
+  "n_val": 20,
+  "n_test": 24,
+  "aspects": [
+    "teaching_quality",
+    "grading",
+    "workload",
+    "attendance",
+    "exams",
+    "projects",
+    "materials",
+    "behavior",
+    "difficulty",
+    "recommendation",
+    "assessment_contract",
+    "other"
+  ],
+  "paths": {
+    "train": "eval/datasets/review_train.jsonl",
+    "val": "eval/datasets/review_val.jsonl",
+    "test": "eval/datasets/review_test.jsonl",
+    "gold_all": "eval/datasets/review_gold_all.jsonl",
+    "silver": "eval/datasets/review_silver.jsonl"
+  },
+  "manifest": "eval/datasets/review_split_manifest.json",
+  "method_note": "Silver labels from heuristic aspect cues + polarity rules; gold sentence labels for supervised eval / partial train. Held-out val/test parents are fully excluded from silver."
+}

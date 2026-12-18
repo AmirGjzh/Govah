@@ -1,0 +1,41 @@
+[
+  {
+    "id": "s1",
+    "job": {
+      "id": 1,
+      "title": "توسعه‌دهنده ارشد Back-End",
+      "skills": ["Python (پیشرفته)", "Docker (متوسط)", "PostgreSQL (متوسط)"],
+      "description_excerpt": "کار با Redis و Kafka در معماری میکروسرویس"
+    },
+    "gold_skills": ["python", "docker", "sql", "redis", "kafka", "microservices"],
+    "gold_role": "backend",
+    "gold_resolve_query": "بک‌اند",
+    "available_roles": ["backend", "frontend", "ml", "data", "other"]
+  },
+  {
+    "id": "s2",
+    "job": {
+      "id": 2,
+      "title": "Frontend Developer",
+      "skills": ["React (پیشرفته)", "TypeScript (متوسط)"],
+      "description_excerpt": "تجربه Next.js و UI/UX"
+    },
+    "gold_skills": ["react", "typescript"],
+    "gold_role": "frontend",
+    "gold_resolve_query": "فرانت",
+    "available_roles": ["backend", "frontend", "ml", "other"]
+  },
+  {
+    "id": "s3",
+    "job": {
+      "id": 3,
+      "title": "مهندس یادگیری ماشین",
+      "skills": ["Python (پیشرفته)", "PyTorch (متوسط)"],
+      "description_excerpt": "پردازش زبان طبیعی و computer vision"
+    },
+    "gold_skills": ["python", "machine_learning", "nlp", "computer_vision"],
+    "gold_role": "ml",
+    "gold_resolve_query": "هوش مصنوعی",
+    "available_roles": ["backend", "frontend", "ml", "data", "other"]
+  }
+]

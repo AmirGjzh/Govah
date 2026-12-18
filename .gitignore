@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs / temporary files
+*.log
+tmp/
+*.tmp
+
+# Privacy: raw Telegram archive contains contact info (emails / phone numbers).
+# Keep it local; the filtered review rows and scripts are committed instead.
+govah_data/telegram/asatidebeheshti_posts.jsonl
+govah_data/jobvision/raw_pages/

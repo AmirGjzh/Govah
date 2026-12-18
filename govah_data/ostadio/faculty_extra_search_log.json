@@ -1,0 +1,23 @@
+{
+  "searched_at": "2026-11-06",
+  "university_id": 352,
+  "faculty_id_tried": [164, null],
+  "method": "GET /search?type=professor&q=...&university_id=352[&faculty_id=164]; also soft-match against professors_all_scraped.json (~847)",
+  "result": "NONE of the 9 new official faculty names have an Ostadio profile",
+  "not_found": [
+    "عبدالمعین اسقائی",
+    "الهام چشمی خانی خانقاه",
+    "سید محمد حسینی",
+    "دارا رحمتی",
+    "محبوبه ریاحی مدوار",
+    "راضیه سالاری فرد",
+    "محبوبه صمدی",
+    "مهران علیدوست نیا",
+    "مائده مشرف دهکردی"
+  ],
+  "notes": [
+    "Ostadio text search returns SPA shell with 0 /professors/ links for these queries.",
+    "Full offline scrapelist also has no true soft matches (only unrelated حسینی/دهکردی collisions).",
+    "professors.json (27) left untouched; extras files intentionally empty arrays/lines."
+  ]
+}

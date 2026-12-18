@@ -1,0 +1,4066 @@
+{
+  "alias_catalog": {
+    "python": [
+      "python",
+      "پایتون",
+      "py",
+      "django rest",
+      "flask"
+    ],
+    "java": [
+      "java",
+      "جاوا"
+    ],
+    "javascript": [
+      "javascript",
+      "js",
+      "جاوااسکریپت",
+      "جاوا اسکریپت",
+      "es6"
+    ],
+    "typescript": [
+      "typescript",
+      "ts"
+    ],
+    "c++": [
+      "c++",
+      "cpp",
+      "سی پلاس پلاس",
+      "c/c++"
+    ],
+    "c#": [
+      "c#",
+      "csharp",
+      "سی شارپ"
+    ],
+    "go": [
+      "golang",
+      "go lang",
+      "گولنگ"
+    ],
+    "rust": [
+      "rust"
+    ],
+    "php": [
+      "php",
+      "laravel"
+    ],
+    "sql": [
+      "sql",
+      "mysql",
+      "postgresql",
+      "postgres",
+      "microsoft sql server",
+      "sql server",
+      "oracle",
+      "پایگاه داده"
+    ],
+    "mongodb": [
+      "mongodb",
+      "mongo"
+    ],
+    "redis": [
+      "redis"
+    ],
+    "docker": [
+      "docker",
+      "داکر",
+      "container"
+    ],
+    "kubernetes": [
+      "kubernetes",
+      "k8s",
+      "کوبرنتیز",
+      "کوبرنتیس"
+    ],
+    "git": [
+      "git",
+      "گیت",
+      "github",
+      "gitlab"
+    ],
+    "linux": [
+      "linux",
+      "لینوکس",
+      "bash",
+      "shell"
+    ],
+    "react": [
+      "react",
+      "reactjs",
+      "ریکت",
+      "next.js",
+      "nextjs"
+    ],
+    "vue": [
+      "vue",
+      "vuejs",
+      "nuxt"
+    ],
+    "angular": [
+      "angular"
+    ],
+    "nodejs": [
+      "node",
+      "nodejs",
+      "node.js",
+      "express"
+    ],
+    "django": [
+      "django"
+    ],
+    "fastapi": [
+      "fastapi",
+      "fast api"
+    ],
+    "spring": [
+      "spring",
+      "spring boot",
+      "springboot"
+    ],
+    ".net": [
+      ".net",
+      ".net core",
+      "dotnet",
+      "asp.net",
+      "aspnet"
+    ],
+    "machine_learning": [
+      "machine learning",
+      "ml",
+      "یادگیری ماشین",
+      "ماشین لرنینگ",
+      "deep learning",
+      "یادگیری عمیق",
+      "pytorch",
+      "tensorflow",
+      "scikit",
+      "sklearn"
+    ],
+    "nlp": [
+      "nlp",
+      "پردازش زبان",
+      "natural language",
+      "transformers",
+      "llm"
+    ],
+    "computer_vision": [
+      "computer vision",
+      "opencv",
+      "بینایی ماشین",
+      "بینایی کامپیوتر"
+    ],
+    "data_science": [
+      "data science",
+      "علم داده",
+      "دیتاساینس",
+      "data analysis",
+      "pandas",
+      "numpy",
+      "power bi",
+      "tableau"
+    ],
+    "algorithms": [
+      "algorithms",
+      "الگوریتم",
+      "ساختمان داده",
+      "data structures"
+    ],
+    "networks": [
+      "networking",
+      "شبکه",
+      "network",
+      "ccna",
+      "tcp/ip"
+    ],
+    "security": [
+      "security",
+      "امنیت",
+      "cyber",
+      "pentest",
+      "owasp",
+      "appsec"
+    ],
+    "devops": [
+      "devops",
+      "ci/cd",
+      "jenkins",
+      "gitlab ci",
+      "terraform",
+      "ansible",
+      "site reliability"
+    ],
+    "cloud": [
+      "aws",
+      "azure",
+      "gcp",
+      "cloud",
+      "ابر"
+    ],
+    "kafka": [
+      "kafka",
+      "apache kafka"
+    ],
+    "android": [
+      "android",
+      "اندروید",
+      "kotlin"
+    ],
+    "ios": [
+      "ios",
+      "swift"
+    ],
+    "flutter": [
+      "flutter",
+      "فلاتر",
+      "dart"
+    ],
+    "ui_ux": [
+      "ui/ux",
+      "ui ux",
+      "figma",
+      "adobe xd",
+      "طراحی رابط",
+      "user experience"
+    ],
+    "matlab": [
+      "matlab",
+      "متلب"
+    ],
+    "elasticsearch": [
+      "elasticsearch",
+      "elastic"
+    ],
+    "graphql": [
+      "graphql"
+    ],
+    "microservices": [
+      "microservices",
+      "microservice",
+      "میکروسرویس"
+    ],
+    "rabbitmq": [
+      "rabbitmq",
+      "amqp"
+    ],
+    "spark": [
+      "spark",
+      "apache spark",
+      "pyspark"
+    ],
+    "hadoop": [
+      "hadoop"
+    ],
+    "selenium": [
+      "selenium",
+      "cypress",
+      "playwright"
+    ]
+  },
+  "role_aliases": {
+    "backend": [
+      "backend",
+      "back-end",
+      "back end",
+      "بک‌اند",
+      "بک اند",
+      "بکند",
+      "server side",
+      "api developer",
+      "توسعه دهنده بک"
+    ],
+    "frontend": [
+      "frontend",
+      "front-end",
+      "front end",
+      "فرانت",
+      "فرانت‌اند",
+      "ui developer",
+      "توسعه دهنده فرانت"
+    ],
+    "fullstack": [
+      "fullstack",
+      "full-stack",
+      "full stack",
+      "فول استک",
+      "فول‌استک"
+    ],
+    "mobile": [
+      "android",
+      "ios",
+      "mobile",
+      "موبایل",
+      "flutter",
+      "react native"
+    ],
+    "data": [
+      "data scientist",
+      "data science",
+      "data analyst",
+      "علم داده",
+      "دیتا",
+      "bi ",
+      "business intelligence",
+      "تحلیلگر داده"
+    ],
+    "ml": [
+      "machine learning",
+      "ml engineer",
+      "deep learning",
+      "یادگیری ماشین",
+      "ai engineer",
+      "هوش مصنوعی",
+      "artificial intelligence"
+    ],
+    "devops": [
+      "devops",
+      "sre",
+      "platform",
+      "site reliability",
+      "infra",
+      "زیرساخت"
+    ],
+    "qa": [
+      "qa",
+      "test",
+      "تست نرم",
+      "quality assurance",
+      "automation test",
+      "تستر"
+    ],
+    "security": [
+      "security",
+      "امنیت",
+      "soc",
+      "appsec",
+      "cyber"
+    ],
+    "embedded": [
+      "embedded",
+      "firmware",
+      "نهفته",
+      "iot",
+      "ریزپردازنده"
+    ],
+    "product": [
+      "product manager",
+      "product owner",
+      "مدیر محصول",
+      "محصول"
+    ],
+    "ui_ux": [
+      "ui",
+      "ux",
+      "طراح رابط",
+      "product designer",
+      "طراح محصول"
+    ]
+  },
+  "n_jobs": 220,
+  "n_jobs_with_skills": 211,
+  "skill_mention_stats": {
+    "from_skills_field_approx": 697,
+    "from_text_scan_approx": 424
+  },
+  "roles": {
+    "backend": {
+      "n_jobs": 10,
+      "skills": [
+        {
+          "skill": "mongodb",
+          "count": 5,
+          "weight": 16.75,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 12.981
+        },
+        {
+          "skill": "docker",
+          "count": 8,
+          "weight": 15.887,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 11.717
+        },
+        {
+          "skill": "kafka",
+          "count": 4,
+          "weight": 13.916,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 11.131
+        },
+        {
+          "skill": "redis",
+          "count": 6,
+          "weight": 14.909,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 11.076
+        },
+        {
+          "skill": "sql",
+          "count": 10,
+          "weight": 15.023,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 10.967
+        },
+        {
+          "skill": "microservices",
+          "count": 5,
+          "weight": 13.456,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 9.924
+        },
+        {
+          "skill": "rabbitmq",
+          "count": 4,
+          "weight": 11.847,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 9.004
+        },
+        {
+          "skill": "git",
+          "count": 8,
+          "weight": 11.825,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 8.632
+        },
+        {
+          "skill": "python",
+          "count": 6,
+          "weight": 10.529,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 7.686
+        },
+        {
+          "skill": "django",
+          "count": 3,
+          "weight": 9.709,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.379
+        },
+        {
+          "skill": "fastapi",
+          "count": 3,
+          "weight": 9.709,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.379
+        },
+        {
+          "skill": "nodejs",
+          "count": 3,
+          "weight": 9.709,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.379
+        },
+        {
+          "skill": "elasticsearch",
+          "count": 2,
+          "weight": 8.617,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 7.324
+        },
+        {
+          "skill": "entity framework",
+          "count": 2,
+          "weight": 8.617,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 7.324
+        },
+        {
+          "skill": ".net",
+          "count": 3,
+          "weight": 9.406,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 7.29
+        },
+        {
+          "skill": "c#",
+          "count": 3,
+          "weight": 8.885,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 7.107
+        },
+        {
+          "skill": "kubernetes",
+          "count": 3,
+          "weight": 9.134,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 7.079
+        },
+        {
+          "skill": "security",
+          "count": 4,
+          "weight": 7.573,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 5.553
+        },
+        {
+          "skill": "rest api",
+          "count": 2,
+          "weight": 4.494,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.339
+        },
+        {
+          "skill": "devops",
+          "count": 3,
+          "weight": 4.544,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 3.317
+        },
+        {
+          "skill": "linux",
+          "count": 2,
+          "weight": 4.427,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.289
+        },
+        {
+          "skill": "postman",
+          "count": 1,
+          "weight": 3.045,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.436
+        },
+        {
+          "skill": "java",
+          "count": 1,
+          "weight": 3.135,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.43
+        },
+        {
+          "skill": "nlp",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 2.222
+        },
+        {
+          "skill": "html & css",
+          "count": 1,
+          "weight": 2.582,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 1.962
+        },
+        {
+          "skill": "typescript",
+          "count": 1,
+          "weight": 2.398,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.799
+        },
+        {
+          "skill": "cloud",
+          "count": 1,
+          "weight": 2.181,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 1.599
+        },
+        {
+          "skill": "networks",
+          "count": 1,
+          "weight": 1.554,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.134
+        }
+      ],
+      "top_skill_names": [
+        "mongodb",
+        "docker",
+        "kafka",
+        "redis",
+        "sql",
+        "microservices",
+        "rabbitmq",
+        "git",
+        "python",
+        "django",
+        "fastapi",
+        "nodejs"
+      ]
+    },
+    "data": {
+      "n_jobs": 1,
+      "skills": [
+        {
+          "skill": "machine_learning",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.588
+        },
+        {
+          "skill": "data_science",
+          "count": 1,
+          "weight": 2.15,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.613
+        },
+        {
+          "skill": "python",
+          "count": 1,
+          "weight": 1.755,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.281
+        },
+        {
+          "skill": "sql",
+          "count": 1,
+          "weight": 1.502,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.096
+        }
+      ],
+      "top_skill_names": [
+        "machine_learning",
+        "data_science",
+        "python",
+        "sql"
+      ]
+    },
+    "devops": {
+      "n_jobs": 5,
+      "skills": [
+        {
+          "skill": "grafana",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "linux",
+          "count": 5,
+          "weight": 11.068,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.222
+        },
+        {
+          "skill": "prometheus",
+          "count": 2,
+          "weight": 8.617,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 7.324
+        },
+        {
+          "skill": "networks",
+          "count": 5,
+          "weight": 7.768,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.671
+        },
+        {
+          "skill": "devops",
+          "count": 5,
+          "weight": 7.574,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.529
+        },
+        {
+          "skill": "ceph",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "voip",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "kubernetes",
+          "count": 2,
+          "weight": 6.089,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 4.719
+        },
+        {
+          "skill": "rabbitmq",
+          "count": 2,
+          "weight": 5.924,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 4.502
+        },
+        {
+          "skill": "dns administration",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "prtg",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "redis",
+          "count": 2,
+          "weight": 4.97,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.692
+        },
+        {
+          "skill": "elasticsearch",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "cloud",
+          "count": 2,
+          "weight": 4.362,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 3.199
+        },
+        {
+          "skill": "docker",
+          "count": 2,
+          "weight": 3.972,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 2.929
+        },
+        {
+          "skill": "security",
+          "count": 2,
+          "weight": 3.787,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 2.777
+        },
+        {
+          "skill": "python",
+          "count": 2,
+          "weight": 3.51,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.562
+        },
+        {
+          "skill": ".net",
+          "count": 1,
+          "weight": 3.135,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.43
+        },
+        {
+          "skill": "git",
+          "count": 2,
+          "weight": 2.956,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.158
+        },
+        {
+          "skill": "microservices",
+          "count": 1,
+          "weight": 2.691,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 1.985
+        },
+        {
+          "skill": "react",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.723
+        },
+        {
+          "skill": "sql",
+          "count": 1,
+          "weight": 1.502,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.096
+        }
+      ],
+      "top_skill_names": [
+        "grafana",
+        "linux",
+        "prometheus",
+        "networks",
+        "devops",
+        "ceph",
+        "voip",
+        "kubernetes",
+        "rabbitmq",
+        "dns administration",
+        "prtg",
+        "redis"
+      ]
+    },
+    "frontend": {
+      "n_jobs": 7,
+      "skills": [
+        {
+          "skill": "typescript",
+          "count": 7,
+          "weight": 16.785,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 12.59
+        },
+        {
+          "skill": "html & css",
+          "count": 6,
+          "weight": 15.491,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 11.773
+        },
+        {
+          "skill": "javascript",
+          "count": 7,
+          "weight": 14.64,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 10.876
+        },
+        {
+          "skill": "react",
+          "count": 6,
+          "weight": 13.915,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 10.337
+        },
+        {
+          "skill": "angular",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "rest api",
+          "count": 5,
+          "weight": 11.236,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.347
+        },
+        {
+          "skill": "git",
+          "count": 7,
+          "weight": 10.347,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 7.553
+        },
+        {
+          "skill": "ui_ux",
+          "count": 4,
+          "weight": 6.618,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 4.917
+        },
+        {
+          "skill": "docker",
+          "count": 3,
+          "weight": 5.958,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 4.394
+        },
+        {
+          "skill": "jquery",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "kafka",
+          "count": 1,
+          "weight": 3.479,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.783
+        },
+        {
+          "skill": "mongodb",
+          "count": 1,
+          "weight": 3.35,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.596
+        },
+        {
+          "skill": "nodejs",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.459
+        },
+        {
+          "skill": "rabbitmq",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.251
+        },
+        {
+          "skill": "nlp",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 2.222
+        },
+        {
+          "skill": "microservices",
+          "count": 1,
+          "weight": 2.691,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 1.985
+        },
+        {
+          "skill": "redis",
+          "count": 1,
+          "weight": 2.485,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.846
+        },
+        {
+          "skill": "jira",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 1.797
+        },
+        {
+          "skill": "security",
+          "count": 1,
+          "weight": 1.893,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 1.388
+        },
+        {
+          "skill": "python",
+          "count": 1,
+          "weight": 1.755,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.281
+        },
+        {
+          "skill": "devops",
+          "count": 1,
+          "weight": 1.515,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.106
+        },
+        {
+          "skill": "sql",
+          "count": 1,
+          "weight": 1.502,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.096
+        }
+      ],
+      "top_skill_names": [
+        "typescript",
+        "html & css",
+        "javascript",
+        "react",
+        "angular",
+        "rest api",
+        "git",
+        "ui_ux",
+        "docker",
+        "jquery",
+        "kafka",
+        "mongodb"
+      ]
+    },
+    "fullstack": {
+      "n_jobs": 9,
+      "skills": [
+        {
+          "skill": "react",
+          "count": 8,
+          "weight": 18.553,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 13.783
+        },
+        {
+          "skill": "typescript",
+          "count": 5,
+          "weight": 11.989,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 8.993
+        },
+        {
+          "skill": "sql",
+          "count": 8,
+          "weight": 12.018,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 8.773
+        },
+        {
+          "skill": "rest api",
+          "count": 5,
+          "weight": 11.236,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.347
+        },
+        {
+          "skill": "linux",
+          "count": 5,
+          "weight": 11.068,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.222
+        },
+        {
+          "skill": "javascript",
+          "count": 5,
+          "weight": 10.457,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 7.769
+        },
+        {
+          "skill": "git",
+          "count": 7,
+          "weight": 10.347,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 7.553
+        },
+        {
+          "skill": "django",
+          "count": 3,
+          "weight": 9.709,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.379
+        },
+        {
+          "skill": "nodejs",
+          "count": 3,
+          "weight": 9.709,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.379
+        },
+        {
+          "skill": "docker",
+          "count": 5,
+          "weight": 9.93,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 7.323
+        },
+        {
+          "skill": "ui_ux",
+          "count": 5,
+          "weight": 8.273,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 6.146
+        },
+        {
+          "skill": "html & css",
+          "count": 3,
+          "weight": 7.746,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 5.887
+        },
+        {
+          "skill": "redis",
+          "count": 3,
+          "weight": 7.455,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 5.538
+        },
+        {
+          "skill": "devops",
+          "count": 5,
+          "weight": 7.574,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.529
+        },
+        {
+          "skill": "go",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "sharepoint",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "fastapi",
+          "count": 2,
+          "weight": 6.473,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 4.919
+        },
+        {
+          "skill": ".net",
+          "count": 2,
+          "weight": 6.271,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 4.86
+        },
+        {
+          "skill": "jquery",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "python",
+          "count": 3,
+          "weight": 5.265,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 3.843
+        },
+        {
+          "skill": "entity framework",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "cloud",
+          "count": 2,
+          "weight": 4.362,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 3.199
+        },
+        {
+          "skill": "security",
+          "count": 2,
+          "weight": 3.787,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 2.777
+        },
+        {
+          "skill": "mongodb",
+          "count": 1,
+          "weight": 3.35,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.596
+        },
+        {
+          "skill": "rabbitmq",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.251
+        },
+        {
+          "skill": "microservices",
+          "count": 1,
+          "weight": 2.691,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 1.985
+        },
+        {
+          "skill": "ios",
+          "count": 1,
+          "weight": 2.398,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.799
+        },
+        {
+          "skill": "android",
+          "count": 1,
+          "weight": 2.15,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.613
+        },
+        {
+          "skill": "networks",
+          "count": 1,
+          "weight": 1.554,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.134
+        }
+      ],
+      "top_skill_names": [
+        "react",
+        "typescript",
+        "sql",
+        "rest api",
+        "linux",
+        "javascript",
+        "git",
+        "django",
+        "nodejs",
+        "docker",
+        "ui_ux",
+        "html & css"
+      ]
+    },
+    "ml": {
+      "n_jobs": 11,
+      "skills": [
+        {
+          "skill": "data_science",
+          "count": 11,
+          "weight": 23.652,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 17.741
+        },
+        {
+          "skill": "nlp",
+          "count": 6,
+          "weight": 17.771,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 13.33
+        },
+        {
+          "skill": "machine_learning",
+          "count": 4,
+          "weight": 12.946,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 10.356
+        },
+        {
+          "skill": "python",
+          "count": 7,
+          "weight": 12.284,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 8.967
+        },
+        {
+          "skill": "computer_vision",
+          "count": 2,
+          "weight": 8.617,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 7.324
+        },
+        {
+          "skill": "sql",
+          "count": 5,
+          "weight": 7.512,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.484
+        },
+        {
+          "skill": "ai search, research & productivity",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "git",
+          "count": 5,
+          "weight": 7.391,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.395
+        },
+        {
+          "skill": "fastapi",
+          "count": 2,
+          "weight": 6.473,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 4.919
+        },
+        {
+          "skill": "algorithms",
+          "count": 2,
+          "weight": 5.772,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 4.473
+        },
+        {
+          "skill": "docker",
+          "count": 3,
+          "weight": 5.958,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 4.394
+        },
+        {
+          "skill": "google data studio",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "redis",
+          "count": 2,
+          "weight": 4.97,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.692
+        },
+        {
+          "skill": "google keyword planner",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "rest api",
+          "count": 2,
+          "weight": 4.494,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.339
+        },
+        {
+          "skill": "linux",
+          "count": 2,
+          "weight": 4.427,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.289
+        },
+        {
+          "skill": "javascript",
+          "count": 2,
+          "weight": 4.183,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.108
+        },
+        {
+          "skill": "google tag manager",
+          "count": 1,
+          "weight": 3.629,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.085
+        },
+        {
+          "skill": "google search console",
+          "count": 1,
+          "weight": 3.479,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 2.957
+        },
+        {
+          "skill": "google analytics",
+          "count": 1,
+          "weight": 3.35,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 2.848
+        },
+        {
+          "skill": "wordpress",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 2.751
+        },
+        {
+          "skill": "mongodb",
+          "count": 1,
+          "weight": 3.35,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.596
+        },
+        {
+          "skill": "microservices",
+          "count": 1,
+          "weight": 2.691,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 1.985
+        },
+        {
+          "skill": "cloud",
+          "count": 1,
+          "weight": 2.181,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 1.599
+        },
+        {
+          "skill": "security",
+          "count": 1,
+          "weight": 1.893,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 1.388
+        },
+        {
+          "skill": "networks",
+          "count": 1,
+          "weight": 1.554,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.134
+        },
+        {
+          "skill": "devops",
+          "count": 1,
+          "weight": 1.515,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.106
+        }
+      ],
+      "top_skill_names": [
+        "data_science",
+        "nlp",
+        "machine_learning",
+        "python",
+        "computer_vision",
+        "sql",
+        "ai search, research & productivity",
+        "git",
+        "fastapi",
+        "algorithms",
+        "docker",
+        "google data studio"
+      ]
+    },
+    "mobile": {
+      "n_jobs": 8,
+      "skills": [
+        {
+          "skill": "android",
+          "count": 7,
+          "weight": 15.051,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 11.29
+        },
+        {
+          "skill": "rest api",
+          "count": 5,
+          "weight": 11.236,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.347
+        },
+        {
+          "skill": "ios",
+          "count": 4,
+          "weight": 9.592,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 7.195
+        },
+        {
+          "skill": "security",
+          "count": 4,
+          "weight": 7.573,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 5.553
+        },
+        {
+          "skill": "agentic ai & ai application development",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "java",
+          "count": 2,
+          "weight": 6.271,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 4.86
+        },
+        {
+          "skill": "git",
+          "count": 4,
+          "weight": 5.912,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 4.316
+        },
+        {
+          "skill": "flutter",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "computer_vision",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "typescript",
+          "count": 2,
+          "weight": 4.796,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 3.597
+        },
+        {
+          "skill": "unit testing",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "react",
+          "count": 2,
+          "weight": 4.638,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.446
+        },
+        {
+          "skill": "python",
+          "count": 2,
+          "weight": 3.51,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.562
+        },
+        {
+          "skill": "django",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.459
+        },
+        {
+          "skill": "nodejs",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.459
+        },
+        {
+          "skill": "ui_ux",
+          "count": 2,
+          "weight": 3.309,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 2.458
+        },
+        {
+          "skill": "networks",
+          "count": 2,
+          "weight": 3.107,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.268
+        },
+        {
+          "skill": "algorithms",
+          "count": 1,
+          "weight": 2.886,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.237
+        },
+        {
+          "skill": "devops",
+          "count": 2,
+          "weight": 3.03,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.212
+        },
+        {
+          "skill": "data_science",
+          "count": 1,
+          "weight": 2.15,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.613
+        },
+        {
+          "skill": "javascript",
+          "count": 1,
+          "weight": 2.091,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.553
+        }
+      ],
+      "top_skill_names": [
+        "android",
+        "rest api",
+        "ios",
+        "security",
+        "agentic ai & ai application development",
+        "java",
+        "git",
+        "flutter",
+        "computer_vision",
+        "typescript",
+        "unit testing",
+        "react"
+      ]
+    },
+    "other": {
+      "n_jobs": 102,
+      "skills": [
+        {
+          "skill": "networks",
+          "count": 40,
+          "weight": 62.147,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 45.367
+        },
+        {
+          "skill": "devops",
+          "count": 28,
+          "weight": 42.414,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 30.962
+        },
+        {
+          "skill": "microsoft excel",
+          "count": 17,
+          "weight": 39.425,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 29.963
+        },
+        {
+          "skill": "adobe photoshop",
+          "count": 13,
+          "weight": 33.565,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 26.849
+        },
+        {
+          "skill": "unity",
+          "count": 9,
+          "weight": 27.401,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 23.291
+        },
+        {
+          "skill": "security",
+          "count": 16,
+          "weight": 30.292,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 22.213
+        },
+        {
+          "skill": "wordpress",
+          "count": 8,
+          "weight": 25.892,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 22.008
+        },
+        {
+          "skill": "microsoft word",
+          "count": 9,
+          "weight": 27.401,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 21.918
+        },
+        {
+          "skill": "python",
+          "count": 17,
+          "weight": 29.833,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 21.778
+        },
+        {
+          "skill": "sql",
+          "count": 19,
+          "weight": 28.544,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 20.837
+        },
+        {
+          "skill": "git",
+          "count": 19,
+          "weight": 28.084,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 20.501
+        },
+        {
+          "skill": "algorithms",
+          "count": 9,
+          "weight": 25.975,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 20.131
+        },
+        {
+          "skill": "google analytics",
+          "count": 7,
+          "weight": 23.449,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 19.932
+        },
+        {
+          "skill": "data_science",
+          "count": 12,
+          "weight": 25.802,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 19.354
+        },
+        {
+          "skill": "php",
+          "count": 5,
+          "weight": 19.033,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 19.033
+        },
+        {
+          "skill": "google search console",
+          "count": 6,
+          "weight": 20.874,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 17.743
+        },
+        {
+          "skill": "android",
+          "count": 11,
+          "weight": 23.652,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 17.741
+        },
+        {
+          "skill": "javascript",
+          "count": 11,
+          "weight": 23.006,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 17.091
+        },
+        {
+          "skill": "c#",
+          "count": 7,
+          "weight": 20.733,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 16.584
+        },
+        {
+          "skill": "mikrotik",
+          "count": 4,
+          "weight": 16.101,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 16.101
+        },
+        {
+          "skill": "راهکاران",
+          "count": 4,
+          "weight": 16.101,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 16.101
+        },
+        {
+          "skill": "ui_ux",
+          "count": 13,
+          "weight": 21.509,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 15.979
+        },
+        {
+          "skill": "google tag manager",
+          "count": 5,
+          "weight": 18.144,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 15.422
+        },
+        {
+          "skill": "linux",
+          "count": 9,
+          "weight": 19.922,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 14.8
+        },
+        {
+          "skill": "docker",
+          "count": 10,
+          "weight": 19.859,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 14.646
+        },
+        {
+          "skill": "cloud",
+          "count": 9,
+          "weight": 19.631,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 14.395
+        },
+        {
+          "skill": "ios",
+          "count": 8,
+          "weight": 19.183,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 14.389
+        },
+        {
+          "skill": "html & css",
+          "count": 7,
+          "weight": 18.073,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 13.735
+        },
+        {
+          "skill": "adobe premiere",
+          "count": 4,
+          "weight": 15.227,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 12.943
+        },
+        {
+          "skill": "a+",
+          "count": 3,
+          "weight": 12.926,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 12.926
+        },
+        {
+          "skill": "windows server",
+          "count": 3,
+          "weight": 12.926,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 12.926
+        },
+        {
+          "skill": "adobe illustrator",
+          "count": 4,
+          "weight": 13.916,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 11.829
+        },
+        {
+          "skill": "kubernetes",
+          "count": 5,
+          "weight": 15.223,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 11.798
+        },
+        {
+          "skill": "machine_learning",
+          "count": 4,
+          "weight": 12.946,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 10.356
+        },
+        {
+          "skill": "adobe after effects",
+          "count": 3,
+          "weight": 12.076,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 10.265
+        },
+        {
+          "skill": ".net",
+          "count": 4,
+          "weight": 12.542,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 9.72
+        },
+        {
+          "skill": "active directory",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "ahrefs",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "routing",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "switching",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        }
+      ],
+      "top_skill_names": [
+        "networks",
+        "devops",
+        "microsoft excel",
+        "adobe photoshop",
+        "unity",
+        "security",
+        "wordpress",
+        "microsoft word",
+        "python",
+        "sql",
+        "git",
+        "algorithms"
+      ]
+    },
+    "product": {
+      "n_jobs": 21,
+      "skills": [
+        {
+          "skill": "jira",
+          "count": 7,
+          "weight": 16.234,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 12.581
+        },
+        {
+          "skill": "trello",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "ui_ux",
+          "count": 7,
+          "weight": 11.582,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 8.604
+        },
+        {
+          "skill": "microsoft excel",
+          "count": 4,
+          "weight": 9.276,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 7.05
+        },
+        {
+          "skill": "microsoft visio",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "qlikview",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "visual paradigm",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "data_science",
+          "count": 3,
+          "weight": 6.45,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 4.838
+        },
+        {
+          "skill": "ios",
+          "count": 2,
+          "weight": 4.796,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 3.597
+        },
+        {
+          "skill": "microsoft powerpoint",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "sql",
+          "count": 3,
+          "weight": 4.507,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 3.29
+        },
+        {
+          "skill": "android",
+          "count": 2,
+          "weight": 4.3,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 3.225
+        },
+        {
+          "skill": "cloud",
+          "count": 2,
+          "weight": 4.362,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 3.199
+        },
+        {
+          "skill": "microsoft word",
+          "count": 1,
+          "weight": 3.045,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.436
+        },
+        {
+          "skill": "devops",
+          "count": 2,
+          "weight": 3.03,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.212
+        },
+        {
+          "skill": "html & css",
+          "count": 1,
+          "weight": 2.582,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 1.962
+        },
+        {
+          "skill": "networks",
+          "count": 1,
+          "weight": 1.554,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.134
+        }
+      ],
+      "top_skill_names": [
+        "jira",
+        "trello",
+        "ui_ux",
+        "microsoft excel",
+        "microsoft visio",
+        "qlikview",
+        "visual paradigm",
+        "data_science",
+        "ios",
+        "microsoft powerpoint",
+        "sql",
+        "android"
+      ]
+    },
+    "qa": {
+      "n_jobs": 20,
+      "skills": [
+        {
+          "skill": "selenium",
+          "count": 13,
+          "weight": 35.77,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 30.405
+        },
+        {
+          "skill": "jira",
+          "count": 12,
+          "weight": 27.829,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 21.567
+        },
+        {
+          "skill": "postman",
+          "count": 8,
+          "weight": 24.356,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 19.482
+        },
+        {
+          "skill": "sql",
+          "count": 14,
+          "weight": 21.032,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 15.353
+        },
+        {
+          "skill": "devops",
+          "count": 11,
+          "weight": 16.662,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 12.163
+        },
+        {
+          "skill": "java",
+          "count": 5,
+          "weight": 15.677,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 12.15
+        },
+        {
+          "skill": "git",
+          "count": 11,
+          "weight": 16.259,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 11.869
+        },
+        {
+          "skill": "cloud",
+          "count": 6,
+          "weight": 13.087,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 9.597
+        },
+        {
+          "skill": "python",
+          "count": 6,
+          "weight": 10.529,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 7.686
+        },
+        {
+          "skill": "security",
+          "count": 5,
+          "weight": 9.466,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 6.941
+        },
+        {
+          "skill": "android",
+          "count": 4,
+          "weight": 8.601,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 6.452
+        },
+        {
+          "skill": "javascript",
+          "count": 4,
+          "weight": 8.366,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 6.215
+        },
+        {
+          "skill": "دیدار",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "ios",
+          "count": 3,
+          "weight": 7.194,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 5.396
+        },
+        {
+          "skill": "typescript",
+          "count": 3,
+          "weight": 7.194,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 5.396
+        },
+        {
+          "skill": "c#",
+          "count": 2,
+          "weight": 5.924,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 4.739
+        },
+        {
+          "skill": "flutter",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "spring",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "microservices",
+          "count": 2,
+          "weight": 5.382,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 3.969
+        },
+        {
+          "skill": "c++",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "ai chatbots & general assistants",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "unit testing",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "rest api",
+          "count": 2,
+          "weight": 4.494,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.339
+        },
+        {
+          "skill": "linux",
+          "count": 2,
+          "weight": 4.427,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.289
+        },
+        {
+          "skill": "docker",
+          "count": 2,
+          "weight": 3.972,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 2.929
+        },
+        {
+          "skill": "nlp",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 2.222
+        },
+        {
+          "skill": "microsoft excel",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 1.762
+        },
+        {
+          "skill": "react",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.723
+        },
+        {
+          "skill": "data_science",
+          "count": 1,
+          "weight": 2.15,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 1.613
+        },
+        {
+          "skill": "ui_ux",
+          "count": 1,
+          "weight": 1.655,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.229
+        },
+        {
+          "skill": "networks",
+          "count": 1,
+          "weight": 1.554,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.134
+        }
+      ],
+      "top_skill_names": [
+        "selenium",
+        "jira",
+        "postman",
+        "sql",
+        "devops",
+        "java",
+        "git",
+        "cloud",
+        "python",
+        "security",
+        "android",
+        "javascript"
+      ]
+    },
+    "security": {
+      "n_jobs": 6,
+      "skills": [
+        {
+          "skill": "networks",
+          "count": 5,
+          "weight": 7.768,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 5.671
+        },
+        {
+          "skill": "security",
+          "count": 4,
+          "weight": 7.573,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 5.553
+        },
+        {
+          "skill": "wireshark",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "devops",
+          "count": 4,
+          "weight": 6.059,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 4.423
+        },
+        {
+          "skill": "graphql",
+          "count": 1,
+          "weight": 4.71,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 4.003
+        },
+        {
+          "skill": "microsoft powerpoint",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "unit testing",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "linux",
+          "count": 2,
+          "weight": 4.427,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 3.289
+        },
+        {
+          "skill": "adobe premiere",
+          "count": 1,
+          "weight": 3.807,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.236
+        },
+        {
+          "skill": "cloud",
+          "count": 2,
+          "weight": 4.362,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 3.199
+        },
+        {
+          "skill": "docker",
+          "count": 2,
+          "weight": 3.972,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 2.929
+        },
+        {
+          "skill": "django",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.459
+        },
+        {
+          "skill": "fastapi",
+          "count": 1,
+          "weight": 3.236,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 2.459
+        },
+        {
+          "skill": "microsoft word",
+          "count": 1,
+          "weight": 3.045,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.436
+        },
+        {
+          "skill": "kubernetes",
+          "count": 1,
+          "weight": 3.045,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.36
+        },
+        {
+          "skill": "algorithms",
+          "count": 1,
+          "weight": 2.886,
+          "n_roles": 4,
+          "specificity": 0.25,
+          "role_score": 2.237
+        },
+        {
+          "skill": "adobe photoshop",
+          "count": 1,
+          "weight": 2.582,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 2.065
+        },
+        {
+          "skill": "microservices",
+          "count": 1,
+          "weight": 2.691,
+          "n_roles": 8,
+          "specificity": 0.125,
+          "role_score": 1.985
+        },
+        {
+          "skill": "redis",
+          "count": 1,
+          "weight": 2.485,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.846
+        },
+        {
+          "skill": "microsoft excel",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 1.762
+        },
+        {
+          "skill": "python",
+          "count": 1,
+          "weight": 1.755,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.281
+        },
+        {
+          "skill": "sql",
+          "count": 1,
+          "weight": 1.502,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.096
+        },
+        {
+          "skill": "git",
+          "count": 1,
+          "weight": 1.478,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.079
+        }
+      ],
+      "top_skill_names": [
+        "networks",
+        "security",
+        "wireshark",
+        "devops",
+        "graphql",
+        "microsoft powerpoint",
+        "unit testing",
+        "linux",
+        "adobe premiere",
+        "cloud",
+        "docker",
+        "django"
+      ]
+    },
+    "ui_ux": {
+      "n_jobs": 20,
+      "skills": [
+        {
+          "skill": "ui_ux",
+          "count": 20,
+          "weight": 33.091,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 24.583
+        },
+        {
+          "skill": "sketch",
+          "count": 2,
+          "weight": 9.419,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 9.419
+        },
+        {
+          "skill": "adobe illustrator",
+          "count": 3,
+          "weight": 10.437,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 8.871
+        },
+        {
+          "skill": "adobe photoshop",
+          "count": 4,
+          "weight": 10.328,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 8.261
+        },
+        {
+          "skill": "ios",
+          "count": 4,
+          "weight": 9.592,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 7.195
+        },
+        {
+          "skill": "android",
+          "count": 4,
+          "weight": 8.601,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 6.452
+        },
+        {
+          "skill": "axure",
+          "count": 1,
+          "weight": 5.398,
+          "n_roles": 1,
+          "specificity": 1.0,
+          "role_score": 5.398
+        },
+        {
+          "skill": "unity",
+          "count": 2,
+          "weight": 6.089,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 5.176
+        },
+        {
+          "skill": "cloud",
+          "count": 3,
+          "weight": 6.544,
+          "n_roles": 9,
+          "specificity": 0.111,
+          "role_score": 4.799
+        },
+        {
+          "skill": "blender",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.663
+        },
+        {
+          "skill": "ai chatbots & general assistants",
+          "count": 1,
+          "weight": 4.309,
+          "n_roles": 3,
+          "specificity": 0.333,
+          "role_score": 3.447
+        },
+        {
+          "skill": "adobe after effects",
+          "count": 1,
+          "weight": 4.025,
+          "n_roles": 2,
+          "specificity": 0.5,
+          "role_score": 3.421
+        },
+        {
+          "skill": "networks",
+          "count": 2,
+          "weight": 3.107,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 2.268
+        },
+        {
+          "skill": "nlp",
+          "count": 1,
+          "weight": 2.962,
+          "n_roles": 6,
+          "specificity": 0.167,
+          "role_score": 2.222
+        },
+        {
+          "skill": "microsoft excel",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 5,
+          "specificity": 0.2,
+          "role_score": 1.762
+        },
+        {
+          "skill": "react",
+          "count": 1,
+          "weight": 2.319,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.723
+        },
+        {
+          "skill": "javascript",
+          "count": 1,
+          "weight": 2.091,
+          "n_roles": 7,
+          "specificity": 0.143,
+          "role_score": 1.553
+        },
+        {
+          "skill": "git",
+          "count": 1,
+          "weight": 1.478,
+          "n_roles": 10,
+          "specificity": 0.1,
+          "role_score": 1.079
+        }
+      ],
+      "top_skill_names": [
+        "ui_ux",
+        "sketch",
+        "adobe illustrator",
+        "adobe photoshop",
+        "ios",
+        "android",
+        "axure",
+        "unity",
+        "cloud",
+        "blender",
+        "ai chatbots & general assistants",
+        "adobe after effects"
+      ]
+    }
+  },
+  "global_skills": [
+    {
+      "skill": "git",
+      "count": 65,
+      "idf": 1.478,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "sql",
+      "count": 63,
+      "idf": 1.502,
+      "roles": [
+        "backend",
+        "data",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "product",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "devops",
+      "count": 62,
+      "idf": 1.515,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "networks",
+      "count": 59,
+      "idf": 1.554,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "ui_ux",
+      "count": 52,
+      "idf": 1.655,
+      "roles": [
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "python",
+      "count": 46,
+      "idf": 1.755,
+      "roles": [
+        "backend",
+        "data",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "security",
+      "count": 39,
+      "idf": 1.893,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "docker",
+      "count": 35,
+      "idf": 1.986,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "javascript",
+      "count": 31,
+      "idf": 2.091,
+      "roles": [
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "data_science",
+      "count": 29,
+      "idf": 2.15,
+      "roles": [
+        "data",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa"
+      ]
+    },
+    {
+      "skill": "android",
+      "count": 29,
+      "idf": 2.15,
+      "roles": [
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "cloud",
+      "count": 28,
+      "idf": 2.181,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "linux",
+      "count": 27,
+      "idf": 2.214,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "rest api",
+      "count": 26,
+      "idf": 2.247,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "react",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "devops",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "jira",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "frontend",
+        "other",
+        "product",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft excel",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "typescript",
+      "count": 22,
+      "idf": 2.398,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ios",
+      "count": 22,
+      "idf": 2.398,
+      "roles": [
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "redis",
+      "count": 20,
+      "idf": 2.485,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "html & css",
+      "count": 18,
+      "idf": 2.582,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "other",
+        "product"
+      ]
+    },
+    {
+      "skill": "adobe photoshop",
+      "count": 18,
+      "idf": 2.582,
+      "roles": [
+        "other",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "microservices",
+      "count": 16,
+      "idf": 2.691,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "selenium",
+      "count": 15,
+      "idf": 2.752,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "algorithms",
+      "count": 13,
+      "idf": 2.886,
+      "roles": [
+        "ml",
+        "mobile",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "c#",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "rabbitmq",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "other"
+      ]
+    },
+    {
+      "skill": "nlp",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "frontend",
+        "ml",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "kubernetes",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "backend",
+        "devops",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "postman",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "backend",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft word",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "other",
+        "product",
+        "security"
+      ]
+    },
+    {
+      "skill": "unity",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": ".net",
+      "count": 10,
+      "idf": 3.135,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "other"
+      ]
+    },
+    {
+      "skill": "java",
+      "count": 10,
+      "idf": 3.135,
+      "roles": [
+        "backend",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "wordpress",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "django",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "fullstack",
+        "mobile",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "fastapi",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "fullstack",
+        "ml",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "machine_learning",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "data",
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "nodejs",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other"
+      ]
+    },
+    {
+      "skill": "mongodb",
+      "count": 8,
+      "idf": 3.35,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "ml"
+      ]
+    },
+    {
+      "skill": "google analytics",
+      "count": 8,
+      "idf": 3.35,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "kafka",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "backend",
+        "frontend",
+        "other"
+      ]
+    },
+    {
+      "skill": "google search console",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe illustrator",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "google tag manager",
+      "count": 6,
+      "idf": 3.629,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "php",
+      "count": 5,
+      "idf": 3.807,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe premiere",
+      "count": 5,
+      "idf": 3.807,
+      "roles": [
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "mikrotik",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe after effects",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "راهکاران",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "google keyword planner",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "unit testing",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "mobile",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "entity framework",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "backend",
+        "fullstack"
+      ]
+    },
+    {
+      "skill": "c++",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ai chatbots & general assistants",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "windows server",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "a+",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "prometheus",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "computer_vision",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "ml",
+        "mobile"
+      ]
+    },
+    {
+      "skill": "microsoft powerpoint",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "product",
+        "security"
+      ]
+    },
+    {
+      "skill": "blender",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "elasticsearch",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "backend",
+        "devops"
+      ]
+    },
+    {
+      "skill": "spring",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ahrefs",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "jquery",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "frontend",
+        "fullstack"
+      ]
+    },
+    {
+      "skill": "vue",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "active directory",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "dns administration",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "prtg",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "grafana",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "routing",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "switching",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "graphql",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "google data studio",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "trello",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "sketch",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "angular",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "frontend"
+      ]
+    },
+    {
+      "skill": "flutter",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "mobile",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft visio",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "visual paradigm",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "دیدار",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "qa"
+      ]
+    },
+    {
+      "skill": "dhcp administration",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "iis",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ceph",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "voip",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "ccnp",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "altium designer",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "orcad",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "wireshark",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "security"
+      ]
+    },
+    {
+      "skill": "ssis",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ai search, research & productivity",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "ml"
+      ]
+    },
+    {
+      "skill": "speech, voice, audio & music ai",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ai infrastructure, inference & deployment",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "qlikview",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "axure",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "adobe audition",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "semrush",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "screaming frog seo spider",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "generative ai – image & design",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "autodesk maya",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    }
+  ],
+  "skill_cooccurrence_top": [
+    {
+      "a": "git",
+      "b": "sql",
+      "count": 37
+    },
+    {
+      "a": "devops",
+      "b": "networks",
+      "count": 32
+    },
+    {
+      "a": "git",
+      "b": "python",
+      "count": 29
+    },
+    {
+      "a": "devops",
+      "b": "git",
+      "count": 28
+    },
+    {
+      "a": "docker",
+      "b": "git",
+      "count": 28
+    },
+    {
+      "a": "python",
+      "b": "sql",
+      "count": 28
+    },
+    {
+      "a": "devops",
+      "b": "security",
+      "count": 27
+    },
+    {
+      "a": "devops",
+      "b": "sql",
+      "count": 26
+    },
+    {
+      "a": "docker",
+      "b": "sql",
+      "count": 25
+    },
+    {
+      "a": "devops",
+      "b": "docker",
+      "count": 23
+    },
+    {
+      "a": "git",
+      "b": "security",
+      "count": 21
+    },
+    {
+      "a": "devops",
+      "b": "linux",
+      "count": 21
+    },
+    {
+      "a": "git",
+      "b": "javascript",
+      "count": 20
+    },
+    {
+      "a": "git",
+      "b": "redis",
+      "count": 19
+    },
+    {
+      "a": "git",
+      "b": "rest api",
+      "count": 19
+    },
+    {
+      "a": "git",
+      "b": "typescript",
+      "count": 19
+    },
+    {
+      "a": "docker",
+      "b": "python",
+      "count": 19
+    },
+    {
+      "a": "networks",
+      "b": "security",
+      "count": 19
+    },
+    {
+      "a": "docker",
+      "b": "redis",
+      "count": 18
+    },
+    {
+      "a": "redis",
+      "b": "sql",
+      "count": 18
+    },
+    {
+      "a": "data_science",
+      "b": "python",
+      "count": 18
+    },
+    {
+      "a": "cloud",
+      "b": "devops",
+      "count": 18
+    },
+    {
+      "a": "docker",
+      "b": "linux",
+      "count": 17
+    },
+    {
+      "a": "security",
+      "b": "sql",
+      "count": 17
+    },
+    {
+      "a": "linux",
+      "b": "networks",
+      "count": 17
+    },
+    {
+      "a": "git",
+      "b": "react",
+      "count": 16
+    },
+    {
+      "a": "javascript",
+      "b": "typescript",
+      "count": 16
+    },
+    {
+      "a": "react",
+      "b": "typescript",
+      "count": 16
+    },
+    {
+      "a": "git",
+      "b": "linux",
+      "count": 16
+    },
+    {
+      "a": "linux",
+      "b": "security",
+      "count": 16
+    },
+    {
+      "a": "html & css",
+      "b": "javascript",
+      "count": 15
+    },
+    {
+      "a": "javascript",
+      "b": "react",
+      "count": 15
+    },
+    {
+      "a": "javascript",
+      "b": "ui_ux",
+      "count": 15
+    },
+    {
+      "a": "linux",
+      "b": "python",
+      "count": 15
+    },
+    {
+      "a": "docker",
+      "b": "security",
+      "count": 15
+    },
+    {
+      "a": "devops",
+      "b": "python",
+      "count": 15
+    },
+    {
+      "a": "android",
+      "b": "git",
+      "count": 15
+    },
+    {
+      "a": "android",
+      "b": "ios",
+      "count": 15
+    },
+    {
+      "a": "git",
+      "b": "ui_ux",
+      "count": 14
+    },
+    {
+      "a": "rest api",
+      "b": "sql",
+      "count": 14
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "built_at": "2026-12-18T15:06:17.100367+00:00",
+  "mode": "offline_ml",
+  "llm_used": false,
+  "prefer_ml": true,
+  "review_ml_loaded": true,
+  "skill_ml_loaded": true,
+  "claim_methods": {
+    "ml_tfidf": 923
+  },
+  "n_reviews": 174,
+  "n_claims": 923,
+  "n_professor_cards": 36,
+  "n_roster_faculty": 32,
+  "n_conflicts": 228,
+  "n_contradict": 134,
+  "n_support": 94,
+  "n_jobs": 220,
+  "n_jobs_with_skills": 211,
+  "n_roles": 12,
+  "n_cards_with_assessment_hints": 20,
+  "n_reviews_with_assessment_cues": 33,
+  "aspect_counts": {
+    "other": 204,
+    "grading": 161,
+    "exams": 107,
+    "teaching_quality": 104,
+    "projects": 90,
+    "difficulty": 80,
+    "materials": 44,
+    "workload": 34,
+    "behavior": 33,
+    "attendance": 26,
+    "recommendation": 22,
+    "assessment_contract": 18
+  },
+  "polarity_counts": {
+    "positive": 276,
+    "negative": 177,
+    "neutral": 399,
+    "mixed": 71
+  },
+  "review_sources": {
+    "ostadio": 132,
+    "telegram": 42
+  },
+  "coverage": {
+    "faculty_total": 32,
+    "with_reviews": 31,
+    "thin_coverage": 8,
+    "zero_reviews": [
+      "عبدالمعین اسقائی"
+    ],
+    "zero_review_count": 1,
+    "new_faculty": [
+      "عبدالمعین اسقائی",
+      "الهام چشمی خانی خانقاه",
+      "سید محمد حسینی",
+      "دارا رحمتی",
+      "محبوبه ریاحی مدوار",
+      "راضیه سالاری فرد",
+      "محبوبه صمدی",
+      "مهران علیدوست نیا",
+      "مائده مشرف دهکردی"
+    ],
+    "new_with_reviews": [
+      "الهام چشمی خانی خانقاه",
+      "سید محمد حسینی",
+      "دارا رحمتی",
+      "محبوبه ریاحی مدوار",
+      "راضیه سالاری فرد",
+      "محبوبه صمدی",
+      "مهران علیدوست نیا",
+      "مائده مشرف دهکردی"
+    ],
+    "new_without_reviews": [
+      "عبدالمعین اسقائی"
+    ],
+    "review_sources": {
+      "ostadio": 132,
+      "telegram": 42
+    },
+    "thin_professors": [
+      "علیرضا طالب پور",
+      "فریدون شمس علیئی",
+      "احمدعلی آبین",
+      "سید محمد حسینی",
+      "محبوبه ریاحی مدوار",
+      "راضیه سالاری فرد",
+      "مهران علیدوست نیا",
+      "مائده مشرف دهکردی"
+    ]
+  },
+  "artifacts": {
+    "claims": "artifacts/precomputed/review_claims.jsonl",
+    "cards": "artifacts/precomputed/professor_cards.json",
+    "conflicts": "artifacts/precomputed/claim_conflicts.json",
+    "role_index": "artifacts/precomputed/role_skill_index.json",
+    "skills": "artifacts/precomputed/job_skills.json",
+    "aliases": "artifacts/precomputed/skill_aliases.json",
+    "coverage": "artifacts/precomputed/roster_coverage.json",
+    "review_ie_model": "artifacts/models/review_ie.joblib",
+    "skill_crf_model": "artifacts/models/skill_crf.joblib",
+    "train_metrics": "artifacts/models/train_metrics.json"
+  }
+}

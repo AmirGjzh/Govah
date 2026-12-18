@@ -1,0 +1,420 @@
+[
+  {
+    "id": "g1",
+    "text": "نمره دهی خیلی سخت بود و میانترم نمره پایین داد. توصیه نمیکنم این استاد رو.",
+    "gold_aspects": ["grading", "recommendation"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "نمره دهی خیلی سخت بود و میانترم نمره پایین داد", "aspects": ["grading"], "polarity": "negative"},
+      {"text": "توصیه نمیکنم این استاد رو", "aspects": ["recommendation"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g2",
+    "text": "نحوه تدریس عالی و جزوه مفیدی دارن. اخلاقشون هم خیلی خوبه.",
+    "gold_aspects": ["teaching_quality", "materials", "behavior"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "نحوه تدریس عالی و جزوه مفیدی دارن", "aspects": ["teaching_quality", "materials"], "polarity": "positive"},
+      {"text": "اخلاقشون هم خیلی خوبه", "aspects": ["behavior"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g3",
+    "text": "روی حضور غیاب حساسن و غیبت زیاد نمره کم میکنه. امتحان ها هم سنگین بود.",
+    "gold_aspects": ["attendance", "exams", "difficulty"],
+    "gold_polarity_any": ["negative", "neutral", "mixed"],
+    "gold_assessment_cues": ["attendance_matters"],
+    "sentence_labels": [
+      {"text": "روی حضور غیاب حساسن و غیبت زیاد نمره کم میکنه", "aspects": ["attendance", "grading"], "polarity": "negative"},
+      {"text": "امتحان ها هم سنگین بود", "aspects": ["exams", "difficulty"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g4",
+    "text": "پروژه های ترم خیلی زمان بر بود ولی تدریس مسلط و روان بود.",
+    "gold_aspects": ["projects", "workload", "teaching_quality"],
+    "gold_polarity_any": ["mixed", "positive", "negative"],
+    "gold_assessment_cues": ["workload_heavy", "project_heavy"],
+    "sentence_labels": [
+      {"text": "پروژه های ترم خیلی زمان بر بود", "aspects": ["projects", "workload"], "polarity": "negative"},
+      {"text": "ولی تدریس مسلط و روان بود", "aspects": ["teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g5",
+    "text": "درس نظریه زبان‌ها و ماشین‌ها رو باهاشون داشتم. کلاس خشک نبود.",
+    "gold_course_contains": "نظریه",
+    "gold_aspects": ["teaching_quality"],
+    "gold_polarity_any": ["positive", "neutral", "mixed"],
+    "sentence_labels": [
+      {"text": "درس نظریه زبان‌ها و ماشین‌ها رو باهاشون داشتم", "aspects": ["other"], "polarity": "neutral"},
+      {"text": "کلاس خشک نبود", "aspects": ["teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g6",
+    "text": "میانترم ۱۰ نمره و پایانترم ۱۲ نمره بود. بارم بندی شفاف بود ولی حجم کار بالا.",
+    "gold_aspects": ["assessment_contract", "workload"],
+    "gold_polarity_any": ["negative", "neutral", "mixed", "positive"],
+    "gold_assessment_cues": ["midterm≈10", "final≈12", "workload_heavy"],
+    "sentence_labels": [
+      {"text": "میانترم ۱۰ نمره و پایانترم ۱۲ نمره بود", "aspects": ["assessment_contract"], "polarity": "neutral"},
+      {"text": "بارم بندی شفاف بود ولی حجم کار بالا", "aspects": ["assessment_contract", "workload"], "polarity": "mixed"}
+    ]
+  },
+  {
+    "id": "g7",
+    "text": "پیشنهاد میکنم باهاشون برنامه سازی پیشرفته بردارید. تدریس مفهومی و منظم.",
+    "gold_aspects": ["recommendation", "teaching_quality"],
+    "gold_polarity_any": ["positive"],
+    "gold_course_contains": "برنامه",
+    "sentence_labels": [
+      {"text": "پیشنهاد میکنم باهاشون برنامه سازی پیشرفته بردارید", "aspects": ["recommendation"], "polarity": "positive"},
+      {"text": "تدریس مفهومی و منظم", "aspects": ["teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g8",
+    "text": "از خوباس. حضور غیاب نمیکنه. با اسلاید درس میده. امتحان در سطح اسلایداس. خوش اخلاق و خوش برخورد و با سواد. پروژه نیمه سنگین",
+    "gold_aspects": ["attendance", "materials", "exams", "behavior", "projects", "teaching_quality"],
+    "gold_polarity_any": ["positive", "mixed", "neutral"],
+    "sentence_labels": [
+      {"text": "حضور غیاب نمیکنه", "aspects": ["attendance"], "polarity": "positive"},
+      {"text": "با اسلاید درس میده", "aspects": ["materials", "teaching_quality"], "polarity": "neutral"},
+      {"text": "امتحان در سطح اسلایداس", "aspects": ["exams"], "polarity": "neutral"},
+      {"text": "خوش اخلاق و خوش برخورد و با سواد", "aspects": ["behavior"], "polarity": "positive"},
+      {"text": "پروژه نیمه سنگین", "aspects": ["projects", "workload"], "polarity": "mixed"}
+    ]
+  },
+  {
+    "id": "g9",
+    "text": "ایشان استادی هستند که متاسفانه سطح سواد معمولی ای دارند ولی قدرت انتقال همین مقدار اندک به دانشجو رو هم ندارند و کلاس هاشون بیشتر به بیان خاطرات بی ثمر میگذره و بسیار هم بد تدریس میکنند.",
+    "gold_aspects": ["teaching_quality"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "بسیار هم بد تدریس میکنند", "aspects": ["teaching_quality"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g10",
+    "text": "به محتوای درس تسلط ندارن و خیلی اوقات تدریسشون مفهوم نیست. دربرابر سوالهای دانشجوها هم خیلی حوصله جواب دادن ندارن.",
+    "gold_aspects": ["teaching_quality", "behavior"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "به محتوای درس تسلط ندارن و خیلی اوقات تدریسشون مفهوم نیست", "aspects": ["teaching_quality"], "polarity": "negative"},
+      {"text": "دربرابر سوالهای دانشجوها هم خیلی حوصله جواب دادن ندارن", "aspects": ["behavior", "teaching_quality"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g11",
+    "text": "هرگز هرگز و به هیچ عنوان سعی کنید سمت درس های ایشون نرید مگر اینکه بتونید کل ترم خودتون رو وقف تمرین ها، پروژه و امتحانات این استاد بکنید.",
+    "gold_aspects": ["recommendation", "projects", "exams", "workload"],
+    "gold_polarity_any": ["negative"],
+    "gold_assessment_cues": ["workload_heavy", "project_heavy"],
+    "sentence_labels": [
+      {"text": "هرگز هرگز و به هیچ عنوان سعی کنید سمت درس های ایشون نرید", "aspects": ["recommendation"], "polarity": "negative"},
+      {"text": "مگر اینکه بتونید کل ترم خودتون رو وقف تمرین ها، پروژه و امتحانات این استاد بکنید", "aspects": ["projects", "exams", "workload"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g12",
+    "text": "امتحان پایانترمش خیلی سخت و تقریبا همش حفظی بود. حجم کتابش خیلی زیاد بود و تقریبا غیر ممکن بود از امتحانش نمره کامل بگیرم.",
+    "gold_aspects": ["exams", "difficulty", "materials", "workload"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "امتحان پایانترمش خیلی سخت و تقریبا همش حفظی بود", "aspects": ["exams", "difficulty"], "polarity": "negative"},
+      {"text": "حجم کتابش خیلی زیاد بود", "aspects": ["materials", "workload"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g13",
+    "text": "میانترمش رو ماکس شدم ولی از اون به بعد شل و ول شدم پایانترم و تکلیفارو خراب کردم به نظرم تدریس استاد خیلی خوب هست. ارفاق هم خیلی نمیکنند.",
+    "gold_aspects": ["teaching_quality", "grading", "exams", "projects"],
+    "gold_polarity_any": ["mixed", "positive", "negative"],
+    "sentence_labels": [
+      {"text": "به نظرم تدریس استاد خیلی خوب هست", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "ارفاق هم خیلی نمیکنند", "aspects": ["grading"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g14",
+    "text": "استاد بسیار منطقی و در عین حال سخت یا غیر انعطاف پذیری هستند. تدریسشون بسیار عالیست. ولی با وجود سختی امتحانشون بسیار منطقی نمره میدهند.",
+    "gold_aspects": ["behavior", "teaching_quality", "exams", "grading", "difficulty"],
+    "gold_polarity_any": ["positive", "mixed"],
+    "sentence_labels": [
+      {"text": "تدریسشون بسیار عالیست", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "با وجود سختی امتحانشون بسیار منطقی نمره میدهند", "aspects": ["exams", "grading", "difficulty"], "polarity": "mixed"}
+    ]
+  },
+  {
+    "id": "g15",
+    "text": "به نظرم استاد باسواد و محترمی هستن. خیلی هم خوب درس میدن!! تی‌ای ها و پروژه چندان جالب نبود متاسفانه",
+    "gold_aspects": ["teaching_quality", "behavior", "projects"],
+    "gold_polarity_any": ["mixed", "positive", "negative"],
+    "sentence_labels": [
+      {"text": "به نظرم استاد باسواد و محترمی هستن", "aspects": ["behavior"], "polarity": "positive"},
+      {"text": "خیلی هم خوب درس میدن", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "تی‌ای ها و پروژه چندان جالب نبود متاسفانه", "aspects": ["projects"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g16",
+    "text": "استاد مهربان و خوش اخلاقی هستن اما فوق العاده بد تدریس می کنن. امتحاناتشون بسیار مشکل و در نمره دادن هم چیزی در حد فاجعه هستن.",
+    "gold_aspects": ["behavior", "teaching_quality", "exams", "grading", "difficulty"],
+    "gold_polarity_any": ["mixed", "negative"],
+    "sentence_labels": [
+      {"text": "استاد مهربان و خوش اخلاقی هستن", "aspects": ["behavior"], "polarity": "positive"},
+      {"text": "فوق العاده بد تدریس می کنن", "aspects": ["teaching_quality"], "polarity": "negative"},
+      {"text": "امتحاناتشون بسیار مشکل و در نمره دادن هم چیزی در حد فاجعه هستن", "aspects": ["exams", "grading", "difficulty"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g17",
+    "text": "خوش اخلاقه و تدریسش جالبه ولی واقعا بد نمره میده و خودش به درس تسلط نداره",
+    "gold_aspects": ["behavior", "teaching_quality", "grading"],
+    "gold_polarity_any": ["mixed", "negative"],
+    "sentence_labels": [
+      {"text": "خوش اخلاقه و تدریسش جالبه", "aspects": ["behavior", "teaching_quality"], "polarity": "positive"},
+      {"text": "ولی واقعا بد نمره میده و خودش به درس تسلط نداره", "aspects": ["grading", "teaching_quality"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g18",
+    "text": "این درس بی‌نهایت بی‌برنامه بود و کلا وقت تلفی بود. البته سنگین هم نبود و پاس کردنش راحت بود",
+    "gold_aspects": ["teaching_quality", "difficulty", "workload"],
+    "gold_polarity_any": ["mixed", "negative", "positive"],
+    "sentence_labels": [
+      {"text": "این درس بی‌نهایت بی‌برنامه بود و کلا وقت تلفی بود", "aspects": ["teaching_quality"], "polarity": "negative"},
+      {"text": "البته سنگین هم نبود و پاس کردنش راحت بود", "aspects": ["difficulty"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g19",
+    "text": "شیوه تدریس ایشون از روی اسلاید های خودشون بوده. کلا خوب تدریس می کنن ممکنه برای بعضی ها خشک باشه.",
+    "gold_aspects": ["teaching_quality", "materials"],
+    "gold_polarity_any": ["positive", "mixed", "neutral"],
+    "sentence_labels": [
+      {"text": "شیوه تدریس ایشون از روی اسلاید های خودشون بوده", "aspects": ["teaching_quality", "materials"], "polarity": "neutral"},
+      {"text": "کلا خوب تدریس می کنن ممکنه برای بعضی ها خشک باشه", "aspects": ["teaching_quality"], "polarity": "mixed"}
+    ]
+  },
+  {
+    "id": "g20",
+    "text": "استاد خیلی خوب سعی میکرد مطالب رو تدریس کنه و به موقع می اومد و میرفت و نظم عجیبی سرکلاس بود.",
+    "gold_aspects": ["teaching_quality", "behavior"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "استاد خیلی خوب سعی میکرد مطالب رو تدریس کنه", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "نظم عجیبی سرکلاس بود", "aspects": ["behavior", "teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g21",
+    "text": "استاد سر کلاس حضور غیاب نمیکنن ولی میگفتن ترجیحا بعد من نیاید سرکلاس. نحوه تدریس خیلی خوبه و اگر گوش بدید به راحتی متوجه میشید.",
+    "gold_aspects": ["attendance", "teaching_quality"],
+    "gold_polarity_any": ["positive", "mixed", "neutral"],
+    "sentence_labels": [
+      {"text": "استاد سر کلاس حضور غیاب نمیکنن", "aspects": ["attendance"], "polarity": "positive"},
+      {"text": "نحوه تدریس خیلی خوبه و اگر گوش بدید به راحتی متوجه میشید", "aspects": ["teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g22",
+    "text": "نمره دهی افتضاح بود و اعتراض قبول نمیکردن. تدریس هم خسته کننده بود. توصیه نمیکنم.",
+    "gold_aspects": ["grading", "teaching_quality", "recommendation"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "نمره دهی افتضاح بود و اعتراض قبول نمیکردن", "aspects": ["grading"], "polarity": "negative"},
+      {"text": "تدریس هم خسته کننده بود", "aspects": ["teaching_quality"], "polarity": "negative"},
+      {"text": "توصیه نمیکنم", "aspects": ["recommendation"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g23",
+    "text": "نحوه تدریسشون عالی و فن بیان خوبی دارن. کلاس مفیدی بود.",
+    "gold_aspects": ["teaching_quality"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "نحوه تدریسشون عالی و فن بیان خوبی دارن", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "کلاس مفیدی بود", "aspects": ["teaching_quality"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g24",
+    "text": "منبع درس کتاب موریس مانو بود و جزوه سر کلاس میگفتن بنویسید. بارم میانترم ۸ نمره و پروژه ۴ نمره.",
+    "gold_aspects": ["materials", "assessment_contract", "projects"],
+    "gold_polarity_any": ["neutral", "mixed", "positive"],
+    "gold_assessment_cues": ["midterm≈8"],
+    "sentence_labels": [
+      {"text": "منبع درس کتاب موریس مانو بود و جزوه سر کلاس میگفتن بنویسید", "aspects": ["materials"], "polarity": "neutral"},
+      {"text": "بارم میانترم ۸ نمره و پروژه ۴ نمره", "aspects": ["assessment_contract", "projects"], "polarity": "neutral"}
+    ]
+  },
+  {
+    "id": "g25",
+    "text": "تکالیف هفتگی زیاد بود و حجم کار واقعا بالا. ولی نمره دهی منصفانه و ارفاق داشتند.",
+    "gold_aspects": ["projects", "workload", "grading"],
+    "gold_polarity_any": ["mixed", "positive", "negative"],
+    "gold_assessment_cues": ["workload_heavy"],
+    "sentence_labels": [
+      {"text": "تکالیف هفتگی زیاد بود و حجم کار واقعا بالا", "aspects": ["projects", "workload"], "polarity": "negative"},
+      {"text": "ولی نمره دهی منصفانه و ارفاق داشتند", "aspects": ["grading"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g26",
+    "text": "کوئیزهای سر کلاس سخت بود ولی نمونه سوال امتحان پایانترم مفید بود.",
+    "gold_aspects": ["exams", "difficulty", "materials"],
+    "gold_polarity_any": ["mixed", "positive", "negative"],
+    "sentence_labels": [
+      {"text": "کوئیزهای سر کلاس سخت بود", "aspects": ["exams", "difficulty"], "polarity": "negative"},
+      {"text": "ولی نمونه سوال امتحان پایانترم مفید بود", "aspects": ["exams", "materials"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g27",
+    "text": "برخورد استاد با دانشجو محترمانه است و تبعیض قائل نمیشه. پیشنهاد میکنم بردارید.",
+    "gold_aspects": ["behavior", "recommendation"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "برخورد استاد با دانشجو محترمانه است و تبعیض قائل نمیشه", "aspects": ["behavior"], "polarity": "positive"},
+      {"text": "پیشنهاد میکنم بردارید", "aspects": ["recommendation"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g28",
+    "text": "آزمایشگاه خیلی زمان بر و سنگین بود. تمرینات هم هر هفته باید تحویل میدادیم.",
+    "gold_aspects": ["projects", "workload"],
+    "gold_polarity_any": ["negative"],
+    "gold_assessment_cues": ["workload_heavy", "project_heavy"],
+    "sentence_labels": [
+      {"text": "آزمایشگاه خیلی زمان بر و سنگین بود", "aspects": ["projects", "workload"], "polarity": "negative"},
+      {"text": "تمرینات هم هر هفته باید تحویل میدادیم", "aspects": ["projects", "workload"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g29",
+    "text": "سطح درس بالا و مفاهیم گنگ بیان میشد. اسلایدها هم ناقص بود.",
+    "gold_aspects": ["difficulty", "teaching_quality", "materials"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "سطح درس بالا و مفاهیم گنگ بیان میشد", "aspects": ["difficulty", "teaching_quality"], "polarity": "negative"},
+      {"text": "اسلایدها هم ناقص بود", "aspects": ["materials"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g30",
+    "text": "نمره دهی دست باز بود و میانگین نمره کلاس بالا. حضور و غیاب اجباری نبود.",
+    "gold_aspects": ["grading", "attendance"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "نمره دهی دست باز بود و میانگین نمره کلاس بالا", "aspects": ["grading"], "polarity": "positive"},
+      {"text": "حضور و غیاب اجباری نبود", "aspects": ["attendance"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g31",
+    "text": "سیلابس شفاف نبود و منبع مشخصی معرفی نکردند. فقط چند تا پاورپوینت دادن.",
+    "gold_aspects": ["materials"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "سیلابس شفاف نبود و منبع مشخصی معرفی نکردند", "aspects": ["materials"], "polarity": "negative"},
+      {"text": "فقط چند تا پاورپوینت دادن", "aspects": ["materials"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g32",
+    "text": "درس مدارهای منطقی باهاشون داشتم. میانترم حذف بود و همه نمره روی پایانترم و پروژه.",
+    "gold_aspects": ["assessment_contract", "exams", "projects"],
+    "gold_polarity_any": ["neutral", "mixed"],
+    "gold_course_contains": "مدار",
+    "gold_assessment_cues": ["project_heavy"],
+    "sentence_labels": [
+      {"text": "درس مدارهای منطقی باهاشون داشتم", "aspects": ["other"], "polarity": "neutral"},
+      {"text": "میانترم حذف بود و همه نمره روی پایانترم و پروژه", "aspects": ["assessment_contract", "exams", "projects"], "polarity": "neutral"}
+    ]
+  },
+  {
+    "id": "g33",
+    "text": "سخت گیر نمره هستن و اعتراض فایده نداره. برندارید مگر مجبورید.",
+    "gold_aspects": ["grading", "recommendation"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "سخت گیر نمره هستن و اعتراض فایده نداره", "aspects": ["grading"], "polarity": "negative"},
+      {"text": "برندارید مگر مجبورید", "aspects": ["recommendation"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g34",
+    "text": "کلاس خشک نبود و انتقال مطلب عالی. جزوه مرتب و ویدیو هم داشتن.",
+    "gold_aspects": ["teaching_quality", "materials"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "کلاس خشک نبود و انتقال مطلب عالی", "aspects": ["teaching_quality"], "polarity": "positive"},
+      {"text": "جزوه مرتب و ویدیو هم داشتن", "aspects": ["materials"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g35",
+    "text": "حجم کار سبک بود و وقت زیادی نمیگرفت. امتحان هم نسبتا آسان بود.",
+    "gold_aspects": ["workload", "exams", "difficulty"],
+    "gold_polarity_any": ["positive"],
+    "gold_assessment_cues": ["workload_light"],
+    "sentence_labels": [
+      {"text": "حجم کار سبک بود و وقت زیادی نمیگرفت", "aspects": ["workload"], "polarity": "positive"},
+      {"text": "امتحان هم نسبتا آسان بود", "aspects": ["exams", "difficulty"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g36",
+    "text": "رو غیبت حساسیت زیادی ندارند و نمره حضور خیلی کم است. ولی تدریس ضعیف بود.",
+    "gold_aspects": ["attendance", "teaching_quality", "grading"],
+    "gold_polarity_any": ["mixed", "negative"],
+    "sentence_labels": [
+      {"text": "رو غیبت حساسیت زیادی ندارند و نمره حضور خیلی کم است", "aspects": ["attendance", "grading"], "polarity": "positive"},
+      {"text": "ولی تدریس ضعیف بود", "aspects": ["teaching_quality"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g37",
+    "text": "بهترین استاد گروه هستند از تمامی جهات. پیشنهاد میکنم حتما باهاشون درس بردارید.",
+    "gold_aspects": ["recommendation", "teaching_quality", "behavior"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "بهترین استاد گروه هستند از تمامی جهات", "aspects": ["teaching_quality", "behavior"], "polarity": "positive"},
+      {"text": "پیشنهاد میکنم حتما باهاشون درس بردارید", "aspects": ["recommendation"], "polarity": "positive"}
+    ]
+  },
+  {
+    "id": "g38",
+    "text": "پروژه‌های ترم خیلی سنگین بود و بخش زیادی از نمره روی پروژه بود. ارفاق نداشتند.",
+    "gold_aspects": ["projects", "workload", "assessment_contract", "grading"],
+    "gold_polarity_any": ["negative"],
+    "gold_assessment_cues": ["project_heavy", "workload_heavy"],
+    "sentence_labels": [
+      {"text": "پروژه‌های ترم خیلی سنگین بود و بخش زیادی از نمره روی پروژه بود", "aspects": ["projects", "workload", "assessment_contract"], "polarity": "negative"},
+      {"text": "ارفاق نداشتند", "aspects": ["grading"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g39",
+    "text": "فن بیان ضعیف و از روی پاور میخوندن. کلاس خسته کننده و گنگ بود.",
+    "gold_aspects": ["teaching_quality", "materials", "difficulty"],
+    "gold_polarity_any": ["negative"],
+    "sentence_labels": [
+      {"text": "فن بیان ضعیف و از روی پاور میخوندن", "aspects": ["teaching_quality", "materials"], "polarity": "negative"},
+      {"text": "کلاس خسته کننده و گنگ بود", "aspects": ["teaching_quality", "difficulty"], "polarity": "negative"}
+    ]
+  },
+  {
+    "id": "g40",
+    "text": "در کل استاد خوبی هستن من از برخورد این استاد خوشم میاد و نمره منصفانه میدن.",
+    "gold_aspects": ["behavior", "grading"],
+    "gold_polarity_any": ["positive"],
+    "sentence_labels": [
+      {"text": "در کل استاد خوبی هستن من از برخورد این استاد خوشم میاد", "aspects": ["behavior"], "polarity": "positive"},
+      {"text": "و نمره منصفانه میدن", "aspects": ["grading"], "polarity": "positive"}
+    ]
+  }
+]

@@ -1,0 +1,1128 @@
+{
+  "n_jobs": 220,
+  "n_jobs_with_skills": 211,
+  "global_skills": [
+    {
+      "skill": "git",
+      "count": 65,
+      "idf": 1.478,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "sql",
+      "count": 63,
+      "idf": 1.502,
+      "roles": [
+        "backend",
+        "data",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "product",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "devops",
+      "count": 62,
+      "idf": 1.515,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "networks",
+      "count": 59,
+      "idf": 1.554,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "ui_ux",
+      "count": 52,
+      "idf": 1.655,
+      "roles": [
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "python",
+      "count": 46,
+      "idf": 1.755,
+      "roles": [
+        "backend",
+        "data",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "security",
+      "count": 39,
+      "idf": 1.893,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "docker",
+      "count": 35,
+      "idf": 1.986,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "javascript",
+      "count": 31,
+      "idf": 2.091,
+      "roles": [
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "data_science",
+      "count": 29,
+      "idf": 2.15,
+      "roles": [
+        "data",
+        "ml",
+        "mobile",
+        "other",
+        "product",
+        "qa"
+      ]
+    },
+    {
+      "skill": "android",
+      "count": 29,
+      "idf": 2.15,
+      "roles": [
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "cloud",
+      "count": 28,
+      "idf": 2.181,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "linux",
+      "count": 27,
+      "idf": 2.214,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "rest api",
+      "count": 26,
+      "idf": 2.247,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "ml",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "react",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "devops",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "jira",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "frontend",
+        "other",
+        "product",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft excel",
+      "count": 24,
+      "idf": 2.319,
+      "roles": [
+        "other",
+        "product",
+        "qa",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "typescript",
+      "count": 22,
+      "idf": 2.398,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ios",
+      "count": 22,
+      "idf": 2.398,
+      "roles": [
+        "fullstack",
+        "mobile",
+        "other",
+        "product",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "redis",
+      "count": 20,
+      "idf": 2.485,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "html & css",
+      "count": 18,
+      "idf": 2.582,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "other",
+        "product"
+      ]
+    },
+    {
+      "skill": "adobe photoshop",
+      "count": 18,
+      "idf": 2.582,
+      "roles": [
+        "other",
+        "security",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "microservices",
+      "count": 16,
+      "idf": 2.691,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "ml",
+        "other",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "selenium",
+      "count": 15,
+      "idf": 2.752,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "algorithms",
+      "count": 13,
+      "idf": 2.886,
+      "roles": [
+        "ml",
+        "mobile",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "c#",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "rabbitmq",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "devops",
+        "frontend",
+        "fullstack",
+        "other"
+      ]
+    },
+    {
+      "skill": "nlp",
+      "count": 12,
+      "idf": 2.962,
+      "roles": [
+        "backend",
+        "frontend",
+        "ml",
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "kubernetes",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "backend",
+        "devops",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "postman",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "backend",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft word",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "other",
+        "product",
+        "security"
+      ]
+    },
+    {
+      "skill": "unity",
+      "count": 11,
+      "idf": 3.045,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": ".net",
+      "count": 10,
+      "idf": 3.135,
+      "roles": [
+        "backend",
+        "devops",
+        "fullstack",
+        "other"
+      ]
+    },
+    {
+      "skill": "java",
+      "count": 10,
+      "idf": 3.135,
+      "roles": [
+        "backend",
+        "mobile",
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "wordpress",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "django",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "fullstack",
+        "mobile",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "fastapi",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "fullstack",
+        "ml",
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "machine_learning",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "data",
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "nodejs",
+      "count": 9,
+      "idf": 3.236,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "mobile",
+        "other"
+      ]
+    },
+    {
+      "skill": "mongodb",
+      "count": 8,
+      "idf": 3.35,
+      "roles": [
+        "backend",
+        "frontend",
+        "fullstack",
+        "ml"
+      ]
+    },
+    {
+      "skill": "google analytics",
+      "count": 8,
+      "idf": 3.35,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "kafka",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "backend",
+        "frontend",
+        "other"
+      ]
+    },
+    {
+      "skill": "google search console",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe illustrator",
+      "count": 7,
+      "idf": 3.479,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "google tag manager",
+      "count": 6,
+      "idf": 3.629,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "php",
+      "count": 5,
+      "idf": 3.807,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe premiere",
+      "count": 5,
+      "idf": 3.807,
+      "roles": [
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "mikrotik",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "adobe after effects",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "راهکاران",
+      "count": 4,
+      "idf": 4.025,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "google keyword planner",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "unit testing",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "mobile",
+        "qa",
+        "security"
+      ]
+    },
+    {
+      "skill": "entity framework",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "backend",
+        "fullstack"
+      ]
+    },
+    {
+      "skill": "c++",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ai chatbots & general assistants",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "qa",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "windows server",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "a+",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "prometheus",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "computer_vision",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "ml",
+        "mobile"
+      ]
+    },
+    {
+      "skill": "microsoft powerpoint",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "product",
+        "security"
+      ]
+    },
+    {
+      "skill": "blender",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "other",
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "elasticsearch",
+      "count": 3,
+      "idf": 4.309,
+      "roles": [
+        "backend",
+        "devops"
+      ]
+    },
+    {
+      "skill": "spring",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other",
+        "qa"
+      ]
+    },
+    {
+      "skill": "ahrefs",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "jquery",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "frontend",
+        "fullstack"
+      ]
+    },
+    {
+      "skill": "vue",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "active directory",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "dns administration",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "prtg",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops",
+        "other"
+      ]
+    },
+    {
+      "skill": "grafana",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "routing",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "switching",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "graphql",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "other",
+        "security"
+      ]
+    },
+    {
+      "skill": "google data studio",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "ml",
+        "other"
+      ]
+    },
+    {
+      "skill": "trello",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "sketch",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "angular",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "frontend"
+      ]
+    },
+    {
+      "skill": "flutter",
+      "count": 2,
+      "idf": 4.71,
+      "roles": [
+        "mobile",
+        "qa"
+      ]
+    },
+    {
+      "skill": "microsoft visio",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "visual paradigm",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "دیدار",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "qa"
+      ]
+    },
+    {
+      "skill": "dhcp administration",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "iis",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ceph",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "voip",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "devops"
+      ]
+    },
+    {
+      "skill": "ccnp",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "altium designer",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "orcad",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "wireshark",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "security"
+      ]
+    },
+    {
+      "skill": "ssis",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ai search, research & productivity",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "ml"
+      ]
+    },
+    {
+      "skill": "speech, voice, audio & music ai",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "ai infrastructure, inference & deployment",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "qlikview",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "product"
+      ]
+    },
+    {
+      "skill": "axure",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "ui_ux"
+      ]
+    },
+    {
+      "skill": "adobe audition",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "semrush",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "screaming frog seo spider",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "generative ai – image & design",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    },
+    {
+      "skill": "autodesk maya",
+      "count": 1,
+      "idf": 5.398,
+      "roles": [
+        "other"
+      ]
+    }
+  ],
+  "n_roles": 12,
+  "skill_cooccurrence_top": [
+    {
+      "a": "git",
+      "b": "sql",
+      "count": 37
+    },
+    {
+      "a": "devops",
+      "b": "networks",
+      "count": 32
+    },
+    {
+      "a": "git",
+      "b": "python",
+      "count": 29
+    },
+    {
+      "a": "devops",
+      "b": "git",
+      "count": 28
+    },
+    {
+      "a": "docker",
+      "b": "git",
+      "count": 28
+    },
+    {
+      "a": "python",
+      "b": "sql",
+      "count": 28
+    },
+    {
+      "a": "devops",
+      "b": "security",
+      "count": 27
+    },
+    {
+      "a": "devops",
+      "b": "sql",
+      "count": 26
+    },
+    {
+      "a": "docker",
+      "b": "sql",
+      "count": 25
+    },
+    {
+      "a": "devops",
+      "b": "docker",
+      "count": 23
+    },
+    {
+      "a": "git",
+      "b": "security",
+      "count": 21
+    },
+    {
+      "a": "devops",
+      "b": "linux",
+      "count": 21
+    },
+    {
+      "a": "git",
+      "b": "javascript",
+      "count": 20
+    },
+    {
+      "a": "git",
+      "b": "redis",
+      "count": 19
+    },
+    {
+      "a": "git",
+      "b": "rest api",
+      "count": 19
+    },
+    {
+      "a": "git",
+      "b": "typescript",
+      "count": 19
+    },
+    {
+      "a": "docker",
+      "b": "python",
+      "count": 19
+    },
+    {
+      "a": "networks",
+      "b": "security",
+      "count": 19
+    },
+    {
+      "a": "docker",
+      "b": "redis",
+      "count": 18
+    },
+    {
+      "a": "redis",
+      "b": "sql",
+      "count": 18
+    }
+  ]
+}

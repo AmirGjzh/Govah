@@ -1,0 +1,938 @@
+{
+  "built_at": "2026-11-06T14:47:18Z",
+  "faculty_count": 32,
+  "faculty_page": "https://cse.sbu.ac.ir/faculty-list",
+  "ostadio_note": "9 new official faculty names have NO Ostadio profile (searched university_id=352 ± faculty_id=164 with soft variants).",
+  "telegram_note": "Loose rematch on asatidebeheshti: 42 rows / 32 unique posts.",
+  "summary": {
+    "with_ostadio_profile": 23,
+    "with_ostadio_reviews": 23,
+    "with_telegram_matches": 21,
+    "zero_reviews": [
+      "عبدالمعین اسقائی"
+    ],
+    "zero_reviews_and_no_bio_or_lab": [],
+    "ostadio_reviews_total_matched": 118,
+    "telegram_reviews_total": 42
+  },
+  "faculty": [
+    {
+      "name": "آرمین سلیمی بدر",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "49319",
+      "ostadio_name": "آرمين سليمي بدر",
+      "ostadio_url": "https://ostadio.net/professors/49319/%D8%A2%D8%B1%D9%85%DB%8C%D9%86-%D8%B3%D9%84%DB%8C%D9%85%DB%8C-%D8%A8%D8%AF%D8%B1",
+      "ostadio_overall_rating": 3.2,
+      "ostadio_reviews_count": 5,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~a_salimibadr",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/49319/%D8%A2%D8%B1%D9%85%DB%8C%D9%86-%D8%B3%D9%84%DB%8C%D9%85%DB%8C-%D8%A8%D8%AF%D8%B1",
+          "type": "ostadio",
+          "ostadio_id": "49319",
+          "overall_rating": 3.2
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "مجتبی وحیدی اصل",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "17108",
+      "ostadio_name": "مجتبی وحیدی اصل",
+      "ostadio_url": "https://ostadio.net/professors/17108/%D9%85%D8%AC%D8%AA%D8%A8%DB%8C-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D8%A7%D8%B5%D9%84",
+      "ostadio_overall_rating": 4.0,
+      "ostadio_reviews_count": 9,
+      "telegram_reviews_count": 3,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~mo_vahidi",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/17108/%D9%85%D8%AC%D8%AA%D8%A8%DB%8C-%D9%88%D8%AD%DB%8C%D8%AF%DB%8C-%D8%A7%D8%B5%D9%84",
+          "type": "ostadio",
+          "ostadio_id": "17108",
+          "overall_rating": 4.0
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "محمود نشاطی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "16183",
+      "ostadio_name": "محمود نشاطی",
+      "ostadio_url": "https://ostadio.net/professors/16183/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%86%D8%B4%D8%A7%D8%B7%DB%8C",
+      "ostadio_overall_rating": 2.3,
+      "ostadio_reviews_count": 7,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_neshati",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/16183/%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%86%D8%B4%D8%A7%D8%B7%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "16183",
+          "overall_rating": 2.3
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "کیوان ناوی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "15996",
+      "ostadio_name": "کیوان ناوی",
+      "ostadio_url": "https://ostadio.net/professors/15996/%DA%A9%DB%8C%D9%88%D8%A7%D9%86-%D9%86%D8%A7%D9%88%DB%8C",
+      "ostadio_overall_rating": 3.4,
+      "ostadio_reviews_count": 11,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~navi",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/15996/%DA%A9%DB%8C%D9%88%D8%A7%D9%86-%D9%86%D8%A7%D9%88%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "15996",
+          "overall_rating": 3.4
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "اسلام ناظمی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "15970",
+      "ostadio_name": "اسلام ناظمی",
+      "ostadio_url": "https://ostadio.net/professors/15970/%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%A7%D8%B8%D9%85%DB%8C",
+      "ostadio_overall_rating": 3.8,
+      "ostadio_reviews_count": 2,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/15970/%D8%A7%D8%B3%D9%84%D8%A7%D9%85-%D9%86%D8%A7%D8%B8%D9%85%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "15970",
+          "overall_rating": 3.8
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "حمیدرضا مهدیانی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "15372",
+      "ostadio_name": "حمیدرضا مهدیانی",
+      "ostadio_url": "https://ostadio.net/professors/15372/%D8%AD%D9%85%DB%8C%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D8%AF%DB%8C%D8%A7%D9%86%DB%8C",
+      "ostadio_overall_rating": 3.3,
+      "ostadio_reviews_count": 5,
+      "telegram_reviews_count": 5,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~mahdiani",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/15372/%D8%AD%D9%85%DB%8C%D8%AF%D8%B1%D8%B6%D8%A7-%D9%85%D9%87%D8%AF%DB%8C%D8%A7%D9%86%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "15372",
+          "overall_rating": 3.3
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "حامد ملک",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "15068",
+      "ostadio_name": "حامد ملک",
+      "ostadio_url": "https://ostadio.net/professors/15068/%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D9%84%DA%A9",
+      "ostadio_overall_rating": 3.3,
+      "ostadio_reviews_count": 6,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~h_malek",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/15068/%D8%AD%D8%A7%D9%85%D8%AF-%D9%85%D9%84%DA%A9",
+          "type": "ostadio",
+          "ostadio_id": "15068",
+          "overall_rating": 3.3
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "رامک قوامی زاده میبدی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "12824",
+      "ostadio_name": "رامک قوامی زاده میبدی",
+      "ostadio_url": "https://ostadio.net/professors/12824/%D8%B1%D8%A7%D9%85%DA%A9-%D9%82%D9%88%D8%A7%D9%85%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%DB%8C%D8%A8%D8%AF%DB%8C",
+      "ostadio_overall_rating": 4.0,
+      "ostadio_reviews_count": 4,
+      "telegram_reviews_count": 5,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~r-ghavami",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/12824/%D8%B1%D8%A7%D9%85%DA%A9-%D9%82%D9%88%D8%A7%D9%85%DB%8C-%D8%B2%D8%A7%D8%AF%D9%87-%D9%85%DB%8C%D8%A8%D8%AF%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "12824",
+          "overall_rating": 4.0
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "صادق علی اکبری",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "11237",
+      "ostadio_name": "صادق علی اکبری",
+      "ostadio_url": "https://ostadio.net/professors/11237/%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%DB%8C-%D8%A7%DA%A9%D8%A8%D8%B1%DB%8C",
+      "ostadio_overall_rating": 4.0,
+      "ostadio_reviews_count": 11,
+      "telegram_reviews_count": 4,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~s_aliakbary",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/11237/%D8%B5%D8%A7%D8%AF%D9%82-%D8%B9%D9%84%DB%8C-%D8%A7%DA%A9%D8%A8%D8%B1%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "11237",
+          "overall_rating": 4.0
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "سید حسین عطارزاده نیاکی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "11088",
+      "ostadio_name": "سید حسین عطارزاده نیاکی",
+      "ostadio_url": "https://ostadio.net/professors/11088/%D8%B3%DB%8C%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B9%D8%B7%D8%A7%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D9%86%DB%8C%D8%A7%DA%A9%DB%8C",
+      "ostadio_overall_rating": 3.0,
+      "ostadio_reviews_count": 6,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~h_attarzadeh",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/11088/%D8%B3%DB%8C%D8%AF-%D8%AD%D8%B3%DB%8C%D9%86-%D8%B9%D8%B7%D8%A7%D8%B1%D8%B2%D8%A7%D8%AF%D9%87-%D9%86%DB%8C%D8%A7%DA%A9%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "11088",
+          "overall_rating": 3.0
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "منیره عبدوس",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "10849",
+      "ostadio_name": "منیره عبدوس",
+      "ostadio_url": "https://ostadio.net/professors/10849/%D9%85%D9%86%DB%8C%D8%B1%D9%87-%D8%B9%D8%A8%D8%AF%D9%88%D8%B3",
+      "ostadio_overall_rating": 2.6,
+      "ostadio_reviews_count": 8,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_abdoos",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/10849/%D9%85%D9%86%DB%8C%D8%B1%D9%87-%D8%B9%D8%A8%D8%AF%D9%88%D8%B3",
+          "type": "ostadio",
+          "ostadio_id": "10849",
+          "overall_rating": 2.6
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "مقصود عباسپور",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "10701",
+      "ostadio_name": "مقصود عباسپور",
+      "ostadio_url": "https://ostadio.net/professors/10701/%D9%85%D9%82%D8%B5%D9%88%D8%AF-%D8%B9%D8%A8%D8%A7%D8%B3%D9%BE%D9%88%D8%B1",
+      "ostadio_overall_rating": 2.9,
+      "ostadio_reviews_count": 2,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~maghsoud",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/10701/%D9%85%D9%82%D8%B5%D9%88%D8%AF-%D8%B9%D8%A8%D8%A7%D8%B3%D9%BE%D9%88%D8%B1",
+          "type": "ostadio",
+          "ostadio_id": "10701",
+          "overall_rating": 2.9
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "علیرضا طالب پور",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "10261",
+      "ostadio_name": "علیرضا طالب پور",
+      "ostadio_url": "https://ostadio.net/professors/10261/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%B7%D8%A7%D9%84%D8%A8-%D9%BE%D9%88%D8%B1",
+      "ostadio_overall_rating": 3.8,
+      "ostadio_reviews_count": 1,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~talebpour",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/10261/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%B7%D8%A7%D9%84%D8%A8-%D9%BE%D9%88%D8%B1",
+          "type": "ostadio",
+          "ostadio_id": "10261",
+          "overall_rating": 3.8
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "فرشاد صفایی سمنانی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "10055",
+      "ostadio_name": "فرشاد صفایی سمنانی",
+      "ostadio_url": "https://ostadio.net/professors/10055/%D9%81%D8%B1%D8%B4%D8%A7%D8%AF-%D8%B5%D9%81%D8%A7%DB%8C%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86%DB%8C",
+      "ostadio_overall_rating": 2.1,
+      "ostadio_reviews_count": 7,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~f_safaei",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/10055/%D9%81%D8%B1%D8%B4%D8%A7%D8%AF-%D8%B5%D9%81%D8%A7%DB%8C%DB%8C-%D8%B3%D9%85%D9%86%D8%A7%D9%86%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "10055",
+          "overall_rating": 2.1
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "فریدون شمس علیئی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "9375",
+      "ostadio_name": "فریدون شمس علیئی",
+      "ostadio_url": "https://ostadio.net/professors/9375/%D9%81%D8%B1%DB%8C%D8%AF%D9%88%D9%86-%D8%B4%D9%85%D8%B3-%D8%B9%D9%84%DB%8C%D8%A6%DB%8C",
+      "ostadio_overall_rating": 2.1,
+      "ostadio_reviews_count": 2,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~f_shams",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/9375/%D9%81%D8%B1%DB%8C%D8%AF%D9%88%D9%86-%D8%B4%D9%85%D8%B3-%D8%B9%D9%84%DB%8C%D8%A6%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "9375",
+          "overall_rating": 2.1
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "مهرنوش شمس فرد",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "9376",
+      "ostadio_name": "مهرنوش شمس فرد",
+      "ostadio_url": "https://ostadio.net/professors/9376/%D9%85%D9%87%D8%B1%D9%86%D9%88%D8%B4-%D8%B4%D9%85%D8%B3-%D9%81%D8%B1%D8%AF",
+      "ostadio_overall_rating": 3.8,
+      "ostadio_reviews_count": 4,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m-shams",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/9376/%D9%85%D9%87%D8%B1%D9%86%D9%88%D8%B4-%D8%B4%D9%85%D8%B3-%D9%81%D8%B1%D8%AF",
+          "type": "ostadio",
+          "ostadio_id": "9376",
+          "overall_rating": 3.8
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "یاسر شکفته",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "9323",
+      "ostadio_name": "یاسر شکفته",
+      "ostadio_url": "https://ostadio.net/professors/9323/%DB%8C%D8%A7%D8%B3%D8%B1-%D8%B4%DA%A9%D9%81%D8%AA%D9%87",
+      "ostadio_overall_rating": 3.4,
+      "ostadio_reviews_count": 4,
+      "telegram_reviews_count": 2,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~y_shekofteh",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/9323/%DB%8C%D8%A7%D8%B3%D8%B1-%D8%B4%DA%A9%D9%81%D8%AA%D9%87",
+          "type": "ostadio",
+          "ostadio_id": "9323",
+          "overall_rating": 3.4
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "علیرضا شاملی سندی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "8915",
+      "ostadio_name": "علیرضا شاملی سندی",
+      "ostadio_url": "https://ostadio.net/professors/8915/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%85%D9%84%DB%8C-%D8%B3%D9%86%D8%AF%DB%8C",
+      "ostadio_overall_rating": 2.4,
+      "ostadio_reviews_count": 3,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~a_shameli",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/8915/%D8%B9%D9%84%DB%8C%D8%B1%D8%B6%D8%A7-%D8%B4%D8%A7%D9%85%D9%84%DB%8C-%D8%B3%D9%86%D8%AF%DB%8C",
+          "type": "ostadio",
+          "ostadio_id": "8915",
+          "overall_rating": 2.4
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "عبدالمعین اسقائی",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~a_esghaei",
+          "type": "official_bio"
+        }
+      ],
+      "status": "official_bio_only"
+    },
+    {
+      "name": "الهام چشمی خانی خانقاه",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 3,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~e_cheshmikhani",
+          "type": "official_bio"
+        },
+        {
+          "title": "آزمایشگاه پردازش در حافظه (سرپرست)",
+          "url": "https://cse.sbu.ac.ir/dspim",
+          "type": "lab"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "حسن حقیقی",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "5423",
+      "ostadio_name": "حسن حقیقی",
+      "ostadio_url": "https://ostadio.net/professors/5423/%D8%AD%D8%B3%D9%86-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-2",
+      "ostadio_overall_rating": 3.5,
+      "ostadio_reviews_count": 6,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~h_haghighi",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/5423/%D8%AD%D8%B3%D9%86-%D8%AD%D9%82%DB%8C%D9%82%DB%8C-2",
+          "type": "ostadio",
+          "ostadio_id": "5423",
+          "overall_rating": 3.5
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "علی جهانیان",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "4492",
+      "ostadio_name": "علی جهانیان",
+      "ostadio_url": "https://ostadio.net/professors/4492/%D8%B9%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C%D8%A7%D9%86",
+      "ostadio_overall_rating": 3.9,
+      "ostadio_reviews_count": 7,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~jahanian",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/4492/%D8%B9%D9%84%DB%8C-%D8%AC%D9%87%D8%A7%D9%86%DB%8C%D8%A7%D9%86",
+          "type": "ostadio",
+          "ostadio_id": "4492",
+          "overall_rating": 3.9
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "قاسم جابری پور",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "4038",
+      "ostadio_name": "قاسم جابری پور",
+      "ostadio_url": "https://ostadio.net/professors/4038/%D9%82%D8%A7%D8%B3%D9%85-%D8%AC%D8%A7%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1",
+      "ostadio_overall_rating": 2.4,
+      "ostadio_reviews_count": 3,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/4038/%D9%82%D8%A7%D8%B3%D9%85-%D8%AC%D8%A7%D8%A8%D8%B1%DB%8C-%D9%BE%D9%88%D8%B1",
+          "type": "ostadio",
+          "ostadio_id": "4038",
+          "overall_rating": 2.4
+        },
+        {
+          "title": "لیست بازنشستگان دانشکده",
+          "url": "https://cse.sbu.ac.ir/retired-list",
+          "type": "retired_list"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "احمدعلی آبین",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "1898",
+      "ostadio_name": "احمدعلی آبین",
+      "ostadio_url": "https://ostadio.net/professors/1898/%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D8%A2%D8%A8%DB%8C%D9%86",
+      "ostadio_overall_rating": 2.3,
+      "ostadio_reviews_count": 2,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~a_abin",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/1898/%D8%A7%D8%AD%D9%85%D8%AF%D8%B9%D9%84%DB%8C-%D8%A2%D8%A8%DB%8C%D9%86",
+          "type": "ostadio",
+          "ostadio_id": "1898",
+          "overall_rating": 2.3
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "محسن ابراهیمی مقدم",
+      "is_new_vs_previous_ostadio27": false,
+      "ostadio_id": "102",
+      "ostadio_name": "محسن ابراهیمی مقدم",
+      "ostadio_url": "https://ostadio.net/professors/102/%D9%85%D8%AD%D8%B3%D9%86-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85%DB%8C-%D9%85%D9%82%D8%AF%D9%85",
+      "ostadio_overall_rating": 3.3,
+      "ostadio_reviews_count": 3,
+      "telegram_reviews_count": 0,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_moghadam",
+          "type": "official_bio"
+        },
+        {
+          "title": "Ostadio",
+          "url": "https://ostadio.net/professors/102/%D9%85%D8%AD%D8%B3%D9%86-%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%DB%8C%D9%85%DB%8C-%D9%85%D9%82%D8%AF%D9%85",
+          "type": "ostadio",
+          "ostadio_id": "102",
+          "overall_rating": 3.3
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "سید محمد حسینی",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m-hosseini",
+          "type": "official_bio"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "دارا رحمتی",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 3,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~d_rahmati",
+          "type": "official_bio"
+        },
+        {
+          "title": "آزمایشگاه شتاب‌دهنده‌های سخت‌افزاری (سرپرست)",
+          "url": "https://cse.sbu.ac.ir/%D8%B4%D8%AA%D8%A7%D8%A8%E2%80%8C%D8%AF%D9%87%D9%86%D8%AF%D9%87%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%B3%D8%AE%D8%AA%E2%80%8C%D8%A7%D9%81%D8%B2%D8%A7%D8%B1%DB%8C",
+          "type": "lab"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "محبوبه ریاحی مدوار",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_riahi",
+          "type": "official_bio"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "راضیه سالاری فرد",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 2,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~r_salarifard",
+          "type": "official_bio"
+        },
+        {
+          "title": "نمایه ElmNet",
+          "url": "https://elmnet.ir/author/%d8%b1%d8%a7%d8%b6%db%8c%d9%87-%d8%b3%d8%a7%d9%84%d8%a7%d8%b1%db%8c-%d9%81%d8%b1%d8%af",
+          "type": "publications"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "محبوبه صمدی",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 3,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_samadi",
+          "type": "official_bio"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "مهران علیدوست نیا",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~alidoostnia",
+          "type": "official_bio"
+        }
+      ],
+      "status": "has_reviews"
+    },
+    {
+      "name": "مائده مشرف دهکردی",
+      "is_new_vs_previous_ostadio27": true,
+      "ostadio_id": null,
+      "ostadio_name": null,
+      "ostadio_url": null,
+      "ostadio_overall_rating": null,
+      "ostadio_reviews_count": 0,
+      "telegram_reviews_count": 1,
+      "other_links": [
+        {
+          "title": "لیست اعضای هیات‌علمی دانشکده",
+          "url": "https://cse.sbu.ac.ir/faculty-list",
+          "type": "faculty_list"
+        },
+        {
+          "title": "پروفایل رسمی CSE",
+          "url": "https://cse.sbu.ac.ir/~m_mosharraf",
+          "type": "official_bio"
+        },
+        {
+          "title": "آزمایشگاه فناوری‌های نوین وب (سرپرست)",
+          "url": "https://cse.sbu.ac.ir/%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C%E2%80%8F%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%86%D9%88%DB%8C%D9%86-%D9%88%D8%A8",
+          "type": "lab"
+        }
+      ],
+      "status": "has_reviews"
+    }
+  ],
+  "ostadio_extra_not_on_official_list": [
+    "منا قاسمیان",
+    "هادی طباطبایی ملاذی",
+    "حمیده صبوری قمی",
+    "علی ذاکرالحسینی"
+  ]
+}

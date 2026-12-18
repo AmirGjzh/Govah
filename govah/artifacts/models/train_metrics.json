@@ -1,0 +1,130 @@
+{
+  "review_ie": {
+    "model": "tfidf_char_word_linearsvc",
+    "path": "artifacts/models/review_ie.joblib",
+    "seconds": 0.69,
+    "data": {
+      "n_train": 552,
+      "n_val": 20,
+      "n_test": 24,
+      "n_gold_units": 85,
+      "split_meta": {
+        "n_gold_reviews": 40,
+        "n_gold_units": 85,
+        "n_train": 552,
+        "n_train_silver": 511,
+        "n_train_gold": 41,
+        "n_val": 20,
+        "n_test": 24,
+        "aspects": [
+          "teaching_quality",
+          "grading",
+          "workload",
+          "attendance",
+          "exams",
+          "projects",
+          "materials",
+          "behavior",
+          "difficulty",
+          "recommendation",
+          "assessment_contract",
+          "other"
+        ],
+        "paths": {
+          "train": "eval/datasets/review_train.jsonl",
+          "val": "eval/datasets/review_val.jsonl",
+          "test": "eval/datasets/review_test.jsonl",
+          "gold_all": "eval/datasets/review_gold_all.jsonl",
+          "silver": "eval/datasets/review_silver.jsonl"
+        },
+        "manifest": "eval/datasets/review_split_manifest.json",
+        "method_note": "Silver labels from heuristic aspect cues + polarity rules; gold sentence labels for supervised eval / partial train. Held-out val/test parents are fully excluded from silver."
+      }
+    },
+    "metrics": {
+      "splits": {
+        "val": {
+          "n": 20,
+          "aspect": {
+            "micro_f1": 0.6415,
+            "macro_f1": 0.6038,
+            "samples_f1": 0.6067
+          },
+          "polarity": {
+            "accuracy": 0.55,
+            "macro_f1": 0.3556,
+            "weighted_f1": 0.5622
+          }
+        },
+        "test": {
+          "n": 24,
+          "aspect": {
+            "micro_f1": 0.6944,
+            "macro_f1": 0.6283,
+            "samples_f1": 0.6315
+          },
+          "polarity": {
+            "accuracy": 0.625,
+            "macro_f1": 0.6385,
+            "weighted_f1": 0.6294
+          }
+        },
+        "gold_all": {
+          "n": 85,
+          "aspect": {
+            "micro_f1": 0.8285,
+            "macro_f1": 0.8083,
+            "samples_f1": 0.8034
+          },
+          "polarity": {
+            "accuracy": 0.7882,
+            "macro_f1": 0.7665,
+            "weighted_f1": 0.8065
+          }
+        }
+      },
+      "heuristic_baseline_on_gold_all": {
+        "n": 85,
+        "aspect": {
+          "micro_f1": 0.7967,
+          "macro_f1": 0.7775,
+          "samples_f1": 0.8152
+        },
+        "polarity": {
+          "accuracy": 0.6118,
+          "macro_f1": 0.4596,
+          "weighted_f1": 0.6457
+        }
+      },
+      "gold_all_note": "Diagnostic only: gold_all includes the gold units used for training; use the held-out test split for evaluation."
+    },
+    "note": "Classical supervised IE (not ChatGPT). Silver weak labels + gold mix; held-out gold for metrics."
+  },
+  "skill_crf": {
+    "model": "crf_bio_skill_tagger",
+    "path": "artifacts/models/skill_crf.joblib",
+    "seconds": 8.14,
+    "data": {
+      "n_sequences": 141,
+      "n_train": 99,
+      "n_val": 21,
+      "n_test": 21,
+      "distant_supervision": "JobVision skills[] aligned into job text as BIO spans"
+    },
+    "metrics": {
+      "val": {
+        "n": 21,
+        "weighted_f1": 0.604,
+        "macro_f1": 0.47
+      },
+      "test": {
+        "n": 21,
+        "weighted_f1": 0.4621,
+        "macro_f1": 0.2745
+      },
+      "val_report": "                precision    recall  f1-score   support\n\n        B-.net       1.00      0.80      0.89         5\n     B-android       0.50      0.25      0.33         4\n          B-c#       0.00      0.00      0.00         3\nB-data_science       0.00      0.00      0.00         2\n      B-devops       0.00      0.00      0.00         1\n      B-django       0.00      0.00      0.00         1\n      B-docker       0.67      1.00      0.80         4\n     B-fastapi       0.00      0.00      0.00         1\n         B-git       0.69      1.00      0.81        11\n         B-ios       1.00      1.00      1.00         1\n        B-java       0.00      0.00      0.00         3\n  B-javascript       0.67      1.00      0.80         2\n       B-kafka       1.00      0.50      0.67         2\n  B-kubernetes       1.00      1.00      1.00         1\n       B-linux       0.00      0.00      0.00         2\n     B-mongodb       0.00      0.00      0.00         2\n    B-networks       1.00      0.50      0.67         2\n      B-nodejs       1.00      0.50      0.67         2\n      B-python       0.67      0.40      0.50         5\n       B-react       0.00      0.00      0.00         4\n       B-redis       0.50      0.50      0.50         2\n    B-selenium       0.00      0.00      0.00         2\n         B-sql       0.71      0.74      0.72        23\n  B-typescript       1.00      0.50      0.67         2\n       B-ui_ux       0.44      0.44      0.44         9\n        I-.net       1.00      1.00      1.00         1\nI-data_science       0.00      0.00      0.00         1\n       I-kafka       1.00      1.00      1.00         1\n         I-sql       0.90      0.90      0.90        20\n       I-ui_ux       1.00      0.57      0.73         7\n\n     micro avg       0.73      0.60      0.66       126\n     macro avg       0.52      0.45      0.47       126\n  weighted avg       0.64      0.60      0.60       126\n",
+      "test_report": "              precision    recall  f1-score   support\n\n   B-android       0.50      0.50      0.50         2\n   B-angular       0.00      0.00      0.00         1\n        B-c#       0.00      0.00      0.00         4\n    B-devops       0.50      0.33      0.40         3\n    B-django       0.00      0.00      0.00         1\n    B-docker       0.40      0.67      0.50         3\n   B-fastapi       0.00      0.00      0.00         1\n       B-git       0.62      0.83      0.71        12\n      B-java       0.00      0.00      0.00         1\nB-javascript       0.00      0.00      0.00         4\n     B-kafka       0.00      0.00      0.00         2\nB-kubernetes       0.00      0.00      0.00         1\n     B-linux       1.00      0.50      0.67         2\n  B-networks       0.00      0.00      0.00         1\n    B-nodejs       0.25      0.50      0.33         2\n    B-python       0.33      0.17      0.22         6\n     B-react       0.50      0.20      0.29         5\n     B-redis       0.00      0.00      0.00         2\n  B-selenium       0.50      0.50      0.50         4\n       B-sql       0.85      0.79      0.81        14\nB-typescript       1.00      0.67      0.80         3\n     B-ui_ux       0.67      0.40      0.50         5\n    I-devops       0.00      0.00      0.00         2\n     I-kafka       0.00      0.00      0.00         1\n       I-sql       0.82      1.00      0.90         9\n     I-ui_ux       0.00      0.00      0.00         3\n\n   micro avg       0.59      0.47      0.52        94\n   macro avg       0.31      0.27      0.27        94\nweighted avg       0.49      0.47      0.46        94\n"
+    },
+    "note": "Sequence labeling CRF with distant supervision from structured skills; not dictionary if/else alone."
+  }
+}

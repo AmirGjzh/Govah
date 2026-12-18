@@ -1,0 +1,25 @@
+{
+  "channel": "asatidebeheshti",
+  "channel_title": "اساتید بهشتی",
+  "channel_url": "https://t.me/asatidebeheshti",
+  "public_preview": "https://t.me/s/asatidebeheshti",
+  "access": "public_preview_no_login",
+  "subscribers_approx": "19.4K",
+  "posts_saved": 3708,
+  "reviewish_heuristic": 1492,
+  "message_id_min": 11101,
+  "message_id_max": 17377,
+  "scraped_at": "2026-11-06T07:57:49Z",
+  "limitations": [
+    "Public web preview only; not full Telegram API history",
+    "Shell/curl SSL to t.me blocked on this machine; scrape used browser fetch",
+    "Channel mixes ads/announcements with professor reviews",
+    "Older history beyond scraped range not included; full archive needs user Telegram export or MTProto API with user account",
+    "Related guide channel @SBUrahnama mainly hosts submission forms; reviews published on @asatidebeheshti"
+  ],
+  "alternatives_for_full_archive": [
+    "Telegram Desktop: export chat history for @asatidebeheshti",
+    "Telethon/Pyrogram with user account (API id/hash from my.telegram.org)"
+  ],
+  "output_file": "govah_data/telegram/asatidebeheshti_posts.jsonl"
+}
