@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: govah/requirements.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r govah/requirements.txt
+
+      - name: Run tests
+        working-directory: govah
+        run: python -m pytest -q
+
+      - name: Smoke build (offline pipeline, 10 jobs)
+        working-directory: govah
+        run: python -m govah.cli.main build --job-limit 10
+
+      - name: Run eval (held-out test)
+        working-directory: govah
+        run: python eval/run_eval.py

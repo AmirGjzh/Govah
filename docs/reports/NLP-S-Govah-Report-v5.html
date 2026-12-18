@@ -1,0 +1,2024 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مستند معرفی دادگان پروژهٔ «گواه»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
+    <style>
+        :root {
+            --bg-page: #f1f5f9;
+            --bg-paper: #ffffff;
+            --navy-900: #0f172a;
+            --navy-800: #1e293b;
+            --blue-700: #1d4ed8;
+            --blue-600: #2563eb;
+            --blue-100: #dbeafe;
+            --blue-50: #eff6ff;
+            --teal-600: #0d9488;
+            --teal-50: #f0fdfa;
+            --rose-700: #be123c;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-200: #e2e8f0;
+            --slate-100: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--slate-700);
+            margin: 0;
+            padding: 36px 20px;
+            line-height: 1.9;
+            font-size: 14.5px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .document-sheet {
+            max-width: 960px;
+            margin: 0 auto;
+            background: var(--bg-paper);
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+            padding: 56px 64px;
+            border: 1px solid var(--slate-200);
+        }
+
+        /* Cover / Report Header */
+        .report-header {
+            background: linear-gradient(135deg, var(--navy-900) 0%, #1e3a8a 100%);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 36px 40px;
+            margin-bottom: 32px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .report-header::after {
+            content: "";
+            position: absolute;
+            top: -40px;
+            left: -40px;
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            background: rgba(56, 189, 248, 0.12);
+            pointer-events: none;
+        }
+
+        .report-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.14);
+            color: #bae6fd;
+            font-size: 0.85em;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 999px;
+            margin-bottom: 14px;
+            border: 1px solid rgba(186, 230, 253, 0.25);
+        }
+
+        .report-header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2em;
+            font-weight: 800;
+            color: #ffffff;
+            border: none;
+            padding: 0;
+            text-align: right;
+            letter-spacing: -0.01em;
+        }
+
+        .report-subtitle {
+            margin: 0;
+            font-size: 1.02em;
+            color: #cbd5e1;
+            font-weight: 400;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px 24px;
+            background: var(--slate-100);
+            border: 1px solid var(--slate-200);
+            border-right: 4px solid var(--blue-600);
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 32px;
+        }
+
+        .meta-item {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .meta-label {
+            font-size: 0.82em;
+            color: var(--slate-500);
+            font-weight: 600;
+            margin-bottom: 2px;
+        }
+
+        .meta-value {
+            font-size: 0.96em;
+            color: var(--navy-900);
+            font-weight: 600;
+        }
+
+        .meta-item.full-width {
+            grid-column: 1 / -1;
+        }
+
+        /* Inline Table of Contents */
+        .toc-box {
+            background: #f8fafc;
+            border: 1px solid var(--slate-200);
+            border-radius: 10px;
+            padding: 22px 28px;
+            margin-bottom: 36px;
+        }
+
+        .toc-title {
+            font-size: 1.05em;
+            font-weight: 700;
+            color: var(--navy-900);
+            margin: 0 0 14px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--slate-200);
+        }
+
+        .toc-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 6px 28px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .toc-grid li {
+            margin: 0;
+            font-size: 0.9em;
+        }
+
+        .toc-grid a {
+            color: var(--slate-700);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            padding: 3px 0;
+            transition: color 0.15s;
+        }
+
+        .toc-grid a:hover {
+            color: var(--blue-600);
+        }
+
+        .toc-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--blue-600);
+            margin-left: 8px;
+            flex-shrink: 0;
+        }
+
+        /* Headings */
+        h2 {
+            font-size: 1.48em;
+            font-weight: 800;
+            color: var(--navy-900);
+            margin-top: 2.3em;
+            margin-bottom: 0.9em;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--blue-100);
+            position: relative;
+            break-after: avoid;
+            page-break-after: avoid;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: -2px;
+            right: 0;
+            width: 72px;
+            height: 2px;
+            background: var(--blue-600);
+        }
+
+        h3 {
+            font-size: 1.18em;
+            font-weight: 700;
+            color: var(--blue-700);
+            margin-top: 1.7em;
+            margin-bottom: 0.7em;
+            break-after: avoid;
+            page-break-after: avoid;
+        }
+
+        p {
+            margin: 0 0 1.1em 0;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin: 0 0 1.2em 0;
+            padding-right: 24px;
+            text-align: justify;
+        }
+
+        li {
+            margin-bottom: 0.55em;
+        }
+
+        /* Callout Boxes */
+        .callout {
+            background: var(--blue-50);
+            border: 1px solid #bfdbfe;
+            border-right: 4px solid var(--blue-600);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 0.94em;
+            color: var(--navy-800);
+            break-inside: avoid;
+        }
+
+        .callout-title {
+            font-weight: 700;
+            margin-bottom: 4px;
+            display: block;
+            color: var(--navy-900);
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 22px 0;
+            font-size: 0.9em;
+            border: 1px solid var(--slate-200);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        thead {
+            display: table-header-group;
+        }
+
+        tr {
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        th, td {
+            padding: 11px 14px;
+            border: 1px solid var(--slate-200);
+            text-align: right;
+            vertical-align: top;
+        }
+
+        th {
+            background-color: var(--navy-900);
+            color: #ffffff;
+            font-weight: 600;
+            font-size: 0.92em;
+        }
+
+        tbody tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        td.num, th.num {
+            text-align: left;
+            font-variant-numeric: tabular-nums;
+            white-space: nowrap;
+        }
+
+        tr.total-row td {
+            background-color: var(--blue-50);
+            font-weight: 700;
+            color: var(--navy-900);
+            border-top: 2px solid #93c5fd;
+        }
+
+        /* Compact 2-column faculty table */
+        table.faculty-grid td:nth-child(2),
+        table.faculty-grid th:nth-child(2) {
+            border-left: 2px solid #cbd5e1;
+        }
+
+        /* Code & Pre */
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+            background-color: #f1f5f9;
+            color: var(--rose-700);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-size: 0.86em;
+            direction: ltr;
+            unicode-bidi: isolate;
+        }
+
+        pre {
+            background-color: var(--navy-900);
+            color: #e2e8f0;
+            padding: 18px 22px;
+            border-radius: 10px;
+            direction: ltr;
+            text-align: left;
+            overflow-x: auto;
+            margin: 20px 0;
+            font-size: 0.87em;
+            line-height: 1.65;
+            border: 1px solid #334155;
+            break-inside: avoid;
+        }
+
+        pre code {
+            background: none;
+            color: inherit;
+            padding: 0;
+            font-size: 1em;
+        }
+
+        /* Figures & SVG Containers */
+        .figure-card {
+            background: #ffffff;
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 22px 24px 18px 24px;
+            margin: 28px 0;
+            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+            break-inside: avoid;
+            page-break-inside: avoid;
+        }
+
+        .figure-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--slate-100);
+        }
+
+        .figure-title {
+            font-size: 1em;
+            font-weight: 700;
+            color: var(--navy-900);
+            margin: 0;
+        }
+
+        .figure-tag {
+            font-size: 0.78em;
+            font-weight: 600;
+            color: var(--blue-700);
+            background: var(--blue-50);
+            padding: 3px 10px;
+            border-radius: 999px;
+            border: 1px solid #bfdbfe;
+        }
+
+        .figure-card svg {
+            width: 100%;
+            height: auto;
+            display: block;
+            font-family: 'Vazirmatn', Tahoma, sans-serif;
+        }
+
+        .figure-caption {
+            margin-top: 12px;
+            font-size: 0.84em;
+            color: var(--slate-500);
+            text-align: center;
+        }
+
+        a {
+            color: var(--blue-600);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .conclusion-box {
+            background: linear-gradient(180deg, #f8fafc 0%, #eff6ff 100%);
+            border: 1px solid #bfdbfe;
+            border-radius: 12px;
+            padding: 26px 30px;
+            margin-top: 36px;
+            break-inside: avoid;
+        }
+
+        .conclusion-box h2 {
+            margin-top: 0;
+        }
+
+        /* Print / PDF Export Optimization */
+        @page {
+            size: A4;
+            margin: 16mm 14mm;
+        }
+
+        @media print {
+            body {
+                background: #ffffff;
+                padding: 0;
+                font-size: 13px;
+                line-height: 1.75;
+            }
+
+            .document-sheet {
+                max-width: 100%;
+                box-shadow: none;
+                border: none;
+                border-radius: 0;
+                padding: 0;
+            }
+
+            .report-header,
+            .meta-grid,
+            .toc-box,
+            .callout,
+            .figure-card,
+            .conclusion-box,
+            th,
+            tr.total-row td,
+            pre,
+            code {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            a {
+                color: var(--navy-900);
+                text-decoration: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="document-sheet">
+
+    <!-- Report Cover Header -->
+    <header class="report-header">
+        <span class="report-badge">مستند فنی و گزارش معرفی پیکرهٔ داده</span>
+        <h1>مستند معرفی دادگان پروژهٔ «گواه»</h1>
+        <p class="report-subtitle">سامانهٔ تصمیم‌یار انتخاب واحد مبتنی بر استخراج شواهد دانشگاهی و تحلیل مهارت‌های بازار کار</p>
+    </header>
+
+    <!-- Metadata Grid -->
+    <section class="meta-grid">
+        <div class="meta-item">
+            <span class="meta-label">اعضای گروه پژوهشی</span>
+            <span class="meta-value">امیرمحمد گنجی‌زاده، پارسا رحیم‌پور، نیما سلطانی</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">دانشگاه و دانشکده</span>
+            <span class="meta-value">دانشگاه شهید بهشتی — دانشکدهٔ مهندسی و علوم کامپیوتر</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">درس مرتبط</span>
+            <span class="meta-value">مبانی پردازش متن</span>
+        </div>
+        <div class="meta-item">
+            <span class="meta-label">وضعیت دادگان</span>
+            <span class="meta-value">نسخهٔ گردآوری‌شدهٔ دادگان پروژه</span>
+        </div>
+    </section>
+
+    <!-- Table of Contents -->
+    <nav class="toc-box" aria-label="فهرست مطالب">
+        <div class="toc-title">فهرست مطالب گزارش</div>
+        <ul class="toc-grid">
+            <li><a href="#abstract"><span class="toc-dot"></span>چکیده</a></li>
+            <li><a href="#sec-7"><span class="toc-dot"></span>۷. نحوهٔ تقسیم داده به آموزش، توسعه و آزمون</a></li>
+            <li><a href="#sec-1"><span class="toc-dot"></span>۱. هدف و دامنهٔ دادگان</a></li>
+            <li><a href="#sec-8"><span class="toc-dot"></span>۸. نحوهٔ ارزیابی و نتایج ثبت‌شده</a></li>
+            <li><a href="#sec-2"><span class="toc-dot"></span>۲. نحوهٔ تهیهٔ داده</a></li>
+            <li><a href="#sec-9"><span class="toc-dot"></span>۹. نرمال‌سازی و آماده‌سازی</a></li>
+            <li><a href="#sec-3"><span class="toc-dot"></span>۳. ساختار پوشه‌ها و فایل‌ها</a></li>
+            <li><a href="#sec-10"><span class="toc-dot"></span>۱۰. کیفیت، سوگیری و محدودیت‌های دادگان</a></li>
+            <li><a href="#sec-4"><span class="toc-dot"></span>۴. اندازه و مشخصات کلی دادگان</a></li>
+            <li><a href="#sec-11"><span class="toc-dot"></span>۱۱. بازتولید آماده‌سازی و اجرای ارزیابی</a></li>
+            <li><a href="#sec-5"><span class="toc-dot"></span>۵. محتوای رکوردها</a></li>
+            <li><a href="#sec-12"><span class="toc-dot"></span>۱۲. فایل‌های مرجع و نشانی منابع</a></li>
+            <li><a href="#sec-13"><span class="toc-dot"></span>۱۳. بستهٔ داده‌های پاک‌سازی‌شده</a></li>
+            <li><a href="#sec-6"><span class="toc-dot"></span>۶. نحوهٔ برچسب‌گذاری</a></li>
+            <li><a href="#conclusion"><span class="toc-dot"></span>جمع‌بندی</a></li>
+        </ul>
+    </nav>
+
+    <!-- Abstract -->
+    <section id="abstract">
+        <h2>چکیده</h2>
+        <p>در این گزارش، داده‌هایی را که برای پروژهٔ «گواه» گردآوری و آماده کرده‌ایم معرفی می‌کنیم. علاوه بر منابع و روش جمع‌آوری، ساختار فایل‌ها، شیوهٔ برچسب‌گذاری، نحوهٔ تقسیم داده‌ها و نتایج ارزیابی را هم توضیح می‌دهیم و در پایان به محدودیت‌های مجموعه اشاره می‌کنیم. داده‌های پروژه در دو گروه اصلی قرار می‌گیرند:</p>
+        <ol>
+            <li>نظرهای دانشجویان دربارهٔ استادان علوم کامپیوتر دانشگاه شهید بهشتی، گردآوری‌شده از پلتفرم <strong>Ostadio</strong> و کانال عمومی تلگرام <strong>«اساتید بهشتی»</strong>؛</li>
+            <li>آگهی‌های شغلی مرتبط با فناوری اطلاعات و علوم کامپیوتر، گردآوری‌شده از سامانهٔ <strong>JobVision</strong>.</li>
+        </ol>
+        <p>فایل تجمیع‌شدهٔ نظرها دربرگیرندهٔ <strong>۱۷۴ ردیف</strong> است که شامل ۱۳۲ ردیف منتسب به Ostadio و ۴۲ ردیف منتسب به تلگرام می‌شود. البته نباید این ۱۷۴ ردیف را با ۱۷۴ متن مستقل یکی دانست. در ۵۶ ردیف Ostadio متن قابل‌تحلیل وجود ندارد و بعضی پست‌های تلگرام هم چون به چند استاد اشاره می‌کنند، بیش از یک بار و در ردیف‌های جداگانه ثبت شده‌اند. با حذف متن‌های خالی و یکسان‌سازی فاصله‌ها، تعداد متن‌های یکتای غیرخالی به <strong>۱۰۶</strong> می‌رسد. این تفاوت هنگام گزارش اندازهٔ داده‌ها و بررسی نتایج مدل مهم است.</p>
+        <p>به‌منظور آموزش و ارزیابی تحلیل نظرها، علاوه بر دادهٔ خام، <strong>۴۰ نظر با ۸۵ واحد جمله‌ای برچسب‌خورده</strong> در مجموعهٔ طلایی وجود دارد. در دادهٔ آموزش، این برچسب‌های دستی با <strong>۵۱۶ نمونهٔ نقره‌ای</strong> که به‌کمک قواعد واژگانی تولید شده‌اند ترکیب گردیده‌اند. برای استخراج مهارت از آگهی‌ها نیز برچسب‌های ساخت‌یافتهٔ مهارت در خود آگهی‌ها مبنای نظارت دور قرار گرفته‌اند و ۱۴۱ آگهیِ قابل‌هم‌ترازسازی به دنباله‌های آموزشی تبدیل شده‌اند.</p>
+        <p>ارزیابی انجام‌شده مقدماتی است. مجموعهٔ طلایی ابعاد کوچکی دارد، ارزیابی مستقل مهارت تنها سه آگهی را دربرمی‌گیرد و ارزیابی ۴۰ نظر در <code>eval_report.json</code> با دادهٔ استفاده‌شده در آموزش هم‌پوشانی دارد. به همین دلیل، در این گزارش نتایج بخش <code>test</code> را جدا از معیارهای کلی و تقریبی آورده‌ایم و از آن‌ها نتیجه‌گیری قطعی دربارهٔ توان تعمیم مدل نمی‌کنیم.</p>
+    </section>
+
+    <!-- Section 1 -->
+    <section id="sec-1">
+        <h2>۱. هدف و دامنهٔ دادگان</h2>
+        <p>«گواه» نمونه‌ای اولیه از سامانهٔ تصمیم‌یار انتخاب واحد است. دادگان این سامانه برای پشتیبانی از دو کارکرد اصلی پردازش متن گردآوری شده‌اند:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 24%;">بخش</th>
+                    <th style="width: 34%;">دادهٔ ورودی</th>
+                    <th style="width: 42%;">هدف پردازش</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>شواهد استاد و درس (Step 1)</strong></td>
+                    <td>نظر دانشجویان، نام استاد، درس، تاریخ و گاهی امتیاز</td>
+                    <td>استخراج جنبه‌های مطرح‌شده، قطبیت و شاهد متنی؛ ساخت کارت استاد و نمایش اختلاف نظرها</td>
+                </tr>
+                <tr>
+                    <td><strong>مهارت و بازار کار (Step 2)</strong></td>
+                    <td>عنوان، مهارت‌های ساخت‌یافته و متن آگهی شغلی</td>
+                    <td>استخراج و یکسان‌سازی مهارت‌ها، خلاصه‌سازی مهارت‌ها به تفکیک نقش شغلی و ساخت سیگنال تطبیق درس/نقش</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>نظرهای دانشگاهی این مجموعه فقط به اعضای هیئت‌علمی دانشکدهٔ مهندسی و علوم کامپیوتر دانشگاه شهید بهشتی مربوط می‌شوند. در مقابل، دامنهٔ آگهی‌ها گسترده‌تر است و دسته‌هایی مانند توسعهٔ نرم‌افزار، شبکه، داده، آزمون، UI/UX، محصول و بازی را شامل می‌شود. این دو بخش جدا از هم گردآوری شده‌اند؛ بنابراین برای هر آگهی، استاد یا درس مشخصی ثبت نشده است. تطبیق در Step 2 از طریق نگاشت‌های موضوع درس به مهارت و یک امتیاز اکتشافی انجام می‌شود.</p>
+
+        <h3 id="sec-1-1">نمای کلی جریان داده</h3>
+
+        <!-- Figure 1: High-Resolution Architecture SVG Diagram -->
+        <div class="figure-card">
+            <div class="figure-header">
+                <h4 class="figure-title">شکل ۱. معماری جریان داده و خط‌لولهٔ پردازش در پروژهٔ «گواه»</h4>
+                <span class="figure-tag">معماری کلی Pipeline</span>
+            </div>
+            <svg viewBox="0 0 920 430" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563eb"/>
+                    </marker>
+                    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d9488"/>
+                    </marker>
+                    <marker id="arrow-navy" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                        <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/>
+                    </marker>
+                    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="112%">
+                        <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+                    </filter>
+                </defs>
+
+                <!-- Background Lanes -->
+                <rect x="10" y="10" width="900" height="270" rx="12" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+                <text x="892" y="34" font-size="12" font-weight="700" fill="#1d4ed8" text-anchor="start">مسیر اول (Step 1): شواهد استاد و درس</text>
+
+                <rect x="10" y="294" width="900" height="124" rx="12" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
+                <text x="892" y="318" font-size="12" font-weight="700" fill="#0f766e" text-anchor="start">مسیر دوم (Step 2): مهارت و بازار کار</text>
+
+                <!-- STEP 1 NODES (Right to Left flow for RTL) -->
+                <!-- Source 1: Faculty List -->
+                <g filter="url(#card-shadow)">
+                    <rect x="705" y="48" width="185" height="52" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+                    <text x="797" y="70" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">فهرست رسمی اعضای هیئت‌علمی</text>
+                    <text x="797" y="88" font-size="10" fill="#475569" text-anchor="middle">faculty_official.json (۳۲ عضو)</text>
+                </g>
+
+                <!-- Roster Node -->
+                <g filter="url(#card-shadow)">
+                    <rect x="495" y="48" width="175" height="52" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+                    <text x="582" y="70" font-size="11.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">faculty_roster.json</text>
+                    <text x="582" y="88" font-size="10" fill="#1e40af" text-anchor="middle">roster ادغام‌شدهٔ سی‌ودون‌نفره</text>
+                </g>
+                <line x1="705" y1="74" x2="674" y2="74" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <!-- Source 2: Ostadio -->
+                <g filter="url(#card-shadow)">
+                    <rect x="705" y="122" width="185" height="52" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+                    <text x="797" y="144" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">صفحه‌های عمومی Ostadio</text>
+                    <text x="797" y="162" font-size="10" fill="#475569" text-anchor="middle">پروفایل‌ها و نظرهای اسکرپ‌شده</text>
+                </g>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="520" y="122" width="150" height="52" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.4"/>
+                    <text x="595" y="144" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">رکوردهای استاد و نظر</text>
+                    <text x="595" y="162" font-size="10" fill="#475569" text-anchor="middle">reviews_cs.json (۱۳۲ ردیف)</text>
+                </g>
+                <line x1="705" y1="148" x2="674" y2="148" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <!-- Source 3: Telegram -->
+                <g filter="url(#card-shadow)">
+                    <rect x="725" y="198" width="165" height="58" rx="8" fill="#ffffff" stroke="#3b82f6" stroke-width="1.5"/>
+                    <text x="807" y="221" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">پیش‌نمایش عمومی کانال تلگرام</text>
+                    <text x="807" y="239" font-size="10" fill="#475569" text-anchor="middle">@asatidebeheshti</text>
+                </g>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="580" y="198" width="122" height="58" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.4"/>
+                    <text x="641" y="221" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">پست‌های خام</text>
+                    <text x="641" y="239" font-size="10" fill="#475569" text-anchor="middle">۳۷۰۸ پست</text>
+                </g>
+                <line x1="725" y1="227" x2="706" y2="227" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="425" y="198" width="135" height="58" rx="8" fill="#ffffff" stroke="#60a5fa" stroke-width="1.4"/>
+                    <text x="492" y="219" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">تشخیص پست نظرمانند</text>
+                    <text x="492" y="237" font-size="10" fill="#475569" text-anchor="middle">و تطبیق نام استاد (۴۲ ردیف)</text>
+                </g>
+                <line x1="580" y1="227" x2="564" y2="227" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <!-- Combined Reviews Hub -->
+                <g filter="url(#card-shadow)">
+                    <rect x="275" y="112" width="135" height="72" rx="10" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.8"/>
+                    <text x="342" y="138" font-size="11.5" font-weight="700" fill="#ffffff" text-anchor="middle">all_cs_reviews.jsonl</text>
+                    <text x="342" y="156" font-size="10.5" fill="#dbeafe" text-anchor="middle">۱۷۴ ردیف تجمیع‌شده</text>
+                    <text x="342" y="172" font-size="9.5" fill="#bfdbfe" text-anchor="middle">(۱۰۶ متن یکتای غیرخالی)</text>
+                </g>
+
+                <!-- Arrows into Combined Reviews -->
+                <path d="M 495 74 L 342 74 L 342 108" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+                <line x1="520" y1="148" x2="414" y2="148" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+                <path d="M 425 227 L 342 227 L 342 188" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <!-- Extraction & Cards -->
+                <g filter="url(#card-shadow)">
+                    <rect x="135" y="64" width="120" height="62" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+                    <text x="195" y="88" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">استخراج claim و</text>
+                    <text x="195" y="106" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">سرنخ‌های ارزیابی</text>
+                </g>
+                <path d="M 275 135 L 260 135 L 260 95 L 259 95" fill="none" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="135" y="156" width="120" height="68" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+                    <text x="195" y="179" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">کارت استاد، پوشش و</text>
+                    <text x="195" y="197" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">زوج‌های پشتیبان/متناقض</text>
+                </g>
+                <line x1="195" y1="126" x2="195" y2="152" stroke="#2563eb" stroke-width="1.8" marker-end="url(#arrow-blue)"/>
+
+                <!-- STEP 2 NODES -->
+                <g filter="url(#card-shadow)">
+                    <rect x="705" y="336" width="185" height="60" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+                    <text x="797" y="360" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">آگهی‌های عمومی JobVision</text>
+                    <text x="797" y="378" font-size="10" fill="#475569" text-anchor="middle">جست‌وجوی دسته و کلیدواژه</text>
+                </g>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="515" y="336" width="155" height="60" rx="8" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.5"/>
+                    <text x="592" y="360" font-size="11.5" font-weight="700" fill="#115e59" text-anchor="middle">jobs.jsonl</text>
+                    <text x="592" y="378" font-size="10" fill="#134e4a" text-anchor="middle">۲۲۰ آگهی یکتا (~۱۹۳ شرکت)</text>
+                </g>
+                <line x1="705" y1="366" x2="674" y2="366" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="325" y="336" width="155" height="60" rx="8" fill="#ffffff" stroke="#0d9488" stroke-width="1.5"/>
+                    <text x="402" y="360" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">استخراج و یکسان‌سازی مهارت</text>
+                    <text x="402" y="378" font-size="10" fill="#475569" text-anchor="middle">CRF + کاتالوگ Alias</text>
+                </g>
+                <line x1="515" y1="366" x2="484" y2="366" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+
+                <g filter="url(#card-shadow)">
+                    <rect x="135" y="336" width="155" height="60" rx="8" fill="#0f766e" stroke="#115e59" stroke-width="1.5"/>
+                    <text x="212" y="360" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">نمایهٔ مهارت به تفکیک نقش</text>
+                    <text x="212" y="378" font-size="10" fill="#ccfbf1" text-anchor="middle">role_skill_index.json</text>
+                </g>
+                <line x1="325" y1="366" x2="294" y2="366" stroke="#0d9488" stroke-width="1.8" marker-end="url(#arrow-teal)"/>
+
+                <!-- Final Query Endpoint -->
+                <g filter="url(#card-shadow)">
+                    <rect x="20" y="210" width="90" height="125" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+                    <text x="65" y="255" font-size="12" font-weight="800" fill="#ffffff" text-anchor="middle">CLI و API</text>
+                    <text x="65" y="275" font-size="12" font-weight="800" fill="#38bdf8" text-anchor="middle">پرس‌وجو</text>
+                    <text x="65" y="298" font-size="9.5" fill="#cbd5e1" text-anchor="middle">پاسخ‌گویی</text>
+                    <text x="65" y="312" font-size="9.5" fill="#cbd5e1" text-anchor="middle">تصمیم‌یار</text>
+                </g>
+
+                <path d="M 135 190 L 114 190 L 114 250 L 113 250" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow-navy)"/>
+                <path d="M 135 366 L 114 366 L 114 295 L 113 295" fill="none" stroke="#0f172a" stroke-width="2" marker-end="url(#arrow-navy)"/>
+            </svg>
+            <div class="figure-caption">جریان یکپارچهٔ داده‌ها از منابع خام دانشگاهی و شغلی تا تولید artifactهای پیش‌پردازش‌شده و لایهٔ پرس‌وجو</div>
+        </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="sec-2">
+        <h2>۲. نحوهٔ تهیهٔ داده</h2>
+
+        <h3 id="sec-2-1">۲ـ۱. فهرست اعضای هیئت‌علمی و تطبیق نام‌ها</h3>
+        <p>فهرست رسمی اعضای هیئت‌علمی از صفحهٔ وب دانشکده استخراج شده و در فایل <code>govah_data/faculty_official.json</code> نگهداری می‌شود. این فایل دربرگیرندهٔ ۳۲ نام مرجع است. اطلاعات این فهرست با پروفایل‌های Ostadio و تطبیق‌های استخراج‌شده از تلگرام ادغام شده و خروجی نهایی آن در <code>govah_data/faculty_roster.json</code> ذخیره شده است.</p>
+        <p>نام استادان در منابع فارسی با تفاوت‌های نگارشی متنوعی همچون «ي/ی»، «ك/ک»، نیم‌فاصله، فاصله‌گذاری و شکل‌های کوتاه یا چسبیده ثبت می‌شود. در مرحلهٔ تطبیق، از شکل نرمال‌شدهٔ نام، شکل فشردهٔ بدون فاصله، نام جایگزین ثبت‌شده در Ostadio و تطبیق جزئی توکن‌ها استفاده شده است. منطق پیاده‌سازی این تطبیق در فایل‌های <code>govah_data/build_faculty_roster.py</code>، <code>govah_data/telegram/filter_cs_reviews.py</code> و <code>govah/govah/ie/names.py</code> قرار دارد.</p>
+
+        <h3 id="sec-2-2">۲ـ۲. نظرهای Ostadio</h3>
+        <p>داده‌های این بخش از صفحه‌های عمومی پلتفرم Ostadio گردآوری شده‌اند. اسکریپت <code>govah_data/ostadio/scrape_ostadio.py</code> با استفاده از کتابخانه‌های <code>requests</code> و <code>BeautifulSoup</code> صفحات استادان و نظرها را استخراج می‌کند. بر اساس راهنمای منبع (<code>govah_data/ostadio/README.md</code>)، دامنهٔ اصلی شامل دانشگاه شهید بهشتی با شناسهٔ ۳۵۲ و دانشکدهٔ مهندسی و علوم کامپیوتر با شناسهٔ ۱۶۴ تعریف شده است. خواندن صفحه‌های عمومی نیازی به ورود به حساب کاربری نداشته و اسکریپت میان درخواست‌ها وقفهٔ زمانی رعایت کرده است.</p>
+        <p>فایل‌های محلی مرتبط با این منبع عبارت‌اند از:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 44%;">مسیر فایل</th>
+                    <th style="width: 56%;">محتوای ثبت‌شده</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>govah_data/ostadio/professors.json</code></td>
+                    <td>۲۷ پروفایل استاد در این پوشه</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/professors_all_scraped.json</code></td>
+                    <td>۸۴۷ پروفایل دانشگاه در خروجی گستردهٔ اسکرپ</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/professors_cs.json</code></td>
+                    <td>۲۹ پروفایل شناسایی‌شده در خروجی گستردهٔ CS</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/professors_list.json</code></td>
+                    <td>۸۵۰ ردیف فهرست جست‌وجوی استادان</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/reviews.jsonl</code></td>
+                    <td>۱۲۱ رکورد خام نظر؛ یک شیء JSON در هر خط</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/reviews_cs.json</code></td>
+                    <td>۱۳۲ ردیف انتخاب‌شده برای مجموعهٔ علوم کامپیوتر که وارد مرحلهٔ تجمیع شده‌اند</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/ostadio/reviews.json</code></td>
+                    <td>۱۶۹۱ رکورد نظر در خروجی گستردهٔ دانشگاه</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>گزارش اسکرپ Ostadio در فایل‌های <code>govah_data/ostadio/summary.json</code> و <code>govah_data/scrape_report.json</code> آمار گسترده‌تری را ثبت کرده است: ۸۴۷ پروفایل کامل اسکرپ‌شده، ۲۹ پروفایل علوم کامپیوتر و ۱۶۹۱ نظر در سطح کل دانشگاه که از میان آن‌ها ۱۳۲ مورد در خروجی علوم کامپیوتر قرار گرفته‌اند. این پوشه همچنین شامل <code>reviews.jsonl</code> با ۱۲۱ ردیف و <code>professors.json</code> با ۲۷ پروفایل است که به مرحله یا دامنهٔ دیگری تعلق دارند؛ بنابراین شمارش‌های این فایل‌ها لزوماً با یکدیگر برابر نیستند. برای به‌دست‌آوردن تعداد رکوردهای ورودی سامانه، باید به فایل تجمیع‌شدهٔ <code>combined_reviews/all_cs_reviews.jsonl</code> است.</p>
+        <p>در میان ۱۳۲ ردیف منتسب به Ostadio در فایل تجمیع‌شده، ۷۶ ردیف دارای متن غیرخالی هستند و ۵۶ ردیف فاقد متن نظرند؛ این ۵۶ مورد ممکن است حاوی امتیاز عددی، نام درس یا نمره باشند، اما به‌عنوان ورودی تحلیل جمله‌ای محسوب نمی‌شوند. هر ۱۳۲ ردیف دارای فیلد <code>course_info</code> هستند. متن‌های موجود شامل فارسی محاوره‌ای و خطاهای نوشتاری طبیعی کاربران‌اند و منبع گاهی برای هر صفحه امتیاز عددی و برچسب‌های ازپیش‌تعریف‌شدهٔ سایت را نیز ارائه می‌دهد.</p>
+
+        <h3 id="sec-2-3">۲ـ۳. پست‌های تلگرام</h3>
+        <p>منبع داده‌های تلگرامی، پیش‌نمایش عمومی وب کانال <a href="https://t.me/s/asatidebeheshti">@asatidebeheshti</a> است. اسکریپت <code>govah_data/telegram/filter_cs_reviews.py</code> پست‌های ذخیره‌شده را با نام‌های رسمی استادان، شکل‌های جایگزین و نشانه‌های زمینه‌ای علوم کامپیوتر تطبیق می‌دهد. پست‌هایی که به چند استاد اشاره دارند می‌توانند برای هر استاد یک ردیف جداگانه ایجاد کنند.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 48%;">مسیر فایل</th>
+                    <th style="width: 52%;">اندازه و نقش</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>govah_data/telegram/asatidebeheshti_posts.jsonl</code></td>
+                    <td>۳۷۰۸ پست خام کانال در بازهٔ شناسهٔ پیام ۱۱۱۰۱ تا ۱۷۳۷۷</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/telegram/cs_professor_reviews.jsonl</code></td>
+                    <td>۴۲ ردیف تطبیق‌یافته از ۳۲ پیام یکتا؛ یک پیام می‌تواند برای چند استاد ثبت شود</td>
+                </tr>
+                <tr>
+                    <td><code>govah_data/telegram/cs_professor_reviews_summary.json</code></td>
+                    <td>خلاصهٔ تعدادها و نمونه‌های بررسی‌نشده</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>بر اساس مستند <code>govah_data/telegram/README.md</code>، از میان ۳۷۰۸ پست خام، ۱۴۹۲ پست با قواعد اولیه به‌عنوان پست «نظرمانند» تشخیص داده شده‌اند. این فیلتر فقط پست‌های محتمل را جدا کرده است؛ به این معنی نیست که محتوای همهٔ آن‌ها به‌صورت دستی بررسی یا تأیید شده باشد. خروجی نهایی فیلتر شامل ۴۲ ردیف است که پس از تطبیق چندنامی از ۳۲ پیام یکتا به دست آمده‌اند. در بازهٔ استخراج‌شده، محتوای کانال شامل آگهی و اطلاعیه نیز هست و آرشیو کامل کانال از روز نخست را پوشش نمی‌دهد.</p>
+
+        <h3 id="sec-2-4">۲ـ۴. آگهی‌های شغلی JobVision</h3>
+        <p>آگهی‌های شغلی از درگاه‌های عمومی وب‌سایت JobVision دریافت شده‌اند. اسکریپت <code>govah_data/jobvision/scrape_jobvision.py</code> بر اساس دسته‌های شغلی و جست‌وجوی کلیدواژه‌ای آگهی‌ها را گردآوری می‌کند و اسکریپت <code>govah_data/jobvision/enrich_jobs.py</code> فیلدهای جزئیات را تکمیل می‌نماید. طبق راهنمای <code>govah_data/jobvision/README.md</code>، از ورود به حساب یا اعتبارنامهٔ خصوصی استفاده نشده و میان درخواست‌ها وقفهٔ زمانی اعمال گردیده است.</p>
+        <p>فایل اصلی <code>govah_data/jobvision/jobs.jsonl</code> دربرگیرندهٔ <strong>۲۲۰ آگهی یکتا بر اساس شناسه</strong> و حدود <strong>۱۹۳ شرکت یکتا</strong> است. از این میان، ۱۸۲ آگهی دارای فیلد مهارت ساخت‌یافته هستند، هر ۲۲۰ آگهی دست‌کم یک فیلد توضیح یا نیازمندی دارند و برای ۷۸ آگهی اطلاعات حقوق موجود است. پوشهٔ <code>govah_data/jobvision/raw_pages/</code> پاسخ‌های خام جزئیات آگهی را نگهداری می‌کند و <code>jobs_summary.json</code> آمار خلاصه را ثبت می‌نماید.</p>
+        <p>دادگان آگهی‌ها بر اساس آگهی‌های گردآوری‌شده از JobVision تهیه شده و به‌تنهایی نمای کامل بازار کار ایران نیست. تعدادی آگهی در دسته‌های گسترده مانند بازاریابی دیجیتال و تولید محتوا نیز حفظ شده‌اند تا پوشش گردآوری وسیع باشد؛ بنابراین نباید همهٔ ۲۲۰ آگهی را آگهی برنامه‌نویسی در نظر گرفت.</p>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="sec-3">
+        <h2>۳. ساختار پوشه‌ها و فایل‌ها</h2>
+        <p>سازمان‌دهی پوشه‌ها و فایل‌های کلیدی پروژه در مخزن محلی به صورت زیر است:</p>
+
+<pre><code>Projects/govah/
+├── README.md                              # مستند معرفی دادگان
+├── govah_proposal.html                    # پروپوزال و دامنهٔ اولیهٔ پروژه
+├── govah_data/                            # داده‌های منبع، خام و تجمیع‌شده
+│   ├── faculty_official.json              # ۳۲ نام مرجع دانشکده
+│   ├── faculty_roster.json                # roster ادغام‌شده با اطلاعات منبع‌ها
+│   ├── build_faculty_roster.py            # ساخت roster
+│   ├── ostadio/                           # اسکرپ و خروجی‌های Ostadio
+│   ├── telegram/                          # پست خام، فیلتر و خروجی تلگرام
+│   ├── combined_reviews/                  # ورودی تجمیع‌شدهٔ نظرها
+│   │   ├── all_cs_reviews.jsonl
+│   │   ├── index.json
+│   │   └── README.md
+│   ├── jobvision/                         # آگهی‌ها، پاسخ‌های خام و اسکریپت‌ها
+│   │   ├── jobs.jsonl
+│   │   ├── raw_pages/
+│   │   └── jobs_summary.json
+│   └── scrape_report.json                 # گزارش خلاصهٔ گردآوری
+├── govah_data_cleaned/                    # خروجی بازتولیدپذیر پاک‌سازی داده‌ها
+│   ├── README.md                          # راهنمای اجرا، خروجی‌ها و قواعد پاک‌سازی
+│   ├── professors_clean.json              # پروفایل‌ها و بازخوردهای پاک‌سازی‌شدهٔ استادان
+│   ├── jobs_clean.json                    # ۲۲۰ آگهی با فیلدهای یکسان‌سازی‌شده
+│   ├── excluded_professor_reviews.jsonl   # ردیف‌های کنارگذاشته‌شده و علت حذف
+│   ├── DATASET_REPORT_FA.md               # گزارش فارسی معرفی و آماده‌سازی داده‌ها
+│   ├── cleaning_report.json               # آمار ورودی/خروجی و کنترل‌های یکپارچگی
+│   └── clean_data.py                      # اسکریپت بازتولید خروجی‌های پاک‌سازی‌شده
+└── govah/                                 # کد پردازش، ارزیابی و artifactها
+    ├── govah/paths.py                     # تعریف مسیرهای ورودی و خروجی
+    ├── govah/data/loaders.py              # خواندن JSON و JSONL
+    ├── govah/ie/                          # schema، نام‌ها، استخراج و کارت‌ها
+    ├── govah/ml/                          # آماده‌سازی داده و آموزش مدل‌ها
+    ├── eval/
+    │   ├── gold_samples.json              # ۴۰ نظر طلایی
+    │   ├── skill_gold_samples.json        # ۳ نمونهٔ طلایی آگهی
+    │   ├── datasets/                      # splitهای مشتق‌شده
+    │   └── run_eval.py                    # ارزیابی آفلاین
+    └── artifacts/
+        ├── models/                        # مدل‌های محلی ذخیره‌شده
+        └── precomputed/                   # خروجی استخراج آمادهٔ پرس‌وجو</code></pre>
+
+        <p>در پیاده‌سازی فعلی، مسیرهای اصلی خط‌لوله در <code>govah/govah/paths.py</code> تعریف شده‌اند. تابع <code>load_combined_reviews()</code> در <code>govah/govah/data/loaders.py</code> فایل <code>govah_data/combined_reviews/all_cs_reviews.jsonl</code> را می‌خواند و در صورت نبود آن از فایل‌های منبع fallback می‌گیرد. تابع <code>load_jobs()</code> نیز فایل <code>govah_data/jobvision/jobs.jsonl</code> را بارگذاری می‌کند. پوشهٔ تازهٔ <code>govah_data_cleaned/</code> در کنار این دو پوشه، بستهٔ مستقل خروجی‌های پاک‌سازی‌شده و گزارش آن‌ها را نگه می‌دارد؛ فایل‌های منبع در <code>govah_data/</code> دست‌نخورده باقی می‌مانند. وجود این بسته به‌تنهایی به معنی تغییر مسیر ورودی loaderهای فعلی نیست.</p>
+        <p>خروجی‌های مشتق‌شده در مسیر <code>govah/artifacts/precomputed/</code> شامل موارد زیر هستند:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 36%;">نام خروجی</th>
+                    <th style="width: 64%;">محتوا و نقش در سامانه</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>review_claims.jsonl</code></td>
+                    <td>claimهای استخراج‌شده از نظرها؛ یک claim در هر خط</td>
+                </tr>
+                <tr>
+                    <td><code>professor_cards.json</code></td>
+                    <td>خلاصهٔ نظرها و claimها به تفکیک هر استاد</td>
+                </tr>
+                <tr>
+                    <td><code>claim_conflicts.json</code></td>
+                    <td>زوج‌های پشتیبان یا متناقض بر اساس قطبیت claimها</td>
+                </tr>
+                <tr>
+                    <td><code>role_skill_index.json</code></td>
+                    <td>آمار مهارت‌ها و مهارت‌های پرتکرار به تفکیک نقش شغلی</td>
+                </tr>
+                <tr>
+                    <td><code>job_skills.json</code> و <code>skill_aliases.json</code></td>
+                    <td>خلاصهٔ استخراج مهارت و واژه‌نامهٔ هم‌ارزها</td>
+                </tr>
+                <tr>
+                    <td><code>roster_coverage.json</code></td>
+                    <td>وضعیت پوشش ۳۲ عضو رسمی هیئت‌علمی در دادهٔ نظرها</td>
+                </tr>
+                <tr>
+                    <td><code>pipeline_summary.json</code></td>
+                    <td>تعدادها و وضعیت کلی اجرای pipeline</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </section>
+
+    <!-- Section 4 -->
+    <section id="sec-4">
+        <h2>۴. اندازه و مشخصات کلی دادگان</h2>
+
+        <h3 id="sec-4-1">۴ـ۱. نمای کلی منبع‌ها</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">مجموعه / فایل</th>
+                    <th class="num" style="width: 22%;">اندازهٔ مجموعه</th>
+                    <th style="width: 48%;">توضیح شمارش</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>فهرست رسمی دانشکده</td>
+                    <td class="num">۳۲ عضو</td>
+                    <td>تعداد نام در <code>faculty_official.json</code> و <code>faculty_roster.json</code></td>
+                </tr>
+                <tr>
+                    <td>پروفایل‌های محلی Ostadio</td>
+                    <td class="num">۲۷ پروفایل</td>
+                    <td>ردیف‌های فایل <code>ostadio/professors.json</code></td>
+                </tr>
+                <tr>
+                    <td>خروجی CS از Ostadio</td>
+                    <td class="num">۱۳۲ ردیف</td>
+                    <td>ردیف‌های Ostadio در فایل تجمیع‌شده؛ ۷۶ دارای متن، ۵۶ بدون متن</td>
+                </tr>
+                <tr>
+                    <td>پست خام تلگرام</td>
+                    <td class="num">۳۷۰۸ پست</td>
+                    <td>پست‌های ذخیره‌شده در بازهٔ استخراج‌شده</td>
+                </tr>
+                <tr>
+                    <td>ردیف‌های تطبیق‌یافتهٔ تلگرام</td>
+                    <td class="num">۴۲ ردیف / ۳۲ پیام</td>
+                    <td>چند ردیف ممکن است به یک پست چندنامی تعلق داشته باشند</td>
+                </tr>
+                <tr>
+                    <td>ورودی تجمیع‌شدهٔ نظرها</td>
+                    <td class="num">۱۷۴ ردیف</td>
+                    <td>۱۳۲ ردیف Ostadio + ۴۲ ردیف Telegram</td>
+                </tr>
+                <tr>
+                    <td>متن غیرخالی یکتای ورودی نظر</td>
+                    <td class="num">۱۰۶ متن</td>
+                    <td>پس از حذف متن خالی و یکسان‌سازی فاصله‌ها؛ نه معیار هویت نگارشی/مفهومی</td>
+                </tr>
+                <tr>
+                    <td>آگهی JobVision</td>
+                    <td class="num">۲۲۰ آگهی</td>
+                    <td>یکتا بر اساس <code>id</code>؛ حدود ۱۹۳ شرکت</td>
+                </tr>
+                <tr>
+                    <td>مجموعهٔ طلایی نظر</td>
+                    <td class="num">۴۰ نظر / ۸۵ جمله</td>
+                    <td>برچسب‌گذاری جمله‌ای؛ در <code>eval/gold_samples.json</code></td>
+                </tr>
+                <tr>
+                    <td>مجموعهٔ طلایی مهارت</td>
+                    <td class="num">۳ آگهی</td>
+                    <td>نمونهٔ کوچک برای بررسی استخراج و تطبیق</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>پوشهٔ <code>govah_data/</code> در نسخهٔ موجود حدود <strong>۱۴ مگابایت</strong> فضای ذخیره‌سازی بازشده اشغال می‌کند. فایل‌های شاخص آن شامل حدود ۴٫۹ مگابایت برای پست خام تلگرام، ۲٫۸ مگابایت برای <code>jobs.jsonl</code> و ۱۶۵ کیلوبایت برای فایل تجمیع‌شدهٔ نظرها هستند که </p>
+        <p>در فایل تجمیع‌شده ۳۵ شکل نام استاد دیده می‌شود. پس از نرمال‌سازی نام، پوشش خروجی شامل کارت‌هایی برای ۳۲ عضو رسمی و چهار نام خارج از roster است؛ یک اختلاف املایی Ostadio نیز به نام رسمی متصل می‌شود. نام‌های بیرون از فهرست رسمی در خروجی استخراج باقی می‌مانند، اما در آمار پوشش اعضای رسمی محاسبه نمی‌شوند.</p>
+
+        <h3 id="sec-4-2">۴ـ۲. توزیع نظرها به تفکیک منبع</h3>
+
+        <!-- Figure 2: Review Sources Donut + Stacked Reduction Comparison -->
+        <div class="figure-card">
+            <div class="figure-header">
+                <h4 class="figure-title">شکل ۲. مقایسهٔ سهم منابع و پالایش رکوردها در پیکرهٔ نظرها</h4>
+                <span class="figure-tag">آمار تجمیع نظرها</span>
+            </div>
+            <svg viewBox="0 0 900 265" xmlns="http://www.w3.org/2000/svg">
+                <!-- Right Panel: Donut Chart (x: 560..880) -->
+                <rect x="550" y="10" width="340" height="245" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="720" y="34" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">سهم منابع در فایل تجمیع‌شده (۱۷۴ ردیف)</text>
+
+                <!-- Donut circle center (775, 138), r=62, circumference = 2*pi*62 = 389.56 -->
+                <!-- Ostadio: 132/174 = 75.86% -> 295.5px; Telegram: 42/174 = 24.14% -> 94.0px -->
+                <circle cx="775" cy="138" r="62" fill="none" stroke="#e2e8f0" stroke-width="24"/>
+                <circle cx="775" cy="138" r="62" fill="none" stroke="#2563eb" stroke-width="24"
+                        stroke-dasharray="295.5 389.56" transform="rotate(-90 775 138)"/>
+                <circle cx="775" cy="138" r="62" fill="none" stroke="#0d9488" stroke-width="24"
+                        stroke-dasharray="94.06 389.56" stroke-dashoffset="-295.5" transform="rotate(-90 775 138)"/>
+
+                <text x="775" y="134" font-size="18" font-weight="800" fill="#0f172a" text-anchor="middle">۱۷۴</text>
+                <text x="775" y="152" font-size="10.5" fill="#64748b" text-anchor="middle">کل ردیف‌ها</text>
+
+                <!-- Donut Legend -->
+                <rect x="668" y="96" width="12" height="12" rx="3" fill="#2563eb"/>
+                <text x="662" y="106" font-size="11" font-weight="700" fill="#0f172a" text-anchor="start">Ostadio</text>
+                <text x="662" y="122" font-size="10.5" fill="#475569" text-anchor="start">۱۳۲ ردیف (۷۵٫۹٪)</text>
+
+                <rect x="668" y="152" width="12" height="12" rx="3" fill="#0d9488"/>
+                <text x="662" y="162" font-size="11" font-weight="700" fill="#0f172a" text-anchor="start">Telegram</text>
+                <text x="662" y="178" font-size="10.5" fill="#475569" text-anchor="start">۴۲ ردیف (۲۴٫۱٪)</text>
+
+                <!-- Left Panel: Multi-stage Bar Breakdown (x: 10..532) -->
+                <rect x="10" y="10" width="522" height="245" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+                <text x="271" y="34" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">مقایسهٔ تعداد رکوردها در مراحل پالایش متن</text>
+
+                <!-- Grid lines (scale: max 180 -> width 310px, right baseline at x=375) -->
+                <line x1="375" y1="54" x2="375" y2="212" stroke="#cbd5e1" stroke-width="1"/>
+                <line x1="289" y1="54" x2="289" y2="212" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+                <line x1="203" y1="54" x2="203" y2="212" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+                <line x1="117" y1="54" x2="117" y2="212" stroke="#e2e8f0" stroke-dasharray="3,3"/>
+                <text x="375" y="226" font-size="9.5" fill="#64748b" text-anchor="middle">۰</text>
+                <text x="289" y="226" font-size="9.5" fill="#64748b" text-anchor="middle">۵۰</text>
+                <text x="203" y="226" font-size="9.5" fill="#64748b" text-anchor="middle">۱۰۰</text>
+                <text x="117" y="226" font-size="9.5" fill="#64748b" text-anchor="middle">۱۵۰</text>
+
+                <!-- Bar 1: Total Rows = 174 (132 Ostadio = 227px, 42 Telegram = 72px) -->
+                <text x="515" y="82" font-size="11" font-weight="700" fill="#0f172a" text-anchor="start">کل ردیف‌های ورودی</text>
+                <rect x="148" y="65" width="227" height="24" rx="4" fill="#2563eb"/>
+                <text x="261" y="81" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">۱۳۲</text>
+                <rect x="76" y="65" width="72" height="24" rx="4" fill="#0d9488"/>
+                <text x="112" y="81" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">۴۲</text>
+                <text x="68" y="81" font-size="11" font-weight="800" fill="#0f172a" text-anchor="end">۱۷۴</text>
+
+                <!-- Bar 2: Non-empty Text = 118 (76 Ostadio = 131px, 42 Telegram = 72px) -->
+                <text x="515" y="134" font-size="11" font-weight="700" fill="#0f172a" text-anchor="start">دارای متن غیرخالی</text>
+                <rect x="244" y="117" width="131" height="24" rx="4" fill="#2563eb"/>
+                <text x="309" y="133" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">۷۶</text>
+                <rect x="172" y="117" width="72" height="24" rx="4" fill="#0d9488"/>
+                <text x="208" y="133" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">۴۲</text>
+                <text x="164" y="133" font-size="11" font-weight="800" fill="#0f172a" text-anchor="end">۱۱۸</text>
+
+                <!-- Bar 3: Unique Non-empty = 106 (76 Ostadio, 31 Telegram, 1 shared -> 106 total = 182.5px) -->
+                <text x="515" y="186" font-size="11" font-weight="700" fill="#0f172a" text-anchor="start">متن یکتای غیرخالی</text>
+                <rect x="192.5" y="169" width="182.5" height="24" rx="4" fill="#1e3a8a"/>
+                <text x="283" y="185" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">۷۶ (Ostadio) + ۳۱ (Telegram) − ۱ مشترک</text>
+                <text x="184" y="185" font-size="11" font-weight="800" fill="#0f172a" text-anchor="end">۱۰۶</text>
+            </svg>
+            <div class="figure-caption">تفاوت میان تعداد کل ردیف‌ها (۱۷۴)، ردیف‌های دارای متن (۱۱۸) و متن‌های یکتای غیرخالی پس از حذف هم‌پوشانی و تکرار چنداستادی (۱۰۶)</div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 24%;">منبع</th>
+                    <th class="num" style="width: 16%;">ردیف</th>
+                    <th class="num" style="width: 20%;">متن غیرخالی</th>
+                    <th class="num" style="width: 22%;">متن غیرخالی یکتا</th>
+                    <th class="num" style="width: 18%;">نام استادِ منتسب</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ostadio</td>
+                    <td class="num">۱۳۲</td>
+                    <td class="num">۷۶</td>
+                    <td class="num">۷۶</td>
+                    <td class="num">۲۷</td>
+                </tr>
+                <tr>
+                    <td>Telegram</td>
+                    <td class="num">۴۲</td>
+                    <td class="num">۴۲</td>
+                    <td class="num">۳۱</td>
+                    <td class="num">۲۱</td>
+                </tr>
+                <tr class="total-row">
+                    <td>جمع</td>
+                    <td class="num">۱۷۴</td>
+                    <td class="num">۱۱۸</td>
+                    <td class="num">۱۰۶ در کل</td>
+                    <td class="num">—</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>در تلگرام، یک پیام که نام چند استاد را دربرمی‌گیرد می‌تواند برای هر استاد ردیف جداگانه‌ای بگیرد؛ بنابراین تعداد ردیف، تعداد پیام یکتا و تعداد متن یکتا سه معیار متفاوت‌اند. افزون بر این، یکی از متن‌های غیرخالی در هر دو منبع تکرار شده است و به همین دلیل جمع تعداد متن‌های یکتای درون‌منبع (۷۶ + ۳۱ = ۱۰۷) یک واحد بیشتر از تعداد یکتای کل (۱۰۶) است. در Ostadio نیز همهٔ ردیف‌های انتخاب‌شده متن کامل ندارند. فایل <code>combined_reviews/index.json</code> شمارش ردیف‌ها به تفکیک نام استاد و منبع را نگهداری می‌کند.</p>
+
+        <h3 id="sec-4-3">۴ـ۳. پوشش اعضای رسمی</h3>
+        <p>مطابق فایل <code>govah/artifacts/precomputed/roster_coverage.json</code>، از میان ۳۲ عضو رسمی roster، برای ۳۱ نفر دست‌کم یک نظر ثبت شده و هشت نفر پوشش کم (یک یا دو نظر) دارند. یک عضو رسمی در داده‌های گردآوری‌شده هیچ نظری ندارد. شایان توجه است که «وجود نظر» با «وجود متن قابل‌تحلیل» یکسان نیست؛ برای نمونه بخشی از ردیف‌های Ostadio تنها امتیاز عددی یا اطلاعات درس را ثبت کرده‌اند.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">وضعیت بر اساس تعداد نظر</th>
+                    <th class="num" style="width: 18%;">تعداد استاد</th>
+                    <th style="width: 52%;">تعریف استفاده‌شده در کد</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>بدون نظر</td>
+                    <td class="num">۱</td>
+                    <td><code>none</code>: صفر نظر ثبت‌شده</td>
+                </tr>
+                <tr>
+                    <td>پوشش کم</td>
+                    <td class="num">۸</td>
+                    <td><code>thin</code>: یک یا دو نظر</td>
+                </tr>
+                <tr>
+                    <td>دارای حداقل سه نظر</td>
+                    <td class="num">۲۳</td>
+                    <td>شامل سطح‌های <code>moderate</code> و <code>rich</code></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Figure 3: Faculty Coverage Visual Chart -->
+        <div class="figure-card">
+            <div class="figure-header">
+                <h4 class="figure-title">شکل ۳. توزیع پوشش ۳۲ عضو رسمی هیئت‌علمی و استادان دارای بیشترین ردیف نظر</h4>
+                <span class="figure-tag">پوشش اعضای دانشکده</span>
+            </div>
+            <svg viewBox="0 0 900 250" xmlns="http://www.w3.org/2000/svg">
+                <!-- Top Stacked Proportion Bar for 32 Faculty Members -->
+                <text x="890" y="24" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">سهم سطوح پوشش در میان ۳۲ عضو رسمی دانشکده:</text>
+                <!-- Width = 880px (x: 10..890). 23/32 = 632.5px, 8/32 = 220px, 1/32 = 27.5px -->
+                <rect x="257.5" y="34" width="632.5" height="28" rx="5" fill="#1d4ed8"/>
+                <text x="573" y="52" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">حداقل ۳ نظر (moderate / rich): ۲۳ استاد (۷۱٫۹٪)</text>
+
+                <rect x="37.5" y="34" width="220" height="28" rx="5" fill="#f59e0b"/>
+                <text x="147.5" y="52" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">پوشش کم (thin): ۸ استاد (۲۵٪)</text>
+
+                <rect x="10" y="34" width="27.5" height="28" rx="4" fill="#e11d48"/>
+                <text x="23.7" y="52" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">۱</text>
+
+                <!-- Top 8 Professors Horizontal Bars -->
+                <text x="890" y="88" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">اعضای رسمی دارای بیشترین تعداد ردیف نظر ثبت‌شده:</text>
+
+                <!-- Scale: max 15 -> 580px (baseline x=705, left end x=125) -->
+                <g font-size="10.5" fill="#334155">
+                    <text x="890" y="112" font-weight="600" text-anchor="start">صادق علی اکبری</text>
+                    <rect x="164" y="99" width="541" height="16" rx="3" fill="#2563eb"/>
+                    <text x="156" y="112" font-weight="700" fill="#0f172a" text-anchor="end">۱۴ ردیف</text>
+
+                    <text x="890" y="133" font-weight="600" text-anchor="start">مجتبی وحیدی اصل</text>
+                    <rect x="241" y="120" width="464" height="16" rx="3" fill="#2563eb"/>
+                    <text x="233" y="133" font-weight="700" fill="#0f172a" text-anchor="end">۱۲ ردیف</text>
+
+                    <text x="890" y="154" font-weight="600" text-anchor="start">کیوان ناوی</text>
+                    <rect x="280" y="141" width="425" height="16" rx="3" fill="#3b82f6"/>
+                    <text x="272" y="154" font-weight="700" fill="#0f172a" text-anchor="end">۱۱ ردیف</text>
+
+                    <text x="890" y="175" font-weight="600" text-anchor="start">حمیدرضا مهدیانی</text>
+                    <rect x="318" y="162" width="387" height="16" rx="3" fill="#3b82f6"/>
+                    <text x="310" y="175" font-weight="700" fill="#0f172a" text-anchor="end">۱۰ ردیف</text>
+
+                    <text x="890" y="196" font-weight="600" text-anchor="start">منیره عبدوس / رامک قوامی‌زاده میبدی</text>
+                    <rect x="357" y="183" width="348" height="16" rx="3" fill="#60a5fa"/>
+                    <text x="349" y="196" font-weight="700" fill="#0f172a" text-anchor="end">هر کدام ۹ ردیف</text>
+
+                    <text x="890" y="217" font-weight="600" text-anchor="start">فرشاد صفایی سمنانی</text>
+                    <rect x="396" y="204" width="309" height="16" rx="3" fill="#60a5fa"/>
+                    <text x="388" y="217" font-weight="700" fill="#0f172a" text-anchor="end">۸ ردیف</text>
+
+                    <text x="890" y="238" font-weight="600" text-anchor="start">محمود نشاطی / سید حسین عطارزاده / حسن حقیقی / علی جهانیان</text>
+                    <rect x="434" y="225" width="271" height="16" rx="3" fill="#93c5fd"/>
+                    <text x="426" y="238" font-weight="700" fill="#0f172a" text-anchor="end">هر کدام ۷ ردیف</text>
+                </g>
+            </svg>
+            <div class="figure-caption">توزیع آماری تعداد ردیف‌های ثبت‌شده در کارت‌های فعلی اعضای رسمی هیئت‌علمی دانشکده</div>
+        </div>
+
+        <p>شمار کامل نظرهای ثبت‌شده برای هر یک از ۳۲ عضو رسمی در خروجی ثبت‌شده به شرح زیر است:</p>
+
+        <table class="faculty-grid">
+            <thead>
+                <tr>
+                    <th style="width: 36%;">نام استاد</th>
+                    <th class="num" style="width: 14%;">تعداد نظر</th>
+                    <th style="width: 36%;">نام استاد</th>
+                    <th class="num" style="width: 14%;">تعداد نظر</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>آرمین سلیمی بدر</td>
+                    <td class="num">۶</td>
+                    <td>مجتبی وحیدی اصل</td>
+                    <td class="num">۱۲</td>
+                </tr>
+                <tr>
+                    <td>محمود نشاطی</td>
+                    <td class="num">۷</td>
+                    <td>کیوان ناوی</td>
+                    <td class="num">۱۱</td>
+                </tr>
+                <tr>
+                    <td>اسلام ناظمی</td>
+                    <td class="num">۳</td>
+                    <td>حمیدرضا مهدیانی</td>
+                    <td class="num">۱۰</td>
+                </tr>
+                <tr>
+                    <td>حامد ملک</td>
+                    <td class="num">۶</td>
+                    <td>رامک قوامی زاده میبدی</td>
+                    <td class="num">۹</td>
+                </tr>
+                <tr>
+                    <td>صادق علی اکبری</td>
+                    <td class="num">۱۴</td>
+                    <td>سید حسین عطارزاده نیاکی</td>
+                    <td class="num">۷</td>
+                </tr>
+                <tr>
+                    <td>منیره عبدوس</td>
+                    <td class="num">۹</td>
+                    <td>مقصود عباسپور</td>
+                    <td class="num">۳</td>
+                </tr>
+                <tr>
+                    <td>علیرضا طالب پور</td>
+                    <td class="num">۲</td>
+                    <td>فرشاد صفایی سمنانی</td>
+                    <td class="num">۸</td>
+                </tr>
+                <tr>
+                    <td>فریدون شمس علیئی</td>
+                    <td class="num">۲</td>
+                    <td>مهرنوش شمس فرد</td>
+                    <td class="num">۴</td>
+                </tr>
+                <tr>
+                    <td>یاسر شکفته</td>
+                    <td class="num">۶</td>
+                    <td>علیرضا شاملی سندی</td>
+                    <td class="num">۳</td>
+                </tr>
+                <tr>
+                    <td>عبدالمعین اسقائی</td>
+                    <td class="num">۱</td>
+                    <td>الهام چشمی خانی خانقاه</td>
+                    <td class="num">۳</td>
+                </tr>
+                <tr>
+                    <td>حسن حقیقی</td>
+                    <td class="num">۷</td>
+                    <td>علی جهانیان</td>
+                    <td class="num">۷</td>
+                </tr>
+                <tr>
+                    <td>قاسم جابری پور</td>
+                    <td class="num">۳</td>
+                    <td>احمدعلی آبین</td>
+                    <td class="num">۲</td>
+                </tr>
+                <tr>
+                    <td>محسن ابراهیمی مقدم</td>
+                    <td class="num">۳</td>
+                    <td>سید محمد حسینی</td>
+                    <td class="num">۱</td>
+                </tr>
+                <tr>
+                    <td>دارا رحمتی</td>
+                    <td class="num">۳</td>
+                    <td>محبوبه ریاحی مدوار</td>
+                    <td class="num">۱</td>
+                </tr>
+                <tr>
+                    <td>راضیه سالاری فرد</td>
+                    <td class="num">۲</td>
+                    <td>محبوبه صمدی</td>
+                    <td class="num">۳</td>
+                </tr>
+                <tr>
+                    <td>مهران علیدوست نیا</td>
+                    <td class="num">۱</td>
+                    <td>مائده مشرف دهکردی</td>
+                    <td class="num">۱</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>این جدول تعداد ردیف‌های ثبت‌شده در کارت هر استاد را نشان می‌دهد، نه تعداد متن‌های مستقل و قابل‌تحلیل. بخشی از کل ۱۷۴ ردیف نیز به چهار نام خارج از roster تعلق دارد.</p>
+
+        <h3 id="sec-4-4">۴ـ۴. توزیع دسته‌های آگهی</h3>
+        <p>دسته‌های ذخیره‌شده در آگهی‌ها چندبرچسبی هستند؛ از این رو جمع تعداد انتساب‌های دسته از تعداد کل آگهی‌ها بیشتر است، زیرا یک آگهی می‌تواند هم‌زمان در بیش از یک دسته قرار گیرد. در <code>jobs_summary.json</code> فراوانی دسته‌های رسمی به شرح زیر ثبت شده است:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 75%;">دستهٔ JobVision</th>
+                    <th class="num" style="width: 25%;">تعداد انتساب</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>توسعهٔ نرم‌افزار و برنامه‌نویسی</td><td class="num">۶۰</td></tr>
+                <tr><td>دیجیتال مارکتینگ و سئو</td><td class="num">۲۸</td></tr>
+                <tr><td>شبکه / DevOps / پشتیبانی</td><td class="num">۲۸</td></tr>
+                <tr><td>طراحی رابط و تجربهٔ کاربری (UI/UX)</td><td class="num">۲۳</td></tr>
+                <tr><td>تست نرم‌افزار</td><td class="num">۲۲</td></tr>
+                <tr><td>مدیر محصول / مالک محصول</td><td class="num">۲۰</td></tr>
+                <tr><td>علوم داده / هوش مصنوعی</td><td class="num">۲۰</td></tr>
+                <tr><td>طراحی بازی</td><td class="num">۱۹</td></tr>
+                <tr><td>ترجمه / تولید محتوا / نویسندگی و ویراستاری</td><td class="num">۱۳</td></tr>
+                <tr><td>تحلیل و توسعهٔ کسب‌وکار / استراتژی / برنامه‌ریزی</td><td class="num">۹</td></tr>
+                <tr><td>طراحی گرافیک / انیمیشن</td><td class="num">۵</td></tr>
+                <tr><td>مهندسی صنایع / تولید / مدیریت پروژه</td><td class="num">۴</td></tr>
+                <tr><td>مسئول دفتر / امور اداری</td><td class="num">۲</td></tr>
+                <tr><td>مالی و حسابداری</td><td class="num">۲</td></tr>
+                <tr><td>تکنسین فنی / تعمیرکار</td><td class="num">۲</td></tr>
+                <tr><td>خدمات و پشتیبانی مشتریان</td><td class="num">۲</td></tr>
+                <tr><td>فروش و بازاریابی، فروشنده و ویزیتور</td><td class="num">۲</td></tr>
+                <tr><td>مهندسی برق</td><td class="num">۲</td></tr>
+                <tr><td>مدیر اجرایی / مدیر داخلی</td><td class="num">۱</td></tr>
+                <tr><td>فروش و بازاریابی، سطوح کارشناسی و مدیریتی</td><td class="num">۱</td></tr>
+                <tr><td>مهندسی صنایع غذایی</td><td class="num">۱</td></tr>
+                <tr><td>کارگر ساده / نیروی خدماتی</td><td class="num">۱</td></tr>
+                <tr><td>خرید / تدارکات</td><td class="num">۱</td></tr>
+                <tr><td>آموزش / تدریس</td><td class="num">۱</td></tr>
+            </tbody>
+        </table>
+
+        <p>فیلد <code>source_query</code> نیز روش دستیابی به هر آگهی (جست‌وجوی دسته‌ای یا کلیدواژه‌ای) را ثبت می‌کند. در داده‌های گردآوری‌شده، توزیع آگهی‌ها در دسته‌بندی داخلی نقش‌های شغلی چنین است:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 50%;">نقش داخلی</th>
+                    <th class="num" style="width: 50%;">تعداد آگهی</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><code>other</code></td><td class="num">۱۰۲</td></tr>
+                <tr><td><code>product</code></td><td class="num">۲۱</td></tr>
+                <tr><td><code>qa</code></td><td class="num">۲۰</td></tr>
+                <tr><td><code>ui_ux</code></td><td class="num">۲۰</td></tr>
+                <tr><td><code>ml</code></td><td class="num">۱۱</td></tr>
+                <tr><td><code>backend</code></td><td class="num">۱۰</td></tr>
+                <tr><td><code>fullstack</code></td><td class="num">۹</td></tr>
+                <tr><td><code>mobile</code></td><td class="num">۸</td></tr>
+                <tr><td><code>frontend</code></td><td class="num">۷</td></tr>
+                <tr><td><code>security</code></td><td class="num">۶</td></tr>
+                <tr><td><code>devops</code></td><td class="num">۵</td></tr>
+                <tr><td><code>data</code></td><td class="num">۱</td></tr>
+                <tr class="total-row"><td>جمع</td><td class="num">۲۲۰</td></tr>
+            </tbody>
+        </table>
+
+        <p>این نقش‌ها بر پایهٔ کلیدواژه‌های عنوان شغلی تعیین می‌شوند و با دسته‌های رسمی JobVision یکسان نیستند. سهم بالای دستهٔ <code>other</code> نشان می‌دهد که نگاشت عنوان‌ها در این نسخه هنوز پوشش محدودی دارد.</p>
+
+        <h3 id="sec-4-5">۴ـ۵. جنبه‌های نظر در دادهٔ طلایی</h3>
+        <p>برچسب‌های طلایی به سطح جمله تعلق دارند و یک جمله می‌تواند بیش از یک جنبه را دربرگیرد؛ بنابراین مجموع تعداد انتساب جنبه‌ها (۱۲۱ برچسب) از ۸۵ واحد جمله‌ای بیشتر است. فراوانی زیر از ۸۵ واحد جمله‌ای در splitهای تعریف‌شده استخراج شده است:</p>
+
+        <!-- Figure 4: Gold Aspects & Polarity Chart -->
+        <div class="figure-card">
+            <div class="figure-header">
+                <h4 class="figure-title">شکل ۴. فراوانی جنبه‌های معنایی و توزیع قطبیت در مجموعهٔ طلایی (۸۵ جمله)</h4>
+                <span class="figure-tag">تحلیل پیکرهٔ طلایی</span>
+            </div>
+            <svg viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg">
+                <!-- Top Stacked Bar: Polarity across 85 sentences -->
+                <text x="890" y="22" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">توزیع قطبیت جمله‌ها (۸۵ جمله؛ یک برچسب قطبیت برای هر جمله):</text>
+                <!-- Width = 880px (x: 10..890). 36/85 = 372.7px, 36/85 = 372.7px, 9/85 = 93.2px, 4/85 = 41.4px -->
+                <rect x="517.3" y="32" width="372.7" height="28" rx="4" fill="#10b981"/>
+                <text x="703" y="50" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">مثبت (positive): ۳۶ جمله (۴۲٫۴٪)</text>
+
+                <rect x="144.6" y="32" width="372.7" height="28" rx="4" fill="#ef4444"/>
+                <text x="331" y="50" font-size="10.5" font-weight="700" fill="#ffffff" text-anchor="middle">منفی (negative): ۳۶ جمله (۴۲٫۴٪)</text>
+
+                <rect x="51.4" y="32" width="93.2" height="28" rx="4" fill="#64748b"/>
+                <text x="98" y="50" font-size="10" font-weight="700" fill="#ffffff" text-anchor="middle">خنثی: ۹</text>
+
+                <rect x="10" y="32" width="41.4" height="28" rx="4" fill="#f59e0b"/>
+                <text x="30.7" y="50" font-size="9.5" font-weight="700" fill="#ffffff" text-anchor="middle">آمیخته: ۴</text>
+
+                <!-- Horizontal Bar Chart for 12 Aspects (total 121 assignments) -->
+                <text x="890" y="86" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="start">فراوانی ۱۲ جنبه در ۸۵ جمله (مجموع ۱۲۱ انتساب چندبرچسبی):</text>
+
+                <!-- Scale: max 30 -> 560px (baseline x=665, left end x=105) -->
+                <g font-size="10.2" fill="#334155">
+                    <text x="890" y="108" font-weight="600" text-anchor="start">کیفیت تدریس (teaching_quality)</text>
+                    <rect x="124" y="96" width="541" height="14" rx="3" fill="#1d4ed8"/>
+                    <text x="116" y="108" font-weight="700" fill="#0f172a" text-anchor="end">۲۹</text>
+
+                    <text x="890" y="128" font-weight="600" text-anchor="start">نمره‌دهی (grading)</text>
+                    <rect x="422" y="116" width="243" height="14" rx="3" fill="#2563eb"/>
+                    <text x="414" y="128" font-weight="700" fill="#0f172a" text-anchor="end">۱۳</text>
+
+                    <text x="890" y="148" font-weight="600" text-anchor="start">منابع و جزوه (materials)</text>
+                    <rect x="460" y="136" width="205" height="14" rx="3" fill="#3b82f6"/>
+                    <text x="452" y="148" font-weight="700" fill="#0f172a" text-anchor="end">۱۱</text>
+
+                    <text x="890" y="168" font-weight="600" text-anchor="start">رفتار (behavior)</text>
+                    <rect x="478" y="156" width="187" height="14" rx="3" fill="#3b82f6"/>
+                    <text x="470" y="168" font-weight="700" fill="#0f172a" text-anchor="end">۱۰</text>
+
+                    <text x="890" y="188" font-weight="600" text-anchor="start">امتحان (exams)</text>
+                    <rect x="478" y="176" width="187" height="14" rx="3" fill="#3b82f6"/>
+                    <text x="470" y="188" font-weight="700" fill="#0f172a" text-anchor="end">۱۰</text>
+
+                    <text x="890" y="208" font-weight="600" text-anchor="start">پروژه و تمرین (projects)</text>
+                    <rect x="478" y="196" width="187" height="14" rx="3" fill="#3b82f6"/>
+                    <text x="470" y="208" font-weight="700" fill="#0f172a" text-anchor="end">۱۰</text>
+
+                    <text x="890" y="228" font-weight="600" text-anchor="start">حجم کار (workload)</text>
+                    <rect x="478" y="216" width="187" height="14" rx="3" fill="#3b82f6"/>
+                    <text x="470" y="228" font-weight="700" fill="#0f172a" text-anchor="end">۱۰</text>
+
+                    <text x="890" y="248" font-weight="600" text-anchor="start">دشواری (difficulty)</text>
+                    <rect x="497" y="236" width="168" height="14" rx="3" fill="#60a5fa"/>
+                    <text x="489" y="248" font-weight="700" fill="#0f172a" text-anchor="end">۹</text>
+
+                    <text x="890" y="268" font-weight="600" text-anchor="start">توصیه (recommendation)</text>
+                    <rect x="534" y="256" width="131" height="14" rx="3" fill="#60a5fa"/>
+                    <text x="526" y="268" font-weight="700" fill="#0f172a" text-anchor="end">۷</text>
+
+                    <text x="890" y="288" font-weight="600" text-anchor="start">حضور و غیاب (attendance)</text>
+                    <rect x="572" y="276" width="93" height="14" rx="3" fill="#93c5fd"/>
+                    <text x="564" y="288" font-weight="700" fill="#0f172a" text-anchor="end">۵</text>
+
+                    <text x="890" y="308" font-weight="600" text-anchor="start">قرارداد ارزیابی و بارم (assessment_contract)</text>
+                    <rect x="572" y="296" width="93" height="14" rx="3" fill="#93c5fd"/>
+                    <text x="564" y="308" font-weight="700" fill="#0f172a" text-anchor="end">۵</text>
+
+                    <text x="890" y="328" font-weight="600" text-anchor="start">سایر (other)</text>
+                    <rect x="628" y="316" width="37" height="14" rx="3" fill="#cbd5e1"/>
+                    <text x="620" y="328" font-weight="700" fill="#0f172a" text-anchor="end">۲</text>
+                </g>
+            </svg>
+            <div class="figure-caption">توازن دقیق میان قطبیت مثبت و منفی (هر کدام ۳۶ جمله) و غلبهٔ جنبهٔ «کیفیت تدریس» در جمله‌های برچسب‌گذاری‌شده</div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 65%;">جنبه</th>
+                    <th class="num" style="width: 35%;">تعداد انتساب در ۸۵ جمله</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>کیفیت تدریس (<code>teaching_quality</code>)</td><td class="num">۲۹</td></tr>
+                <tr><td>نمره‌دهی (<code>grading</code>)</td><td class="num">۱۳</td></tr>
+                <tr><td>منابع و جزوه (<code>materials</code>)</td><td class="num">۱۱</td></tr>
+                <tr><td>رفتار (<code>behavior</code>)</td><td class="num">۱۰</td></tr>
+                <tr><td>امتحان (<code>exams</code>)</td><td class="num">۱۰</td></tr>
+                <tr><td>پروژه و تمرین (<code>projects</code>)</td><td class="num">۱۰</td></tr>
+                <tr><td>حجم کار (<code>workload</code>)</td><td class="num">۱۰</td></tr>
+                <tr><td>دشواری (<code>difficulty</code>)</td><td class="num">۹</td></tr>
+                <tr><td>توصیه (<code>recommendation</code>)</td><td class="num">۷</td></tr>
+                <tr><td>حضور و غیاب (<code>attendance</code>)</td><td class="num">۵</td></tr>
+                <tr><td>قرارداد ارزیابی و بارم (<code>assessment_contract</code>)</td><td class="num">۵</td></tr>
+                <tr><td>سایر (<code>other</code>)</td><td class="num">۲</td></tr>
+            </tbody>
+        </table>
+
+        <p>فراوانی قطبیت، که برای هر جمله یک برچسب واحد دارد، به صورت زیر است:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 65%;">قطبیت</th>
+                    <th class="num" style="width: 35%;">تعداد جمله</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>مثبت (<code>positive</code>)</td><td class="num">۳۶</td></tr>
+                <tr><td>منفی (<code>negative</code>)</td><td class="num">۳۶</td></tr>
+                <tr><td>خنثی (<code>neutral</code>)</td><td class="num">۹</td></tr>
+                <tr><td>آمیخته (<code>mixed</code>)</td><td class="num">۴</td></tr>
+                <tr class="total-row"><td>جمع</td><td class="num">۸۵</td></tr>
+            </tbody>
+        </table>
+
+        <p>در این طرح، برچسب <code>mixed</code> به جمله‌هایی اختصاص می‌یابد که هم‌زمان نشانهٔ مثبت و منفی دارند. نام فنی ۱۲ جنبه در فایل <code>govah/govah/ie/schema.py</code> ثبت شده است.</p>
+
+        <h3 id="sec-4-6">۴ـ۶. برچسب‌های خود سایت Ostadio</h3>
+        <p>برخی از رکوردهای Ostadio دارای برچسب‌های توصیفی ازپیش‌تعریف‌شدهٔ خود وب‌سایت هستند. این برچسب‌ها در فیلد <code>tags</code> قرار می‌گیرند و <strong>جایگزین برچسب‌های طلایی سطح جمله (gold sentence labels) پروژه نیستند</strong>؛ زیرا ممکن است به کلیت شخصیت یا شیوهٔ استاد اشاره کنند، نه اینکه یک جملهٔ معین را از نظر جنبه و قطبیت برچسب بزنند.</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 65%;">برچسب سایت Ostadio</th>
+                    <th class="num" style="width: 35%;">تعداد مشاهده</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>محترمه</td><td class="num">۴۳</td></tr>
+                <tr><td>امتحانش سخته</td><td class="num">۲۹</td></tr>
+                <tr><td>تدریس جذاب</td><td class="num">۲۸</td></tr>
+                <tr><td>حسابی کار می‌کشه</td><td class="num">۲۶</td></tr>
+                <tr><td>انرژی مثبته</td><td class="num">۲۳</td></tr>
+                <tr><td>کلاسش تعاملیه</td><td class="num">۲۰</td></tr>
+                <tr><td>خوش‌بیانه</td><td class="num">۱۷</td></tr>
+                <tr><td>در دسترسه</td><td class="num">۱۷</td></tr>
+                <tr><td>نمره‌دهی شفاف</td><td class="num">۱۶</td></tr>
+                <tr><td>دلسوزه</td><td class="num">۱۴</td></tr>
+                <tr><td>پروژهٔ گروهی</td><td class="num">۱۴</td></tr>
+                <tr><td>پرانرژیه</td><td class="num">۱۰</td></tr>
+                <tr><td>ارائهٔ سنگین</td><td class="num">۸</td></tr>
+                <tr><td>منعطفه</td><td class="num">۸</td></tr>
+                <tr><td>جزوش سنگینه</td><td class="num">۵</td></tr>
+                <tr><td>عشقهٔ امتحانه</td><td class="num">۴</td></tr>
+                <tr><td>غیبت = افتادن</td><td class="num">۴</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section 5 -->
+    <section id="sec-5">
+        <h2>۵. محتوای رکوردها</h2>
+
+        <h3 id="sec-5-1">۵ـ۱. رکورد نظر در فایل تجمیع‌شده</h3>
+        <p>فایل <code>all_cs_reviews.jsonl</code> در قالب <strong>JSON Lines (JSONL)</strong> ذخیره شده است؛ به این معنا که هر خط آن یک شیء JSON مستقل است. فیلدهای اصلی این رکوردها عبارت‌اند از:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 32%;">نام فیلد</th>
+                    <th style="width: 68%;">توصیف</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><code>text</code></td><td>متن اصلی نظر یا پست</td></tr>
+                <tr><td><code>professor_name_matched</code></td><td>شکل نام استادی که ردیف به او متصل شده است</td></tr>
+                <tr><td><code>source</code></td><td>منبع داده، معمولاً <code>ostadio</code> یا <code>telegram</code></td></tr>
+                <tr><td><code>message_id</code></td><td>شناسهٔ پیام تلگرام؛ برای رکورد Ostadio معمولاً خالی است</td></tr>
+                <tr><td><code>professor_id</code></td><td>شناسهٔ پروفایل استاد در Ostadio، در صورت وجود</td></tr>
+                <tr><td><code>course_info</code></td><td>نام درس یا اطلاعات مرتبط با درس؛ در رکورد تلگرام عموماً خالی است</td></tr>
+                <tr><td><code>rating</code></td><td>امتیاز عددی Ostadio، در صورت وجود</td></tr>
+                <tr><td><code>date</code></td><td>تاریخ منبع؛ قالب تاریخ در دو منبع یکسان نیست</td></tr>
+                <tr><td><code>url</code></td><td>پیوند به پست یا صفحه، در صورتی که در فرایند استخراج نگهداری شده باشد</td></tr>
+                <tr><td><code>confidence</code></td><td>میزان اطمینان تطبیق نام، به‌ویژه برای تطبیق‌های تلگرام</td></tr>
+                <tr><td><code>match_kind</code></td><td>نوع تطبیق نام در خروجی تلگرام، در صورت وجود</td></tr>
+            </tbody>
+        </table>
+
+        <p>نمونهٔ زیر صرفاً یک <strong>نمونهٔ ساختاری</strong> است و نظر واقعی منتسب به استاد مشخصی نیست:</p>
+
+<pre><code>{
+  "source": "ostadio",
+  "professor_name_matched": "نام استاد مطابق roster",
+  "confidence": 1.0,
+  "date": "1405/01/01",
+  "text": "تدریس درس با مثال‌های روشن انجام می‌شد. تمرین‌ها زمان‌بر بودند.",
+  "url": null,
+  "message_id": null,
+  "rating": "4.0",
+  "course_info": "درس: نمونهٔ درس",
+  "professor_id": "12345"
+}</code></pre>
+
+        <p>رکوردهای Ostadio در فایل خام منبع دارای فیلدهایی نظیر <code>reviewer_name</code> و <code>review_id</code> نیز هستند، اما مرحلهٔ تجمیع آن‌ها را به شکل یکسان در ورودی اصلی نگه نمی‌دارد. در مقابل، ردیف‌های تلگرام معمولاً شامل <code>match_kind</code> و <code>message_id</code> هستند؛ بنابراین schema میان دو منبع کاملاً یکسان نیست و برخی فیلدها برای یک منبع تهی باقی می‌مانند.</p>
+
+        <h3 id="sec-5-2">۵ـ۲. رکورد آگهی شغلی</h3>
+        <p>هر خط از فایل <code>jobs.jsonl</code> یک آگهی شغلی مستقل است که فیلدهای مهم آن در جدول زیر آمده است:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 38%;">نام فیلد(ها)</th>
+                    <th style="width: 62%;">توصیف</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><code>id</code></td><td>شناسهٔ آگهی؛ کلید یکتایی در گردآوری</td></tr>
+                <tr><td><code>title</code>, <code>company</code>, <code>company_id</code></td><td>عنوان شغل و اطلاعات شرکت</td></tr>
+                <tr><td><code>location</code>, <code>is_remote</code></td><td>موقعیت مکانی و وضعیت دورکاری، در صورت ثبت در منبع</td></tr>
+                <tr><td><code>seniority</code>, <code>experience_years</code>, <code>employment_type</code></td><td>سطح ارشدیت و شرایط استخدام</td></tr>
+                <tr><td><code>salary</code>, <code>salary_min</code>, <code>salary_max</code></td><td>اطلاعات حقوق، در صورت درج در آگهی</td></tr>
+                <tr><td><code>categories</code></td><td>دسته یا دسته‌های رسمی آگهی</td></tr>
+                <tr><td><code>skills</code></td><td>مهارت‌های ساخت‌یافتهٔ گزارش‌شده در فیلدهای آگهی</td></tr>
+                <tr><td><code>software_requirements</code></td><td>نیازمندی‌های نرم‌افزاری ساخت‌یافته</td></tr>
+                <tr><td><code>requirements_text</code>, <code>requirements_raw_for_ie</code></td><td>متن نیازمندی‌ها یا نسخهٔ آماده‌شده برای استخراج اطلاعات</td></tr>
+                <tr><td><code>description_excerpt</code>, <code>description_full</code></td><td>خلاصه و متن کامل شرح شغل</td></tr>
+                <tr><td><code>url</code>, <code>source_query</code>, <code>scraped_at</code></td><td>نشانی آگهی، مسیر جست‌وجو و زمان گردآوری</td></tr>
+            </tbody>
+        </table>
+
+        <h3 id="sec-5-3">۵ـ۳. رکورد برچسب طلایی جمله</h3>
+        <p>فایل <code>govah/eval/gold_samples.json</code> آرایه‌ای متشکل از ۴۰ نظر است. هر نمونه دارای شناسه و متن نظر بوده و معمولاً شامل فیلدهای زیر است:</p>
+        <ul>
+            <li><code>sentence_labels</code>: جمله‌های تفکیک‌شده و برچسب‌های <code>aspects</code> و <code>polarity</code> برای هر جمله؛</li>
+            <li><code>gold_aspects</code>: فهرست جنبه‌های موجود در کل نظر؛</li>
+            <li><code>gold_polarity_any</code>: قطبیت(های) قابل‌دفاع در سطح کل نظر؛</li>
+            <li><code>gold_course_contains</code>: زیررشتهٔ مورد انتظار برای آزمون استخراج نام درس، در صورت تعریف؛</li>
+            <li><code>gold_assessment_cues</code>: سرنخ‌های ارزیابی و حجم کار برای ارزیابی قواعد، در صورت تعریف.</li>
+        </ul>
+
+        <p>نمونه‌ای کوتاه از ساختار این برچسب‌ها در ادامه نمایش داده شده است:</p>
+
+<pre><code>{
+  "id": "نمونه",
+  "text": "متن نظر در اینجا قرار می‌گیرد.",
+  "gold_aspects": ["grading", "recommendation"],
+  "gold_polarity_any": ["negative"],
+  "sentence_labels": [
+    {
+      "text": "نمره‌دهی سخت‌گیرانه بود.",
+      "aspects": ["grading"],
+      "polarity": "negative"
+    }
+  ]
+}</code></pre>
+    </section>
+
+    <!-- Section 6 -->
+    <section id="sec-6">
+        <h2>۶. نحوهٔ برچسب‌گذاری</h2>
+
+        <h3 id="sec-6-1">۶ـ۱. نظرهای خام و برچسب‌های استخراج‌شده</h3>
+        <p>رکوردهای خام نظر در <code>combined_reviews/all_cs_reviews.jsonl</code> <strong>برای هر جمله دارای برچسب انسانیِ جنبه و قطبیت نیستند</strong>. سامانه هنگام اجرا به‌وسیلهٔ مدل یا قواعد، از متن claim استخراج می‌کند. ساختار هر claim شامل استاد، درس، جنبه، قطبیت، شاهد متنی، امتیاز اطمینان، منبع و روش استخراج است که تعریف آن در <code>govah/govah/ie/schema.py</code> قرار دارد.</p>
+        <p>روش پیش‌فرض در خروجی ثبت‌شده، مدل محلی در سطح جمله است: بردارسازی TF-IDF روی n-gram واژه و نویسه به‌همراه <code>LinearSVC</code>، شامل یک طبقه‌بند چندبرچسبی برای aspect و یک طبقه‌بند برای polarity. در صورت نبود مدل ذخیره‌شده، سامانه به قواعد واژگانی و عبارات باقاعده (regex) بازمی‌گردد. قواعد موجود در <code>govah/govah/ie/claims.py</code> هم برای حالت fallback و هم برای تولید برچسب‌های نقره‌ای به کار می‌روند.</p>
+        <p>۱۲ جنبهٔ تعریف‌شده در سامانه عبارت‌اند از:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 34%;">کد جنبه</th>
+                    <th style="width: 66%;">معنای برچسب</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td><code>teaching_quality</code></td><td>کیفیت و شیوهٔ تدریس</td></tr>
+                <tr><td><code>grading</code></td><td>نمره‌دهی و تصحیح</td></tr>
+                <tr><td><code>workload</code></td><td>حجم کار و زمان لازم</td></tr>
+                <tr><td><code>attendance</code></td><td>حضور و غیاب</td></tr>
+                <tr><td><code>exams</code></td><td>امتحان، میان‌ترم، پایان‌ترم و کوییز</td></tr>
+                <tr><td><code>projects</code></td><td>پروژه، تمرین و تکلیف</td></tr>
+                <tr><td><code>materials</code></td><td>جزوه، منبع، کتاب و اسلاید</td></tr>
+                <tr><td><code>behavior</code></td><td>رفتار و برخورد</td></tr>
+                <tr><td><code>difficulty</code></td><td>دشواری درس یا ارزیابی</td></tr>
+                <tr><td><code>recommendation</code></td><td>توصیه یا عدم توصیه به انتخاب</td></tr>
+                <tr><td><code>assessment_contract</code></td><td>سهم نمره و ساختار ارزیابی</td></tr>
+                <tr><td><code>other</code></td><td>محتوای مرتبطی که در دسته‌های بالا جای نمی‌گیرد</td></tr>
+            </tbody>
+        </table>
+
+        <p>قطبیت در چهار مقدار <code>positive</code>، <code>negative</code>، <code>neutral</code> و <code>mixed</code> ذخیره می‌شود. افزون بر این مدل، قواعدی برای استخراج «سرنخ‌های ارزیابی» مانند وزن میان‌ترم، وزن پایان‌ترم، سنگینی پروژه، حساسیت حضور، ارفاق و حجم کار تعبیه شده است. این سرنخ‌ها با regex استخراج می‌شوند و مجموعهٔ برچسب‌خوردهٔ مستقلی برای آموزش یا ارزیابی آن‌ها منتشر نشده است.</p>
+
+        <h3 id="sec-6-2">۶ـ۲. برچسب طلایی</h3>
+        <p>فایل <code>gold_samples.json</code> دربرگیرندهٔ ۴۰ نظر با ۸۵ جملهٔ برچسب‌خورده است. نمونه‌های جمله‌ای با مقدارهای مجاز <code>aspects</code> و <code>polarity</code> به‌صورت دستی برچسب‌گذاری شده‌اند و مبنای ارزیابی طلایی و بخشی از دادهٔ آموزش‌اند. فایل داده، شناسهٔ برچسب‌زن، دستورالعمل تفصیلی داوری (adjudication)، تعداد برچسب‌زن‌ها یا توافق بین برچسب‌زن‌ها را ثبت نکرده است؛ به همین خاطر در این گزارش دربارهٔ این موارد عدد یا ادعای مشخصی مطرح نمی‌کنیم.</p>
+
+        <h3 id="sec-6-3">۶ـ۳. برچسب نقره‌ای</h3>
+        <p>اسکریپت <code>govah/govah/ml/prepare_review_data.py</code> جمله‌های نظرهای تجمیع‌شده را با استفاده از سرنخ‌های واژگانی aspect و قواعد polarity برچسب‌گذاری می‌کند. این نمونه‌ها با مشخصهٔ <code>label_source: silver_heuristic</code> علامت‌گذاری شده‌اند؛ خروجی این فرایند <strong>برچسب خودکارِ ضعیف</strong> است و داوری انسانی به شمار نمی‌آید. داده‌های آموزش شامل ۵۱۶ نمونهٔ نقره‌ای در بخش آموزش هستند.</p>
+
+        <h3 id="sec-6-4">۶ـ۴. برچسب مهارت آگهی‌ها</h3>
+        <p>آگهی‌های JobVision دارای فیلد ساخت‌یافتهٔ <code>skills[]</code> هستند. در فرایند آموزش، هر مهارت ساخت‌یافته در متن آگهی و هم‌ارزهای کاتالوگ (aliases) هم‌تراز می‌شود و به توکن‌های بازه با قالب BIO برچسب می‌خورد (<code>B-skill</code> برای آغاز بازه و <code>I-skill</code> برای ادامهٔ آن). مدل CRF از این <strong>نظارت دور</strong> یاد می‌گیرد. کد ساخت داده در <code>govah/govah/ml/train_skill_crf.py</code> و ویژگی‌های توکن در <code>govah/govah/ml/skill_features.py</code> پیاده‌سازی شده‌اند.</p>
+        <p>کاتالوگ هم‌ارزها، شکل‌های فارسی و انگلیسی مهارت‌ها را به نام کانونی (canonical) متصل می‌کند؛ برای نمونه شکل‌های گوناگون Python به <code>python</code> نگاشت می‌شوند. استخراج مهارت در سامانه حاصل اجتماع فیلد ساخت‌یافته، اسکن هم‌ارزهای متن و بازه‌های پیش‌بینی‌شدهٔ CRF است. مجموعهٔ طلایی جداگانه در <code>govah/eval/skill_gold_samples.json</code> تنها سه آگهی دارد.</p>
+    </section>
+
+    <!-- Section 7 -->
+    <section id="sec-7">
+        <h2>۷. نحوهٔ تقسیم داده به آموزش، توسعه و آزمون</h2>
+        <p>اصطلاح «توسعه» در این مستند معادل مجموعهٔ اعتبارسنجی (validation) است. دادهٔ خام استادان یا آگهی‌ها به‌صورت کامل و مستقل در سه فایل train/dev/test تقسیم نشده است؛ بلکه تقسیم‌بندی‌ها برای ساخت مجموعه‌های آموزشی و ارزیابی مدل‌ها اعمال می‌شوند.</p>
+
+        <h3 id="sec-7-1">۷ـ۱. نظرها</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 28%;">بخش</th>
+                    <th class="num" style="width: 18%;">تعداد واحد جمله</th>
+                    <th style="width: 28%;">ترکیب مجموعه</th>
+                    <th style="width: 26%;">تعداد parent review</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>آموزش (<code>review_train.jsonl</code>)</td>
+                    <td class="num">۵۶۰</td>
+                    <td>۵۱۶ silver + ۴۴ gold</td>
+                    <td>۲۰ parent برای gold؛ silver از corpus</td>
+                </tr>
+                <tr>
+                    <td>توسعه (<code>review_val.jsonl</code>)</td>
+                    <td class="num">۱۶</td>
+                    <td>gold</td>
+                    <td>۸</td>
+                </tr>
+                <tr>
+                    <td>آزمون (<code>review_test.jsonl</code>)</td>
+                    <td class="num">۲۵</td>
+                    <td>gold</td>
+                    <td>۱۲</td>
+                </tr>
+                <tr class="total-row">
+                    <td>کل طلایی (<code>review_gold_all.jsonl</code>)</td>
+                    <td class="num">۸۵</td>
+                    <td>مجموعهٔ کامل gold</td>
+                    <td>۴۰ نظر اولیه</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>تقسیم مجموعهٔ طلایی بر اساس شناسهٔ نظر والد انجام می‌شود تا جمله‌های یک نظر واحد میان بخش‌های مختلف پخش نشوند. پیاده‌سازی تابع <code>split_gold_units()</code> در <code>govah/govah/ml/prepare_review_data.py</code> نسبت‌های تقریبی ۵۰٪ / ۲۰٪ / ۳۰٪ را هدف قرار می‌دهد؛ اما به‌دلیل گروه‌بندی بر حسب نظر والد و تعداد کم نمونه‌ها، تعداد جمله‌ها دقیقاً بر این نسبت‌ها منطبق نمی‌شود. دادهٔ نقره‌ای از متن‌های منبع ساخته می‌شود و جمله‌های طلایی متعلق به بخش‌های validation و test از فرایند تولید silver کنار گذاشته می‌شوند.</p>
+
+        <h3 id="sec-7-2">۷ـ۲. مهارت آگهی‌ها</h3>
+        <p>از میان ۲۲۰ آگهی شغلی، ۱۴۱ دنباله پس از هم‌ترازسازی دست‌کم یک مهارت ساخت‌یافته با متن برای آموزش مدل CRF قابل استفاده بوده‌اند:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 40%;">بخش</th>
+                    <th class="num" style="width: 30%;">تعداد دنبالهٔ آگهی</th>
+                    <th class="num" style="width: 30%;">نسبت تقریبی</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>آموزش</td><td class="num">۹۹</td><td class="num">۷۰٪</td></tr>
+                <tr><td>توسعه</td><td class="num">۲۱</td><td class="num">۱۵٪</td></tr>
+                <tr><td>آزمون</td><td class="num">۲۱</td><td class="num">۱۵٪</td></tr>
+                <tr class="total-row"><td>جمع</td><td class="num">۱۴۱</td><td class="num">۱۰۰٪</td></tr>
+            </tbody>
+        </table>
+
+        <p>تقسیم داده‌ها با بخت‌آزمایی دارای seed برابر با ۷ در تابع <code>_split()</code> انجام شده و فراداده‌های آن در <code>eval/datasets/skill_split_meta.json</code> ذخیره شده است. این تقسیم‌بندی در سطح آگهی‌ها صورت گرفته است؛ با این حال برچسب‌های BIO همچنان از فیلد <code>skills[]</code> و متن همان آگهی ساخته شده‌اند، بنابراین ارزیابی مهارت در این فایل‌ها ارزیابی بر پایهٔ برچسب‌های نظارت دور است، نه ارزیابی روی برچسب‌گذاری مستقل انسانی.</p>
+    </section>
+
+    <!-- Section 8 -->
+    <section id="sec-8">
+        <h2>۸. نحوهٔ ارزیابی و نتایج ثبت‌شده</h2>
+        <p>ارزیابی با اسکریپت <code>govah/eval/run_eval.py</code> انجام شده و خروجی‌های ثبت‌شده در فایل‌های <code>govah/eval/eval_report.json</code>، <code>govah/artifacts/models/train_metrics.json</code> و <code>govah/artifacts/metrics.json</code> موجود است. مقادیر زیر از خروجی‌های ذخیره‌شدهٔ ارزیابی استخراج شده‌اند؛ بنابراین در صورت آموزش مجدد مدل، ممکن است نتایج متفاوتی به دست آید.</p>
+
+        <h3 id="sec-8-1">۸ـ۱. مدل تحلیل نظر</h3>
+        <p>معیارهای عملکردی روی splitهای آموزش‌دیده‌شده به شرح زیر است:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 32%;">مجموعه</th>
+                    <th class="num" style="width: 12%;">n جمله</th>
+                    <th class="num" style="width: 14%;">Aspect micro-F1</th>
+                    <th class="num" style="width: 14%;">Aspect macro-F1</th>
+                    <th class="num" style="width: 14%;">Polarity accuracy</th>
+                    <th class="num" style="width: 14%;">Polarity weighted-F1</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>توسعه</td>
+                    <td class="num">۱۶</td>
+                    <td class="num">۰٫۶۸۸</td>
+                    <td class="num">۰٫۴۲۸</td>
+                    <td class="num">۰٫۵۰۰</td>
+                    <td class="num">۰٫۵۶۶</td>
+                </tr>
+                <tr>
+                    <td>آزمون</td>
+                    <td class="num">۲۵</td>
+                    <td class="num">۰٫۶۹۷</td>
+                    <td class="num">۰٫۶۷۳</td>
+                    <td class="num">۰٫۵۲۰</td>
+                    <td class="num">۰٫۵۶۵</td>
+                </tr>
+                <tr class="total-row">
+                    <td><code>gold_all</code> شامل train/dev/test gold</td>
+                    <td class="num">۸۵</td>
+                    <td class="num">۰٫۸۶۰</td>
+                    <td class="num">۰٫۸۳۹</td>
+                    <td class="num">۰٫۷۶۵</td>
+                    <td class="num">۰٫۷۷۸</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>برای مقایسه، خط مبنای قاعده‌ای (rule baseline) روی همان مجموعهٔ <code>gold_all</code>، مقدار Aspect micro-F1 برابر با ۰٫۷۹۷ و دقت قطبیت (polarity accuracy) برابر با ۰٫۶۱۲ به دست آورده است. از آنجا که <code>gold_all</code> شامل نمونه‌های طلایی استفاده‌شده در آموزش نیز هست، این ردیف <strong>ارزیابی مستقل آزمون محسوب نمی‌شود</strong> و نباید به‌عنوان نتیجهٔ held-out گزارش گردد. برای برآورد مستقل‌تر، ردیف آزمون کوچک (۲۵ جمله از ۱۲ نظر) مناسب‌تر است که آن نیز به‌علت اندازهٔ محدود، عدم‌قطعیت بالایی دارد.</p>
+        <p>فایل <code>eval_report.json</code> روی ۴۰ متن طلایی نیز معیارهای وظیفه‌ای تقریبی را ثبت کرده است: بازیابی تقریبی جنبه (aspect recall) برابر با ۰٫۸۶۴ در برابر ۰٫۸۰۹ برای خط مبنای قاعده‌ای، دقت polarity-any برابر با ۰٫۸۷۵، استخراج زیررشتهٔ درس برابر با ۱٫۰۰ و تشخیص سرنخ‌های ارزیابی برابر با ۰٫۷۰. از آنجا که این ارزیابی کل ۴۰ متن (از جمله متن‌هایی که بخشی از جمله‌های آن‌ها در آموزش حضور داشته‌اند) را می‌سنجد، با مجموعهٔ آموزش هم‌پوشانی دارد و باید به‌عنوان <strong>شاخص تشخیصی تقریبی</strong> تلقی شود، نه امتیاز نهایی مستقل.</p>
+
+        <h3 id="sec-8-2">۸ـ۲. مدل استخراج مهارت</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 30%;">ارزیابی</th>
+                    <th class="num" style="width: 16%;">اندازه</th>
+                    <th style="width: 26%;">نتیجهٔ ذخیره‌شده</th>
+                    <th style="width: 28%;">تفسیر</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CRF، validation</td>
+                    <td class="num">۲۱ آگهی</td>
+                    <td>weighted-F1 = ۰٫۶۰۴</td>
+                    <td>معیار توکن روی برچسب‌های نظارت دور</td>
+                </tr>
+                <tr>
+                    <td>CRF، test</td>
+                    <td class="num">۲۱ آگهی</td>
+                    <td>weighted-F1 = ۰٫۴۶۲؛ macro-F1 = ۰٫۲۷۵</td>
+                    <td>عملکرد محدود و ناهمگون بین کلاس‌های مهارت</td>
+                </tr>
+                <tr>
+                    <td>نمونه‌های مستقل <code>skill_gold_samples.json</code></td>
+                    <td class="num">۳ آگهی</td>
+                    <td>skill recall تقریبی = ۱٫۰۰</td>
+                    <td>برای نتیجه‌گیری تعمیمی بسیار کوچک؛ smoke test اولیه</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <p>در سه نمونهٔ طلایی مهارت، تشخیص نقش شغلی و تطبیق پرس‌وجوی نقش نیز هر دو دارای دقت (accuracy) برابر با ۱٫۰۰ هستند؛ با این حال اندازهٔ سه نمونه برای استنتاج آماری کافی نیست.</p>
+
+        <h3 id="sec-8-3">۸ـ۳. محدودیت‌های روش ارزیابی</h3>
+        <ul>
+            <li>تعداد نمونه‌های طلایی برای نظرها ۸۵ جمله و برای مهارت تنها ۳ آگهی است و فاصلهٔ اطمینان یا آزمون معناداری آماری گزارش نشده است.</li>
+            <li>برچسب‌های طلایی در سطح جمله تعریف شده‌اند، اما برخی معیارهای <code>run_eval.py</code> کل نظر را می‌سنجند و تطبیق را به‌صورت «وجود هر یک از برچسب‌های مورد انتظار» محاسبه می‌کنند؛ این معیارها با F1 استاندارد جمله‌ای یکسان نیستند.</li>
+            <li>مدل تحلیل نظر با نمونه‌های نقره‌ای آموزش می‌بیند که از همان قواعد سازندهٔ baseline تولید شده‌اند؛ در نتیجه نویز یا سوگیری آن قواعد می‌تواند به مدل منتقل شود.</li>
+            <li>دادهٔ آزمون CRF دارای برچسب‌های ساخته‌شده از فیلد مهارت آگهی است؛ از این رو ارزیابی یادشده توان تعمیم به برچسب‌گذاری مستقل انسانی را به‌تنهایی اثبات نمی‌کند.</li>
+            <li>گزارش توافق بین برچسب‌زن‌ها و دستورالعمل داوری (adjudication) در فایل‌های موجود ثبت نشده است.</li>
+        </ul>
+    </section>
+
+    <!-- Section 9 -->
+    <section id="sec-9">
+        <h2>۹. نرمال‌سازی و آماده‌سازی</h2>
+
+        <h3>نظرها</h3>
+        <ul>
+            <li>نام‌های فارسی برای تطبیق، از نظر شکل حروف عربی/فارسی، فاصله و نیم‌فاصله نرمال‌سازی می‌شوند، در حالی که متن اصلی نظر برای حفظ شاهد متنی دست‌نخورده باقی می‌ماند.</li>
+            <li>در تابع <code>load_combined_reviews()</code> در صورت وجود فایل ترکیبی، همان فایل بارگذاری می‌شود و فیلدهای ناهمسان منابع در قالب یک ساختار مشترک کلی نگاشت می‌گردند.</li>
+            <li>مدل تحلیل نظر متن را به واحدهای جمله‌ای تقسیم می‌کند. فیلتر حداقل طول، سقف تعداد جمله و خرد کردن متن‌های بسیار بلند در <code>govah/govah/ie/claims.py</code> تعریف شده‌اند.</li>
+            <li>نام درس از فیلد <code>course_info</code> یا الگوهای محدود درون متن استخراج می‌شود. صورت‌های درس در فایل‌های موجود واژگان یکپارچه و شناسهٔ استاندارد درس هستند و گونه‌های نوشتاری متفاوت و رشته‌های حاوی نمره در آن‌ها دیده می‌شود.</li>
+            <li>در ورودی، ۱۲۵ مقدار متنی متمایز در <code>course_info</code> مشاهده می‌شود که این تعداد بیانگر شمار درس‌های واقعی نیست و به‌علت تفاوت‌های نگارشی یا افزوده‌شدن نمره، به‌عنوان واژگان استاندارد درس قابل اتکا نیست.</li>
+        </ul>
+
+        <h3>آگهی‌ها</h3>
+        <ul>
+            <li>مهارت‌های فیلد <code>skills[]</code> با استفاده از کاتالوگ هم‌ارزها به نام کانونی (canonical) تبدیل می‌شوند.</li>
+            <li>نقش‌های شغلی از عنوان آگهی با بهره‌گیری از جدول کلیدواژه‌های <code>ROLE_ALIASES</code> استخراج می‌گردند.</li>
+            <li>متن عنوان، شرح شغل، نیازمندی‌ها، مهارت‌ها و دسته‌ها برای استخراج مهارت ترکیب می‌شوند؛ نسخهٔ آموزشی CRF از فیلدهای کوتاه‌تر و مهارت‌های ساخت‌یافته برای تولید برچسب‌های BIO بهره می‌برد.</li>
+        </ul>
+    </section>
+
+    <!-- Section 10 -->
+    <section id="sec-10">
+        <h2>۱۰. کیفیت، سوگیری و محدودیت‌های دادگان</h2>
+        <ol>
+            <li><strong>پوشش نامتوازن استادان:</strong> از میان ۳۲ عضو رسمی، نه نفر تنها یک یا دو ردیف . تعداد ردیف به‌تنهایی بیانگر تعداد متن مستقل یا کیفیت شواهد نیست.</li>
+            <li><strong>متن ناکافی یا تکرارشونده:</strong> ۵۶ ردیف از داده‌های Ostadio فاقد متن غیرخالی هستند. همچنین چند پیام تلگرام چند بار به استادهای مختلف متصل شده‌اند؛ در نتیجه شمار ردیف‌ها از شمار متن‌های مستقل بیشتر است.</li>
+            <li><strong>انتخاب‌گری منبع:</strong> نویسندگان نظرها به‌صورت تصادفی نمونه‌گیری نشده‌اند؛ افرادی که در وب‌سایت یا کانال نظر ثبت می‌کنند لزوماً نمایندهٔ کل جامعهٔ دانشجویان نیستند و گرایش به ثبت تجربه‌های بسیار مثبت یا بسیار منفی محتمل است.</li>
+            <li><strong>دامنهٔ محدود تلگرام:</strong> تنها بازه‌ای از پیش‌نمایش عمومی وب ذخیره شده است و دادهٔ موجود آرشیو کامل کانال نیست. افزون بر این، تطبیق نام جزئی یا نام‌خانوادگی می‌تواند با خطای مثبت کاذب یا منفی کاذب همراه باشد.</li>
+            <li><strong>تغییر زمانی داده‌ها:</strong> آگهی‌های شغلی و امتیازها در گذر زمان تغییر می‌کنند و نتایج بخش آگهی‌ها به مجموعهٔ آگهی‌های گردآوری‌شده وابسته است.</li>
+            <li><strong>تفاوت قالب و زبان:</strong> متن‌ها حاوی فارسی محاوره‌ای، غلط املایی، نیم‌فاصله، شکل عربی حروف، واژه‌های انگلیسی و رشته‌های چندزبانه هستند. قالب تاریخ در Ostadio و تلگرام نیز یکسان نیست.</li>
+            <li><strong>اطلاعات شخصی در خروجی خام:</strong> برخی فایل‌های خام Ostadio دارای فیلد <code>reviewer_name</code> هستند. اگرچه در فایل تجمیع‌شدهٔ ورودی خط‌لوله این فیلد حفظ نشده است، برای انتشار عمومی باید فایل‌های خام بازبینی شوند تا ضرورت و مبنای انتشار دادهٔ شخصی روشن گردد.</li>
+            <li><strong>تفاوت ادعا با واقعیت رسمی:</strong> claim استخراج‌شده بازتاب‌دهندهٔ متن و تجربهٔ نویسندهٔ نظر است و نباید به‌عنوان واقعیت قطعی دربارهٔ استاد یا کیفیت درس تفسیر شود. کارت‌ها و conflictها نیز ممکن است به‌دلیل خطای مدل نادرست باشند.</li>
+            <li><strong>نبود هستان‌شناسی درس و رابطهٔ رسمی درس-مهارت:</strong> نام درس‌ها یکدست نشده است و نگاشت موضوع درس به مهارت در <code>govah/govah/online/query.py</code> ماهیتی اکتشافی دارد؛ بنابراین رتبه‌بندی‌های سامانه توصیهٔ قطعی آموزشی یا شغلی محسوب نمی‌شوند.</li>
+            <li><strong>سهم بالای طبقهٔ <code>other</code> در نقش شغلی:</strong> ۱۰۲ مورد از ۲۲۰ عنوان شغلی در دستهٔ داخلی <code>other</code> قرار گرفته‌اند که نشان می‌دهد عنوان‌های فارسی و ترکیبی هنوز به‌طور کامل پوشش داده نشده‌اند.</li>
+        </ol>
+    </section>
+
+    <!-- Section 11 -->
+    <section id="sec-11">
+        <h2>۱۱. بازتولید آماده‌سازی و اجرای ارزیابی</h2>
+        <p>دستورهای زیر از پوشهٔ <code>Projects/govah/govah</code> اجرا می‌شوند و محیط مجازی فعلی در مسیر <code>govah/.venv/</code> قرار دارد:</p>
+
+<pre><code># آماده‌سازی splitها و آموزش مدل‌های محلی
+govah/.venv/bin/python -m govah.cli.main train
+
+# ساخت claimها، کارت استاد، conflictها و نمایهٔ مهارت
+govah/.venv/bin/python -m govah.cli.main build
+
+# اجرای ارزیابی آفلاین و بازنویسی گزارش‌های معیار
+govah/.venv/bin/python eval/run_eval.py</code></pre>
+
+        <p>اجرای فرایند آموزش و ساخت artifactها فایل‌های مشتق‌شده را در مسیرهای <code>govah/eval/datasets/</code> و <code>govah/artifacts/</code> بازنویسی می‌کند. برای اینکه اجرای فرایند قابل‌بازتولید باشد، برای اینکه اجرای فرایند قابل‌بازتولید باشد، نسخهٔ داده‌های منبع و تنظیمات اجرای خط‌لوله باید همراه گزارش نگهداری شوند؛ نتایج حاصل از بازآموزی مدل ممکن است با مقادیر ثبت‌شده در این سند تفاوت داشته باشد.</p>
+    </section>
+
+    <!-- Section 12 -->
+    <section id="sec-12">
+        <h2>۱۲. فایل‌های مرجع و نشانی منابع</h2>
+
+        <h3>فایل‌های محلی اصلی</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 38%;">مورد</th>
+                    <th style="width: 62%;">مسیر فایل</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>فهرست رسمی ۳۲ عضو</td><td><code>govah_data/faculty_official.json</code></td></tr>
+                <tr><td>roster و آمار اتصال به منبع‌ها</td><td><code>govah_data/faculty_roster.json</code></td></tr>
+                <tr><td>نظرهای تجمیع‌شدهٔ ورودی Step 1</td><td><code>govah_data/combined_reviews/all_cs_reviews.jsonl</code></td></tr>
+                <tr><td>آمار تجمیع نظرها</td><td><code>govah_data/combined_reviews/index.json</code></td></tr>
+                <tr><td>پست‌های خام تلگرام</td><td><code>govah_data/telegram/asatidebeheshti_posts.jsonl</code></td></tr>
+                <tr><td>خروجی تلگرامِ تطبیق‌یافته</td><td><code>govah_data/telegram/cs_professor_reviews.jsonl</code></td></tr>
+                <tr><td>آگهی‌های JobVision</td><td><code>govah_data/jobvision/jobs.jsonl</code></td></tr>
+                <tr><td>نظرهای طلایی</td><td><code>govah/eval/gold_samples.json</code></td></tr>
+                <tr><td>نمونه‌های طلایی مهارت</td><td><code>govah/eval/skill_gold_samples.json</code></td></tr>
+                <tr><td>splitهای نظر</td><td><code>govah/eval/datasets/</code></td></tr>
+                <tr><td>split مهارت</td><td><code>govah/eval/datasets/skill_split_meta.json</code></td></tr>
+                <tr><td>نتایج ارزیابی</td><td><code>govah/eval/eval_report.json</code></td></tr>
+            </tbody>
+        </table>
+
+        <h3>منابع عمومی ثبت‌شده</h3>
+        <ul>
+            <li><a href="https://cse.sbu.ac.ir/faculty-list">فهرست اعضای هیئت‌علمی دانشکدهٔ مهندسی و علوم کامپیوتر دانشگاه شهید بهشتی</a> (<code>https://cse.sbu.ac.ir/faculty-list</code>)</li>
+            <li><a href="https://ostadio.net/">سامانهٔ Ostadio</a> (<code>https://ostadio.net/</code>)</li>
+            <li><a href="https://t.me/s/asatidebeheshti">پیش‌نمایش عمومی کانال اساتید بهشتی</a> (<code>https://t.me/s/asatidebeheshti</code>)</li>
+            <li><a href="https://jobvision.ir/">سامانهٔ کاریابی JobVision</a> (<code>https://jobvision.ir/</code>)</li>
+        </ul>
+    </section>
+
+
+    <!-- Section 13 -->
+    <section id="sec-13">
+        <h2>۱۳. بستهٔ داده‌های پاک‌سازی‌شده</h2>
+        <p>برای فراهم‌کردن نسخه‌ای یکپارچه، همسان‌سازی‌شده و قابل‌بازسازی از داده‌های استادان و آگهی‌های شغلی، پوشهٔ <code>govah_data_cleaned/</code> به ریشهٔ پروژه اضافه شده است. این بسته در کنار پوشه‌های <code>govah_data/</code> و <code>govah/</code> قرار می‌گیرد و خروجی‌های پاک‌سازی را از داده‌های منبع جدا نگه می‌دارد؛ اسکریپت پاک‌سازی فایل‌های ورودی موجود در <code>govah_data/</code> را تغییر نمی‌دهد.</p>
+
+        <h3>۱۳ـ۱. روش اجرا و فایل‌های بسته</h3>
+        <p>فرایند پاک‌سازی با اسکریپت <code>govah_data_cleaned/clean_data.py</code> و فقط با استفاده از کتابخانهٔ استاندارد Python انجام می‌شود. برای بازتولید خروجی‌ها، دستور زیر از ریشهٔ پروژه اجرا می‌شود:</p>
+        <pre><code>python govah_data_cleaned/clean_data.py</code></pre>
+        <p>اسکریپت مسیرهای ورودی و خروجی را نسبت به محل خودش پیدا می‌کند. فایل‌های اصلی این پوشه و نقش هرکدام در جدول زیر آمده‌اند:</p>
+
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 38%;">فایل</th>
+                    <th style="width: 62%;">محتوا و کاربرد</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>README.md</code></td>
+                    <td>راهنمای اجرای اسکریپت، معرفی خروجی‌ها، قواعد پاک‌سازی و حدود پوشش داده‌ها</td>
+                </tr>
+                <tr>
+                    <td><code>professors_clean.json</code></td>
+                    <td>پروفایل‌های تلفیقی استادان علوم کامپیوتر شهید بهشتی، رکوردهای بازخورد، درس‌های نام‌برده، اطلاعات Ostadio و فهرست رسمی، لینک‌ها و دو پروفایل تکمیلی. نام استادان بر اساس فهرست رسمی معیار می‌شود؛ شش پروفایل CS خارج از فهرست رسمی نیز با <code>official_faculty: false</code> حفظ شده‌اند.</td>
+                </tr>
+                <tr>
+                    <td><code>jobs_clean.json</code></td>
+                    <td>۲۲۰ آگهی یکتا با فیلدهای یکسان برای شرکت، موقعیت، نوع و سطح شغل، حقوق، دسته‌ها، مهارت‌ها، شرح شغل، شرایط تحصیلی و زبان، مزایا، وضعیت آگهی و منبع. داده‌های ساخت‌یافتهٔ <code>jobs.jsonl</code> با جزئیات مفید فایل‌های <code>raw_pages/*.json</code> ادغام شده‌اند؛ HTML خام و فیلدهای تکراری در خروجی نهایی قرار نگرفته‌اند.</td>
+                </tr>
+                <tr>
+                    <td><code>excluded_professor_reviews.jsonl</code></td>
+                    <td>ردیف‌های کنارگذاشته‌شده به‌همراه دلیل حذف و رکورد منبع برای بازبینی و ممیزی.</td>
+                </tr>
+                <tr>
+                    <td><code>DATASET_REPORT_FA.md</code></td>
+                    <td>گزارش فارسی مستقل دربارهٔ دامنه، آماده‌سازی، برچسب‌گذاری، اندازه و ترکیب داده‌ها، کنترل کیفیت، محدودیت‌ها و بازتولید.</td>
+                </tr>
+                <tr>
+                    <td><code>cleaning_report.json</code></td>
+                    <td>آمار ورودی و خروجی، علت‌های حذف، دسته‌های شغلی، پوشش فیلدها و نتیجهٔ کنترل‌های یکپارچگی.</td>
+                </tr>
+                <tr>
+                    <td><code>clean_data.py</code></td>
+                    <td>اسکریپت اصلی و بازتولیدپذیر برای تولید مجدد فایل‌های پاک‌سازی‌شده و گزارش کنترل کیفیت.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3>۱۳ـ۲. قواعد پاک‌سازی نظرهای استادان</h3>
+        <ul>
+            <li>حروف فارسی و عربی، فاصله‌ها، نیم‌فاصله‌ها، شکست خط و متن‌های خالی یا نامتعارف یکسان‌سازی یا بررسی می‌شوند.</li>
+            <li>پست تلگرامی دارای نشان <code>#درخواستی</code> که صرفاً معرفی یا فهرست استاد است حذف می‌شود؛ پرسش صرفاً اطلاعاتی که هیچ تجربه یا نکته‌ای دربارهٔ استاد بیان نمی‌کند نیز کنار گذاشته می‌شود.</li>
+            <li>نظر کاملاً خالی فقط زمانی حذف می‌شود که امتیاز، درس یا برچسب ساخت‌یافته‌ای نداشته باشد؛ بنابراین نظرهای صرفاً امتیازی با متن خالی حفظ می‌شوند.</li>
+            <li>تکرار دقیق بر اساس منبع، استاد، تاریخ، متن، درس و امتیاز ادغام می‌شود؛ ردیف نخست باقی می‌ماند و تکرار در فایل ممیزی ثبت می‌شود.</li>
+            <li>متن‌های مثبت یا انتقادی و پرسش‌هایی که درون یک تجربهٔ واقعی آمده‌اند حذف نمی‌شوند و منبع و پیوند نظر حفظ می‌شود.</li>
+            <li>بازخورد تکمیلی استاد اسقائی در فیلد <code>student_feedback</code> پروفایل باقی می‌ماند و با نظرهای Ostadio یا تلگرام و شمارش آن‌ها مخلوط نمی‌شود.</li>
+        </ul>
+
+        <h3>۱۳ـ۳. اندازه و ترکیب خروجی پاک‌سازی</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 42%;">شاخص</th>
+                    <th style="width: 20%;">مقدار</th>
+                    <th style="width: 38%;">توضیح</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>پروفایل استادان</td>
+                    <td class="num">۳۸</td>
+                    <td>۳۲ عضو فهرست رسمی و ۶ رکورد اضافه یا فقط موجود در Ostadio؛ برای ۲ پروفایل اطلاعات تکمیلی با منشأ مشخص ثبت شده است.</td>
+                </tr>
+                <tr>
+                    <td>نظرهای اولیه</td>
+                    <td class="num">۱۷۴</td>
+                    <td>ورودی پیش از پاک‌سازی.</td>
+                </tr>
+                <tr>
+                    <td>نظرهای نگه‌داشته‌شده</td>
+                    <td class="num">۱۵۵</td>
+                    <td>۱۳۰ مورد از Ostadio و ۲۵ مورد از تلگرام؛ ۱۰۰ مورد دارای متن و ۵۵ مورد فقط دارای امتیاز ساخت‌یافته‌اند.</td>
+                </tr>
+                <tr>
+                    <td>ردیف‌های کنارگذاشته‌شده</td>
+                    <td class="num">۱۹</td>
+                    <td>۱۶ پست تلگرامیِ صرفاً معرفی/فهرست، یک پرسش صرفاً اطلاعاتی و دو تکرار دقیق؛ جزئیات در فایل JSONL ممیزی ثبت شده است.</td>
+                </tr>
+                <tr>
+                    <td>استادان دارای نظر پاک‌سازی‌شده</td>
+                    <td class="num">۳۰</td>
+                    <td>حداقل یک نظر نگه‌داشته‌شده به پروفایل آن‌ها متصل است.</td>
+                </tr>
+                <tr>
+                    <td>آگهی‌های شغلی</td>
+                    <td class="num">۲۲۰</td>
+                    <td>آگهی یکتا از ۱۹۳ شرکت؛ شناسهٔ تکراری حذف‌شده وجود نداشته است.</td>
+                </tr>
+                <tr>
+                    <td>آگهی‌های دارای مهارت ساخت‌یافته</td>
+                    <td class="num">۱۸۲</td>
+                    <td>مهارت ۳۸ آگهی دیگر خالی مانده و از روی متن حدس زده نشده است.</td>
+                </tr>
+            </tbody>
+        </table>
+        <p>فراوانی دسته‌های شغلی چندبرچسبی است؛ بنابراین مجموع شمارش دسته‌ها لزوماً با تعداد ۲۲۰ آگهی برابر نمی‌شود. سطح ارشدیت ثبت‌شده نیز شامل ۱۲۸ کارشناس، ۶۳ کارشناس ارشد، ۱۲ کارمند، ۹ مدیر میانی، ۶ کارآموز و ۲ معاون یا مدیر ارشد است.</p>
+
+        <h3>۱۳ـ۴. کنترل کیفیت، تفسیر و محدودیت‌ها</h3>
+        <p>اسکریپت کنترل‌هایی قطعی برای یکتایی شناسه‌های استاد و آگهی، یکتایی نام استاد پس از نرمال‌سازی، وجود عنوان و شرکت و شرح شغل، دسترس‌پذیری فایل جزئیات آگهی، اتصال نظرها به پروفایل استاد و حذف‌نشدن نظرهای صرفاً امتیازی اجرا می‌کند. در اجرای ثبت‌شده، همهٔ این کنترل‌ها موفق بوده‌اند و مقدار <code>all_passed</code> برابر <code>true</code> است.</p>
+
+        <p>در این بسته تقسیم آموزش، توسعه و آزمون انجام نشده است؛ زیرا این خروجی‌ها مجموعه‌ای از پروفایل‌ها، نظرهای منبع و آگهی‌های واقعی‌اند و برای آن‌ها برچسب هدف و وظیفهٔ پیش‌بینی مستقلی تعریف نشده است. در صورت تعریف مسئلهٔ یادگیری ماشین، تقسیم داده باید متناسب با همان مسئله طراحی شود تا از نشت نظرهای یک استاد یا آگهی‌های تکرارشونده میان بخش‌ها جلوگیری شود.</p>
+    </section>
+
+    <!-- Conclusion -->
+    <section id="conclusion" class="conclusion-box">
+        <h2>جمع‌بندی</h2>
+        <p style="margin-bottom: 0;">در کنار داده‌های منبع و خروجی‌های خط‌لوله، پروژهٔ «گواه» یک بستهٔ جداگانه و قابل‌بازسازی از داده‌های پاک‌سازی‌شده هم دارد. در این بسته، ۳۸ پروفایل استاد، ۱۵۵ نظر نگه‌داشته‌شده از ۱۷۴ ردیف اولیه و ۲۲۰ آگهی شغلی سازمان‌دهی شده‌اند؛ ۱۹ ردیف نظر همراه با علت حذف برای ممیزی حفظ شده‌اند. فایل‌های منبع در <code>govah_data/</code> تغییر نمی‌کنند و خروجی پاک‌سازی با اجرای <code>python govah_data_cleaned/clean_data.py</code> قابل‌بازسازی است. البته پاک‌سازی به معنی تأیید درستی محتوای نظرها یا آگهی‌ها نیست و این بسته نیز به‌تنهایی مجموعهٔ برچسب‌خوردهٔ آموزش/آزمون جدیدی ایجاد نمی‌کند. محدودیت‌های ارزیابی مدل در بخش‌های پیشین همچنان برقرارند؛ ازاین‌رو نتایج موجود شواهدی مقدماتی برای نمونهٔ اولیه فراهم می‌کنند، نه تضمینی برای تعمیم قطعی.</p>
+    </section>
+
+</div>
+
+</body>
+</html>

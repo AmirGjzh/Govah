@@ -1,0 +1,919 @@
+{
+  "name": "baseline_v0.2.0",
+  "tag": "v0.2.0-handoff",
+  "date": "2026-12-18",
+  "code_commit": "cc176dc",
+  "command": "cd govah && python eval/run_eval.py",
+  "mode": "offline_ml",
+  "models": {
+    "review_ie": {
+      "path": "artifacts/models/review_ie.joblib",
+      "sha256": "e48ed284e45606d1f8548e740ef878c10042114ad26e770597fd441266b9f22a",
+      "train_metrics": {
+        "splits": {
+          "val": {
+            "n": 20,
+            "aspect": {
+              "micro_f1": 0.6415,
+              "macro_f1": 0.6038,
+              "samples_f1": 0.6067
+            },
+            "polarity": {
+              "accuracy": 0.55,
+              "macro_f1": 0.3556,
+              "weighted_f1": 0.5622
+            }
+          },
+          "test": {
+            "n": 24,
+            "aspect": {
+              "micro_f1": 0.6944,
+              "macro_f1": 0.6283,
+              "samples_f1": 0.6315
+            },
+            "polarity": {
+              "accuracy": 0.625,
+              "macro_f1": 0.6385,
+              "weighted_f1": 0.6294
+            }
+          },
+          "gold_all": {
+            "n": 85,
+            "aspect": {
+              "micro_f1": 0.8285,
+              "macro_f1": 0.8083,
+              "samples_f1": 0.8034
+            },
+            "polarity": {
+              "accuracy": 0.7882,
+              "macro_f1": 0.7665,
+              "weighted_f1": 0.8065
+            }
+          }
+        },
+        "heuristic_baseline_on_gold_all": {
+          "n": 85,
+          "aspect": {
+            "micro_f1": 0.7967,
+            "macro_f1": 0.7775,
+            "samples_f1": 0.8152
+          },
+          "polarity": {
+            "accuracy": 0.6118,
+            "macro_f1": 0.4596,
+            "weighted_f1": 0.6457
+          }
+        },
+        "gold_all_note": "Diagnostic only: gold_all includes the gold units used for training; use the held-out test split for evaluation."
+      }
+    },
+    "skill_crf": {
+      "path": "artifacts/models/skill_crf.joblib",
+      "sha256": "881f5bd7d2ab2d0bcceedf9a1b4e99e7f8b28df35483913aa0279b25b2789835",
+      "train_metrics": {
+        "val": {
+          "n": 21,
+          "weighted_f1": 0.604,
+          "macro_f1": 0.47
+        },
+        "test": {
+          "n": 21,
+          "weighted_f1": 0.4621,
+          "macro_f1": 0.2745
+        }
+      }
+    }
+  },
+  "split_manifest_sha256": "45589f47d6e5f818162370e7b9d200526c1adc9db6ad3ff2dd509c2eaf60a95b",
+  "split_counts": {
+    "gold_reviews": 40,
+    "gold_units": 85,
+    "train_silver": 511,
+    "train_gold": 41,
+    "val": 20,
+    "test": 24
+  },
+  "review_sentence_eval": {
+    "test_source": "eval/datasets/review_test.jsonl",
+    "val_source": "eval/datasets/review_val.jsonl",
+    "test": {
+      "n_units": 24,
+      "heuristic": {
+        "n_units": 24,
+        "aspect": {
+          "micro_f1": 0.7568,
+          "macro_f1": 0.6857,
+          "samples_f1": 0.7454,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 5,
+              "precision": 0.8,
+              "recall": 0.5714,
+              "f1": 0.6667
+            },
+            "grading": {
+              "support": 4,
+              "predicted": 6,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            },
+            "workload": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "attendance": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "exams": {
+              "support": 5,
+              "predicted": 7,
+              "precision": 0.7143,
+              "recall": 1.0,
+              "f1": 0.8333
+            },
+            "projects": {
+              "support": 4,
+              "predicted": 4,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "behavior": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "difficulty": {
+              "support": 3,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "assessment_contract": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "other": {
+              "support": 2,
+              "predicted": 5,
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.5833,
+          "macro_f1": 0.4468,
+          "weighted_f1": 0.6078,
+          "per_label": {
+            "mixed": {
+              "support": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "negative": {
+              "support": 13,
+              "precision": 1.0,
+              "recall": 0.4615,
+              "f1": 0.6316
+            },
+            "neutral": {
+              "support": 5,
+              "precision": 0.3846,
+              "recall": 1.0,
+              "f1": 0.5556
+            },
+            "positive": {
+              "support": 6,
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6
+            }
+          }
+        },
+        "claim_methods": {
+          "heuristic": 36
+        },
+        "latency_ms_per_unit": 0.164
+      },
+      "ml_pure": {
+        "n_units": 24,
+        "aspect": {
+          "micro_f1": 0.7013,
+          "macro_f1": 0.6561,
+          "samples_f1": 0.6815,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 5,
+              "precision": 0.8,
+              "recall": 0.5714,
+              "f1": 0.6667
+            },
+            "grading": {
+              "support": 4,
+              "predicted": 8,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            "workload": {
+              "support": 2,
+              "predicted": 3,
+              "precision": 0.3333,
+              "recall": 0.5,
+              "f1": 0.4
+            },
+            "attendance": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "exams": {
+              "support": 5,
+              "predicted": 6,
+              "precision": 0.6667,
+              "recall": 0.8,
+              "f1": 0.7273
+            },
+            "projects": {
+              "support": 4,
+              "predicted": 5,
+              "precision": 0.8,
+              "recall": 1.0,
+              "f1": 0.8889
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "behavior": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "difficulty": {
+              "support": 3,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "assessment_contract": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "other": {
+              "support": 2,
+              "predicted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "f1": 0.3333
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.5833,
+          "macro_f1": 0.5852,
+          "weighted_f1": 0.5907,
+          "per_label": {
+            "negative": {
+              "support": 13,
+              "precision": 0.8571,
+              "recall": 0.4615,
+              "f1": 0.6
+            },
+            "neutral": {
+              "support": 5,
+              "precision": 0.3846,
+              "recall": 1.0,
+              "f1": 0.5556
+            },
+            "positive": {
+              "support": 6,
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6
+            }
+          }
+        },
+        "claim_methods": {
+          "ml_tfidf": 40
+        },
+        "latency_ms_per_unit": 2.82
+      },
+      "hybrid": {
+        "n_units": 24,
+        "aspect": {
+          "micro_f1": 0.7179,
+          "macro_f1": 0.6649,
+          "samples_f1": 0.6954,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 5,
+              "precision": 0.8,
+              "recall": 0.5714,
+              "f1": 0.6667
+            },
+            "grading": {
+              "support": 4,
+              "predicted": 8,
+              "precision": 0.5,
+              "recall": 1.0,
+              "f1": 0.6667
+            },
+            "workload": {
+              "support": 2,
+              "predicted": 3,
+              "precision": 0.3333,
+              "recall": 0.5,
+              "f1": 0.4
+            },
+            "attendance": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "exams": {
+              "support": 5,
+              "predicted": 7,
+              "precision": 0.7143,
+              "recall": 1.0,
+              "f1": 0.8333
+            },
+            "projects": {
+              "support": 4,
+              "predicted": 5,
+              "precision": 0.8,
+              "recall": 1.0,
+              "f1": 0.8889
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "behavior": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "difficulty": {
+              "support": 3,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 1.0,
+              "f1": 0.8571
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            "assessment_contract": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "other": {
+              "support": 2,
+              "predicted": 4,
+              "precision": 0.25,
+              "recall": 0.5,
+              "f1": 0.3333
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.5833,
+          "macro_f1": 0.5852,
+          "weighted_f1": 0.5907,
+          "per_label": {
+            "negative": {
+              "support": 13,
+              "precision": 0.8571,
+              "recall": 0.4615,
+              "f1": 0.6
+            },
+            "neutral": {
+              "support": 5,
+              "precision": 0.3846,
+              "recall": 1.0,
+              "f1": 0.5556
+            },
+            "positive": {
+              "support": 6,
+              "precision": 0.75,
+              "recall": 0.5,
+              "f1": 0.6
+            }
+          }
+        },
+        "claim_methods": {
+          "ml_tfidf": 41
+        },
+        "latency_ms_per_unit": 2.901
+      }
+    },
+    "val": {
+      "n_units": 20,
+      "heuristic": {
+        "n_units": 20,
+        "aspect": {
+          "micro_f1": 0.5357,
+          "macro_f1": 0.5038,
+          "samples_f1": 0.525,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 0.4286,
+              "f1": 0.5455
+            },
+            "grading": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "workload": {
+              "support": 3,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.3333,
+              "f1": 0.5
+            },
+            "attendance": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "exams": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "projects": {
+              "support": 3,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 0.6667,
+              "f1": 0.8
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 3,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            },
+            "behavior": {
+              "support": 4,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            "difficulty": {
+              "support": 1,
+              "predicted": 3,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "assessment_contract": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "other": {
+              "support": 0,
+              "predicted": 8,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.45,
+          "macro_f1": 0.3595,
+          "weighted_f1": 0.5224,
+          "per_label": {
+            "mixed": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "negative": {
+              "support": 7,
+              "precision": 1.0,
+              "recall": 0.4286,
+              "f1": 0.6
+            },
+            "neutral": {
+              "support": 2,
+              "precision": 0.1538,
+              "recall": 1.0,
+              "f1": 0.2667
+            },
+            "positive": {
+              "support": 10,
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714
+            }
+          }
+        },
+        "claim_methods": {
+          "heuristic": 20
+        },
+        "latency_ms_per_unit": 0.126
+      },
+      "ml_pure": {
+        "n_units": 20,
+        "aspect": {
+          "micro_f1": 0.5357,
+          "macro_f1": 0.5038,
+          "samples_f1": 0.5233,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 0.4286,
+              "f1": 0.5455
+            },
+            "grading": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "workload": {
+              "support": 3,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.3333,
+              "f1": 0.5
+            },
+            "attendance": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "exams": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "projects": {
+              "support": 3,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 0.6667,
+              "f1": 0.8
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 3,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            },
+            "behavior": {
+              "support": 4,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            "difficulty": {
+              "support": 1,
+              "predicted": 3,
+              "precision": 0.3333,
+              "recall": 1.0,
+              "f1": 0.5
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "assessment_contract": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "other": {
+              "support": 0,
+              "predicted": 8,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3399,
+          "weighted_f1": 0.5471,
+          "per_label": {
+            "mixed": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "negative": {
+              "support": 7,
+              "precision": 0.6667,
+              "recall": 0.2857,
+              "f1": 0.4
+            },
+            "neutral": {
+              "support": 2,
+              "precision": 0.1111,
+              "recall": 0.5,
+              "f1": 0.1818
+            },
+            "positive": {
+              "support": 10,
+              "precision": 0.875,
+              "recall": 0.7,
+              "f1": 0.7778
+            }
+          }
+        },
+        "claim_methods": {
+          "ml_tfidf": 24
+        },
+        "latency_ms_per_unit": 2.393
+      },
+      "hybrid": {
+        "n_units": 20,
+        "aspect": {
+          "micro_f1": 0.5263,
+          "macro_f1": 0.4955,
+          "samples_f1": 0.52,
+          "per_aspect": {
+            "teaching_quality": {
+              "support": 7,
+              "predicted": 4,
+              "precision": 0.75,
+              "recall": 0.4286,
+              "f1": 0.5455
+            },
+            "grading": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 0.5,
+              "recall": 0.5,
+              "f1": 0.5
+            },
+            "workload": {
+              "support": 3,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.3333,
+              "f1": 0.5
+            },
+            "attendance": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "exams": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "projects": {
+              "support": 3,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 0.6667,
+              "f1": 0.8
+            },
+            "materials": {
+              "support": 2,
+              "predicted": 3,
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8
+            },
+            "behavior": {
+              "support": 4,
+              "predicted": 1,
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            "difficulty": {
+              "support": 1,
+              "predicted": 4,
+              "precision": 0.25,
+              "recall": 1.0,
+              "f1": 0.4
+            },
+            "recommendation": {
+              "support": 2,
+              "predicted": 2,
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "assessment_contract": {
+              "support": 1,
+              "predicted": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "other": {
+              "support": 0,
+              "predicted": 8,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            }
+          }
+        },
+        "polarity": {
+          "accuracy": 0.5,
+          "macro_f1": 0.3399,
+          "weighted_f1": 0.5471,
+          "per_label": {
+            "mixed": {
+              "support": 1,
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "negative": {
+              "support": 7,
+              "precision": 0.6667,
+              "recall": 0.2857,
+              "f1": 0.4
+            },
+            "neutral": {
+              "support": 2,
+              "precision": 0.1111,
+              "recall": 0.5,
+              "f1": 0.1818
+            },
+            "positive": {
+              "support": 10,
+              "precision": 0.875,
+              "recall": 0.7,
+              "f1": 0.7778
+            }
+          }
+        },
+        "claim_methods": {
+          "ml_tfidf": 25
+        },
+        "latency_ms_per_unit": 2.384
+      }
+    }
+  },
+  "skills_gold": {
+    "n_samples": 3,
+    "note": "Only 3 gold jobs; skill metrics are a smoke test, not a reliable estimate.",
+    "skill_ml_hybrid": {
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1": 0.96,
+      "tp": 12,
+      "fp": 1,
+      "fn": 0
+    },
+    "skill_heuristic": {
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1": 0.96,
+      "tp": 12,
+      "fp": 1,
+      "fn": 0
+    },
+    "role_bucket_accuracy": 1.0,
+    "role_resolve_accuracy": 1.0,
+    "alias_smoke_ok": true
+  },
+  "pipeline_sanity": {
+    "available": true,
+    "n_reviews": 174,
+    "n_claims": 923,
+    "n_professor_cards": 36,
+    "n_conflicts": 228,
+    "n_jobs": 220,
+    "coverage_zero_reviews": [
+      "عبدالمعین اسقائی"
+    ],
+    "llm_used": false,
+    "mode": "offline_ml",
+    "review_ml_loaded": true,
+    "skill_ml_loaded": true,
+    "claim_methods": {
+      "ml_tfidf": 923
+    }
+  },
+  "notes": [
+    "Primary review metric is sentence-level on held-out test parents (24 units).",
+    "val/test parent reviews are excluded from silver and train data.",
+    "ml_pure reports the trained classifier without heuristic cue enrichment.",
+    "hybrid is the production pipeline behaviour.",
+    "Skill gold has only 3 jobs; treat skill metrics as a smoke test.",
+    "Latency values are machine-dependent and vary run-to-run; compare only within one run.",
+    "train_metrics.gold_all is diagnostic only because gold units are also in train.",
+    "Skill gold has 3 jobs; do not treat skill F1 as a stable estimate."
+  ]
+}

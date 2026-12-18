@@ -1,0 +1,38 @@
+name: Task / Experiment
+description: تسک رودمپ، آزمایش مدل یا کار داده
+labels: ["task"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: حوزه
+      options:
+        - data
+        - review-ie
+        - skill-ie
+        - eval
+        - infra
+        - docs
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: هدف
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: از docs/ROADMAP.md کپی کنید یا دقیق بنویسید
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: مالک پیشنهادی
+  - type: input
+    id: deadline
+    attributes:
+      label: مهلت تقریبی

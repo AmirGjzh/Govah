@@ -1,0 +1,29 @@
+name: Bug report
+description: گزارش باگ یا رفتار غیرمنتظره
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: چه اتفاقی افتاد؟
+      description: رفتار فعلی + خروجی/خطا
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: انتظار چه بود؟
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: مراحل بازتولید
+      description: دستور/ورودی دقیق + نسخهٔ پایتون + سیستم‌عامل
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: commit یا تگ
+      placeholder: "مثلاً v0.2.0 یا short sha"
