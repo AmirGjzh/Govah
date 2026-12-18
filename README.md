@@ -1,86 +1,85 @@
-# Govah — تحویل نسخهٔ v0.2.0
+# Govah
 
-سیستم استخراج اطلاعات (IE) برای پروژهٔ Govah:
+یه سیستم ساده و آفلاین برای پروژهٔ Govah: از نظرات دانشجوها دربارهٔ استادها شواهد درمیاره (Step 1) و از آگهی‌های JobVision مهارت‌های هر نقش رو می‌کشه بیرون (Step 2).
 
-1. **Step 1** — شواهد دربارهٔ استاد/درس از نظرات دانشجویی (Ostadio + Telegram) و تطبیق با لیست رسمی اساتید دانشکده.
-2. **Step 2** — هم‌راستایی مهارت‌های شغلی از آگهی‌های JobVision با نقش‌های شغلی.
+همه‌چیز اینجاست: کد، دادهٔ خام، مدل‌های trainشده، آرتیفکت‌ها، تست‌ها و مستندات. هیچ چیزی قرار نیست از جای دیگه‌ای بیارید یا مدلی دانلود کنید. مسیر پیش‌فرض هم کاملاً آفلاینه و به LLM ابری کاری نداره.
 
-مسیر پیش‌فرض **کاملاً آفلاین و بدون LLM ابری** است. هستهٔ IE مدل‌های کلاسیک آموزش‌دیده است، نه صرفاً if/else:
+خود IE با مدل کلاسیک آموزش‌دیده انجام می‌شه، نه صرفاً if/else:
 
-- نظرات: `TF-IDF (word+char) + LinearSVC` برای جنبه (aspect) و قطبیت (polarity) در سطح جمله
-- آگهی‌ها: `CRF BIO` برای استخراج span مهارت‌ها با distant supervision از `skills[]` جاب‌ویژن
+- نظرات: `TF-IDF (word+char) + LinearSVC` برای detecting جنبه (aspect) و قطبیت (polarity) در سطح جمله
+- آگهی‌ها: `CRF BIO` برای پیدا کردن span مهارت‌ها (با distant supervision از فیلد `skills` جاب‌ویژن)
+- هیوریستیک فقط برای ساختن برچسب نقره‌ای و fallback استفاده می‌شه
+- یه مسیر LLM ابری هم ته کد هست (`build --llm` + کلید) ولی تو مسیر عادی اصلاً استفاده نمی‌شه
 
-## شروع سریع
+## سریع راهش بنداز
 
-پیش‌نیاز: Python >= 3.10 (تست‌شده روی 3.14 در WSL Ubuntu). `make` اختیاری است؛ اسکریپت‌های `scripts/` بدون آن هم کار می‌کنند.
+فرض بر اینه که Python >= 3.10 داری (ما با 3.14 تو WSL تست کردیم). `make` هم لازم نیست؛ اسکریپت‌ها همه‌کار رو خودشون می‌کنن.
 
 ```bash
-# از ریشهٔ ریپو (روش پیشنهادی، بدون نیاز به make)
-bash scripts/setup.sh          # ساخت .venv و نصب وابستگی‌ها
+# از ریشهٔ ریپو
+bash scripts/setup.sh           # می‌سازه .venv و وابستگی‌ها رو نصب می‌کنه
 source .venv/bin/activate
-bash scripts/verify_handoff.sh # pytest + build + eval
+bash scripts/verify_handoff.sh  # تست + build + eval
 ```
 
-اگر `make` نصب است، معادلش:
+اگه `make` داری، اینم همون کار رو می‌کنه:
 
 ```bash
 make install && source .venv/bin/activate && make verify
 ```
 
-یا دستی:
+یا اینکه دستی:
 
 ```bash
 cd govah
 python -m pip install -r requirements.txt
-python -m govah.cli.main train    # اختیاری: مدل‌ها از قبل در artifacts/models هستند
-python -m govah.cli.main build    # ساخت آرتیفکت‌های precomputed
+python -m govah.cli.main train    # اگه خواستی مدل‌ها رو از نو train کنی
+python -m govah.cli.main build    # ساختن آرتیفکت‌های precomputed
 python -m pytest -q
 python eval/run_eval.py
 ```
 
-## وضعیت فعلی (v0.2.0)
+## الان کجاییم؟
 
-- ۱۷۴ نظر ترکیبی (۱۳۲ Ostadio + ۴۲ Telegram)، ۳۲ استاد در roster رسمی، ۲۲۰ آگهی شغلی
-- Pipeline: `mode=offline_ml`، ۹۲۳ claim، ۳۶ کارت استاد، ۲۲۸ جفت تناقض/تأیید، ۲۱۱ آگهی با مهارت، ۱۲ نقش
-- Eval روی test واقعی (۲۴ واحد جمله‌ای، والدها کاملاً از train/silver حذف شده):
+- داده‌ها: ۱۷۴ نظر ترکیبی (۱۳۲ تا از Ostadio، ۴۲ تا از تلگرام)، ۳۲ استاد تو roster رسمی، ۲۲۰ آگهی شغلی
+- خروجی pipeline: `mode=offline_ml`، ۹۲۳ claim، ۳۶ کارت استاد، ۲۲۸ جفت تناقض/تأیید، ۲۱۱ آگهی با مهارت، ۱۲ نقش
+- Eval روی test واقعی (۲۴ واحد جمله‌ای که والداشون کاملاً از train/silver حذف شدن):
   - `ml_pure`: aspect micro-F1 = **0.7013**، polarity weighted-F1 = **0.5907**
   - `hybrid`: aspect micro-F1 = **0.7179**، polarity weighted-F1 = **0.5907**
   - `heuristic`: aspect micro-F1 = **0.7568**، polarity weighted-F1 = **0.6078**
-- جزئیات و محدودیت‌ها: [`docs/EVAL.md`](docs/EVAL.md) و [`docs/HANDOFF.md`](docs/HANDOFF.md)
+- جزئیات و این‌که چرا heuristic تو aspect جلوتره: [`docs/EVAL.md`](docs/EVAL.md) و [`docs/HANDOFF.md`](docs/HANDOFF.md)
 
-> ⚠️ test فقط ۲۴ واحد جمله‌ای و skill gold فقط ۳ آگهی است. اعداد بالا smoke test قابل‌قبول‌اند، نه برآورد پایدار. اولین اولویت تیم، بزرگ‌کردن gold است.
+> یه نکته: test فعلاً ۲۴ واحد جمله‌ای و skill gold فقط ۳ آگهیه. این اعداد برای شروع و مقایسهٔ نسبی خوبن، ولی برای تصمیم‌گیری جدی کافی نیستن. اولین کاری که تیم باید بکنه بزرگ‌تر کردن goldه.
 
-## ساختار ریپو
+## تو ریپو چی هست؟
 
 ```text
 .
-├── Makefile                 # دستورهای یکسان install/test/train/build/eval/verify
-├── docs/                    # مستندات تحویل، معماری، داده، ارزیابی، رودمپ
+├── Makefile                 # دستورهای install/test/train/build/eval/verify
+├── docs/                    # همهٔ مستندات؛ از docs/HANDOFF.md شروع کنید
 │   ├── reports/             # گزارش HTML و پروپوزال اولیه
-│   └── legacy/              # خروجی‌های eval نسخهٔ قدیمی (فقط سابقه)
-├── govah/                   # کد پکیج + مدل‌ها + eval + تست‌ها
-│   ├── govah/               # کد پایتون (data, ie, ml, online, api, cli)
-│   ├── artifacts/           # مدل‌ها و آرتیفکت‌های precomputed
-│   ├── eval/                # gold، splitها، run_eval.py، baseline
+│   └── legacy/              # خروجی‌های eval قدیمی (فقط برای سابقه)
+├── govah/                   # خود پروژهٔ پایتون
+│   ├── govah/               # کد (data, ie, ml, online, api, cli)
+│   ├── artifacts/           # مدل‌ها + آرتیفکت‌های precomputed + metrics
+│   ├── eval/                # gold، splitها، run_eval.py، baseline و ...
 │   └── tests/
-├── govah_data/              # دادهٔ خام و اسکریپت‌های جمع‌آوری
-└── scripts/verify_handoff.sh
+├── govah_data/              # دادهٔ خام + اسکریپت‌های scrap (همه‌ش داخل ریپوئه)
+└── scripts/                 # setup.sh و verify_handoff.sh
 ```
 
 ## مستندات
 
-| فایل | محتوا |
+| فایل | چیه؟ |
 |---|---|
-| [`docs/HANDOFF.md`](docs/HANDOFF.md) | **از اینجا شروع کنید**: وضعیت، اجرا، باگ‌ها، تصمیم‌ها، مالکیت |
-| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | معماری، جریان داده، ماژول‌ها، CLI/API |
-| [`docs/DATA.md`](docs/DATA.md) | منابع داده، schema، تعداد، ملاحظات اخلاقی، بازتولید |
-| [`docs/EVAL.md`](docs/EVAL.md) | پروتکل ارزیابی، split، مترها، baseline |
-| [`docs/ROADMAP.md`](docs/ROADMAP.md) | اولویت‌های بعدی با acceptance criteria |
-| [`docs/INITIAL_ISSUES.md`](docs/INITIAL_ISSUES.md) | Issueهای آمادهٔ GitHub برای شروع تیم |
+| [`docs/HANDOFF.md`](docs/HANDOFF.md) | **اول این رو بخون**: وضعیت، نحوهٔ اجرا، چیزهای ناقص، تصمیم‌ها، کارهای بعدی |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | معماری، جریان داده، ماژول‌ها، CLI و API |
+| [`docs/DATA.md`](docs/DATA.md) | داده‌ها از کجا اومدن، چند تاست، چطور دوباره ساخته می‌شن |
+| [`docs/EVAL.md`](docs/EVAL.md) | دقیقاً چطور ارزیابی می‌کنیم و هر عدد یعنی چی |
+| [`docs/ROADMAP.md`](docs/ROADMAP.md) | کارهای بعدی به ترتیب اولویت، با معیار تموم‌شدن |
 | [`docs/EXPERIMENTS.md`](docs/EXPERIMENTS.md) | لاگ آزمایش‌ها (commit، روش، متریک، latency) |
-| [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) | مدل‌ها، دادهٔ آموزش، محدودیت‌ها |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | گیت‌ورک‌فلو، برنچ‌ها، PR، Issue |
+| [`docs/MODEL_CARD.md`](docs/MODEL_CARD.md) | مدل‌ها، دادهٔ train، محدودیت‌ها |
+| [`docs/INITIAL_ISSUES.md`](docs/INITIAL_ISSUES.md) | Issueهای آماده برای اینکه سریع بندازید تو GitHub |
+| [`docs/HANDOFF_MESSAGE.md`](docs/HANDOFF_MESSAGE.md) | همون متن خودمونی تحویل به بچه‌های تیم |
 
-## هشدار داده و انتشار
-
-این ریپو در حال حاضر عمومی است. آرشیو خام پست‌های تلگرام (`asatidebeheshti_posts.jsonl` که شامل ایمیل/شماره تماس بود) در Git قرار داده نشده و در `.gitignore` است؛ فقط نظرات فیلترشده و داده‌های ساخت‌یافته نگه داشته شده‌اند. اگر سیاست دانشگاه/تیم اجازهٔ انتشار عمومی نمی‌دهد، ریپو را خصوصی کنید یا داده‌های خام را حذف کنید. جزئیات در `docs/DATA.md`.
+همهٔ دادهٔ خام (پست‌های تلگرام، آگهی‌های JobVision، صفحه‌های خام و ...) هم تو `govah_data/` هست؛ لازم نیست از جایی دانلودش کنید.

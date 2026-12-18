@@ -1,55 +1,50 @@
-# Handoff — Govah v0.2.0
+# دست‌به‌دست کردن Govah v0.2.0
 
-تاریخ تحویل: 2026-12-18
-تگ پیشنهادی: `v0.2.0-handoff`
+سلام! اگه این رو می‌خونی یعنی ریپو رسیده دستت. از اینجا همه‌چیز رو می‌تونی پیدا کنی و راه بندازی. کل پروژه، دادهٔ خام، مدل‌ها، آرتیفکت‌ها و مستندات همه تو ریپو هستن؛ قرار نیست چیزی از بیرون بیاری.
 
 ## وضعیت کلی
 
-نسخهٔ قابل تحویل و قابل بازتولید آماده است:
+- split نظرات الان قطعیه (`hashlib.sha256` جاش رو گرفته، دیگه به `PYTHONHASHSEED` وابسته نیست).
+- والدهای val و test کامل از silver و train حذف شدن، پس leakage نداریم.
+- `eval/run_eval.py` فقط روی test/val واقعی گزارش می‌ده و سه حالت `ml_pure`، `hybrid` و `heuristic` رو جدا حساب می‌کنه.
+- آرتیفکت‌ها با مسیر نسبی دوباره ساخته شدن (دیگه خبری از `C:\Users\aliqa\...` نیست).
+- آموزش قطعه: دو بار train مستقل زدم، دقیقاً همون متریک‌ها و آرتیفکت‌ها رو داد.
+- ۳۶ تست سبزه؛ pipeline با `mode=offline_ml` و `llm_used=false` اجرا می‌شه.
 
-- split نظرات قطعی و بدون وابستگی به `PYTHONHASHSEED` شد (`hashlib.sha256`).
-- والدهای val و test به‌طور کامل از silver و train حذف شدند (leakage fix).
-- `eval/run_eval.py` فقط روی test/val واقعی گزارش می‌دهد و سه حالت `ml_pure`، `hybrid`، `heuristic` را جدا می‌کند.
-- آرتیفکت‌ها با مسیرهای نسبی و بدون مسیر مطلق ویندوز بازتولید شدند.
-- مدل‌ها با دو بار اجرای مستقل train دقیقاً همان متریک‌ها و آرتیفکت‌ها را دادند.
-- ۳۶ تست پاس است؛ pipeline در `mode=offline_ml` و `llm_used=false` اجرا می‌شود.
+## چیکار می‌کنه؟
 
-## چه چیزهایی کار می‌کند
+- **Step 1:** از نظرات دانشجوها claim جنبه/قطبیت درمیاره، کارت استاد می‌سازه، تناقض/تأیید رو پیدا می‌کنه، assessment hint می‌کشه بیرون و پوشش roster رو گزارش می‌ده.
+- **Step 2:** از آگهی‌های JobVision مهارت درمیاره (CRF + fallback هیوریستیک)، نقشهٔ نقش→مهارت می‌سازه و استاد رو به نقش‌ها نزدیک می‌کنه.
+- **CLI:** `train`, `build`, `step1`, `step2`, `rank`, `conflicts`, `coverage`, `serve`
+- **API (FastAPI):** `/health`, `/step1/professor`, `/step2/role`, `/elective/rank`, `/conflicts`, `/professors`, `/coverage`
+- **Eval:** `python eval/run_eval.py` → `eval/eval_report.json` + `artifacts/metrics.json`
+- **Baseline:** `eval/baseline_v0.2.0.json`
 
-- **Step 1**: استخراج claimهای جنبه/قطبیت از نظرات، کارت استاد، تشخیص تناقض/تأیید، assessment hints، پوشش roster.
-- **Step 2**: استخراج مهارت از آگهی‌های JobVision (CRF + heuristic fallback)، نقشهٔ نقش→مهارت، تطبیق استاد با نقش.
-- **CLI**: `train`, `build`, `step1`, `step2`, `rank`, `conflicts`, `coverage`, `serve`.
-- **API (FastAPI)**: `/health`, `/step1/professor`, `/step2/role`, `/elective/rank`, `/conflicts`, `/professors`, `/coverage`.
-- **Eval**: `python eval/run_eval.py` → `eval/eval_report.json` + `artifacts/metrics.json`.
-- **Baseline**: `eval/baseline_v0.2.0.json` (خروجی یخ‌زدهٔ همین نسخه).
+## چیزایی که هنوز کامل نیستن (رُک و بی‌تعارف)
 
-## چه چیزهایی کار نمی‌کند / ناقص است
-
-| مورد | وضعیت |
+| موضوع | وضعیت |
 |---|---|
-| استخراج پیش‌نیازهای غیررسمی دروس از نظرات | **پیاده نشده** (در پروپوزال بود) |
-| چت‌بات / پرسش‌وپاسخ | **پیاده نشده** |
-| ParsBERT / LLM لوکال | **پیاده نشده** (اختیاری؛ بعد از تثبیت داده و baseline) |
-| gold نظرات | فقط ۴۰ نظر / ۸۵ واحد جمله‌ای؛ test=۲۴، val=۲۰ → اعداد پرنوسان |
-| gold مهارت | فقط ۳ آگهی → متریک مهارت smoke test است |
-| CRF با برچسب‌های `B-<skill>` | تعداد label زیاد و پراکنده؛ روی test weighted-F1=0.4621، macro-F1=0.2745 |
-| ML در برابر heuristic | روی aspect micro-F1، heuristic (0.7568) از ml_pure (0.7013) بهتر است؛ دلیل احتمالی: نویز برچسب silver و دادهٔ کم |
-| ارزیابی span-level مهارت | فعلاً set-level روی ۳ نمونه است، نه span-level روی gold بزرگ |
-| مسیرهای حساس/خصوصی | آرشیو خام تلگرام (PII) در `.gitignore` است و commit نشده؛ در صورت حساسیت، ریپو را خصوصی کنید |
-| LLM ابری اختیاری | کد آن پشت `GOVAH_LLM_API_KEY` هست ولی در مسیر پیش‌فرض استفاده نمی‌شود |
+| استخراج پیش‌نیازهای غیررسمی درس‌ها از نظرات | اصلاً پیاده نشده (تو پروپوزال بود) |
+| چت‌بات / پرسش‌وپاسخ | پیاده نشده |
+| ParsBERT / LLM لوکال | پیاده نشده؛ فعلاً عمداً نرفتیم سراغش |
+| gold نظرات | فقط ۴۰ نظر / ۸۵ واحد جمله‌ای؛ test=۲۴، val=۲۰ → اعداد ممکنه با چند نمونه کلی جابه‌جا بشن |
+| gold مهارت | فقط ۳ آگهی → متریک مهارت عملاً smoke testه |
+| CRF مهارت | برچسب‌هاش `B-<skill>` و خیلی پراکنده‌ست؛ test weighted-F1=0.4621، macro-F1=0.2745 |
+| ML در برابر heuristic | تو aspect micro-F1 فعلاً heuristic (0.7568) از ml_pure (0.7013) جلوتره؛ احتمالاً چون silver از همون regex ساخته می‌شه و داده کمه |
+| ارزیابی span-level مهارت | هنوز نداریم؛ فعلاً set-level روی ۳ آگهیه |
+| LLM ابری | کدش پشت `GOVAH_LLM_API_KEY` هست ولی تو مسیر عادی استفاده نمی‌شه |
 
-## نحوهٔ اجرا (از clone تمیز)
+## چطور اجراش کنم؟
 
 ```bash
-git clone <repo-url> govah && cd govah
+git clone https://github.com/AmirGjzh/Govah.git
+cd Govah
 bash scripts/setup.sh
 source .venv/bin/activate
-bash scripts/verify_handoff.sh   # pytest + build + eval
+bash scripts/verify_handoff.sh   # تست + build + eval
 ```
 
-اگر `make` نصب است: `make install && source .venv/bin/activate && make verify`.
-
-اجرای دستی معادل:
+اگه دوست داشتی دستی:
 
 ```bash
 cd govah
@@ -59,52 +54,52 @@ python -m pytest -q
 python eval/run_eval.py
 ```
 
-برای آموزش مجدد مدل‌ها: `python -m govah.cli.main train` (حدود چند ثانیه روی CPU).
+برای train مجدد مدل‌ها هم: `python -m govah.cli.main train` (روی CPU چند ثانیه‌ست).
 
-## باگ‌ها و محدودیت‌های شناخته‌شده
+## چیزایی که باید حواست باشه
 
-1. **دادهٔ gold کوچک است**: هر تغییر مدل ممکن است چند درصد جابه‌جایی تصادفی ایجاد کند. تا بزرگ‌شدن gold، تصمیم‌گیری فقط بر پایهٔ اختلاف‌های بزرگ.
-2. **`gold_all` در train است**: متریک `gold_all` در `train_metrics.json` فقط diagnostic است و نباید در گزارش به‌عنوان تست استفاده شود.
-3. **اختلاف جزئی `train_metrics.json` و `eval_report.json`**: اسکریپت train متریک درون‌آموزشی خودش را دارد؛ مرجع رسمی `eval_report.json` / `baseline_v0.2.0.json` است.
-4. **برچسب‌های silver نویز دارند**: silver از regex ساخته می‌شود؛ مدل ML روی همان توزیع آموزش می‌بیند. heuristic در aspect micro-F1 جلوتر است ولی در polarity macro-F1 عقب‌تر.
-5. **CRF برچسب‌های پراکنده دارد**: بسیاری از `B-<skill>`ها support کم دارند و F1 صفر می‌گیرند. راه‌حل پیشنهادی در `ROADMAP.md` صریح آمده.
-6. **Stale pickle warning**: مدل‌ها با scikit-learn 1.9 ساخته شده بودند و زیر 1.10 هشدار `InconsistentVersionWarning` می‌دهند؛ در نسخهٔ v0.2.0 مدل‌ها با محیط فعلی بازتولید شدند. اگر وابستگی‌ها را عوض کردید، دوباره `train` بزنید.
-7. **مدل‌ها در git هستند** (~۴MB): برای این حجم مشکلی نیست؛ اگر قرار شد مدل‌ها را مکرر عوض کنید، به Git LFS یا Releases منتقل شوند.
-8. **`govah_data/jobvision/raw_pages/` و فایل‌های دادهٔ خام ممکن است بزرگ باشند**؛ در clone تیمی مشکلی نیست ولی برای انتشار عمومی حذف/بی‌نام شوند.
+1. **gold کوچیکه.** هر تغییر ممکنه چند درصد نوسان الکی بده. تا وقتی gold بزرگ نشده، فقط به اختلاف‌های واضح اعتماد کن.
+2. **`gold_all` تو train هم هست.** عدد `gold_all` تو `train_metrics.json` فقط برای دیباگه؛ بهش به‌عنوان تست نگاه نکن.
+3. **`train_metrics.json` و `eval_report.json` کمی فرق دارن.** اسکریپت train خروجی خام classifier رو می‌سنجه، ولی `run_eval.py` از claimهای استخراج‌شده پیش‌بینی می‌سازه. **مرجع رسمی `eval_report.json` و baselineه.**
+4. **برچسب‌های silver نویزی‌ان.** از regex اومدن و مدل هم همون الگوها رو یاد می‌گیره. برای همین heuristic تو aspect جلوتره ولی تو polarity macro-F1 عقب‌تر.
+5. **CRF برچسب زیاد داره.** خیلی از `B-<skill>`ها نمونهٔ کم دارن و F1 صفر می‌گیرن. راه‌حلش تو `ROADMAP.md` هست.
+6. **هشدار نسخهٔ pickle:** مدل‌ها با محیط فعلی دوباره train شدن. اگه نسخهٔ وابستگی‌ها رو عوض کردی، یه بار `train` بزن.
+7. **مدل‌ها مستقیم تو git هستن** (~۴ مگ). برای این حجم مشکلی نیست؛ اگه بعداً خواستید مدل‌ها رو زیاد عوض کنید، برید سراغ Git LFS یا Releases.
+8. **گزارش‌های HTML قدیمی** تو `docs/reports/` هستن ولی اعدادشون مال قبل از رفع split و leakageه؛ با اعداد جدید مقایسه‌شون نکنید.
 
-## تصمیم‌های گرفته‌شده و دلیل‌ها
+## تصمیم‌هایی که گرفتیم
 
-| تصمیم | دلیل |
+| تصمیم | چرا |
 |---|---|
-| Offline و بدون LLM ابری | تأکید استاد؛ اجرای محلی و قابل بازتولید |
-| شروع با مدل‌های کلاسیک | هزینهٔ محاسباتی کم، شفاف، قابل debug؛ دادهٔ gold فعلاً کوچک است |
-| `hashlib.sha256` برای split | `hash()` پایتون بین اجراها salted است و متریک‌ها را غیرقابل مقایسه می‌کرد |
-| حذف کامل والدهای val/test از silver | جلوگیری از نشت جمله‌های هم‌خانواده به train |
-| گزارش جدا برای `ml_pure` و `hybrid` | مشخص‌شدن سهم مدل در برابر قواعد هیوریستیک |
-| نگه‌داشتن heuristic به‌عنوان fallback | اگر مدل موجود نباشد pipeline از کار نیفتد؛ همچنین baseline مقایسه |
-| `v0.2.0` | نسخهٔ قابل تحویل (نسخهٔ اولیه `0.1.0` بود؛ API قبلاً `0.3.0` نمایش می‌داد که یکدست شد) |
+| آفلاین و بدون LLM ابری | تأکید استاد؛ اجرای محلی و قابل بازتولید |
+| اول مدل کلاسیک | هزینهٔ کم، شفاف، قابل دیباگ؛ gold فعلاً کوچیکه |
+| `hashlib.sha256` برای split | `hash()` پایتون بین اجراها عوض می‌شه و متریک‌ها رو بی‌معنی می‌کرد |
+| حذف کامل والدهای val/test از silver | که جمله‌های هم‌خانواده نرن تو train |
+| گزارش جدا برای `ml_pure` و `hybrid` | معلوم بشه بهبود از مدله یا از قواعد |
+| نگه‌داشتن heuristic به‌عنوان fallback | اگه مدل نبود pipeline بخوابه؛ به‌علاوه baseline مقایسه‌ست |
+| نسخه `0.2.0` | نسخهٔ آمادهٔ تحویل؛ قبلاً `0.1.0` بود و API یه جای دیگه `0.3.0` نشون می‌داد که یکی شد |
 
-## سه اولویت بعدی
+## از کجا ادامه بدیم؟ (به ترتیب پیشنهادی، بدون عجله)
 
-1. **بزرگ‌کردن gold و freeze کردن test** (۱۲۰–۱۵۰ جملهٔ سخت + ۳۰–۴۰ آگهی، دو نفر برچسب‌زن برای kappa). معیار: test حداقل ۸۰ جمله و ۲۰ آگهی با IAA گزارش‌شده.
-2. **بهبود Review ABSA**: بندشکنی روی ولی/اما/هرچند، مدیریت نفی، مدل قطبیت به‌ازای جنبه یا با feature جنبه، آستانه روی val. معیار: ml_pure aspect micro-F1 ≥ 0.78 و polarity weighted-F1 ≥ 0.68 روی همان test ثابت.
-3. **ساده‌سازی CRF مهارت**: برچسب‌ها به `B-SKILL / I-SKILL / O` + Entity Linking با alias catalog؛ ارزیابی span-level. معیار: span-level F1 ≥ 0.55 روی ۳۰+ آگهی gold و کاهش تعداد label به ۳.
+1. **اول gold رو بزرگ کنیم و test رو freeze کنیم.** حدود ۱۲۰–۱۵۰ جملهٔ سخت برای نظرات + ۳۰–۴۰ آگهی برای مهارت‌ها، و ۲۰٪ داده رو دو نفر برچسب بزنن که kappa هم دربیاد.
+2. **بعد بریم سراغ بهتر کردن نظرات:** بندشکنی روی ولی/اما/هرچند، مدیریت نفی، قطبیت وابسته به جنبه، و کم‌کردن نویز silver.
+3. **موازی باهاش CRF مهارت رو ساده کنیم:** همهٔ برچسب‌ها بشن `B-SKILL / I-SKILL / O` و مهارت canonical رو با alias catalog پیدا کنیم؛ بعدش span-level ارزیابی بگیریم.
 
-جزئیات و acceptance criteria کامل در [`ROADMAP.md`](ROADMAP.md).
+جزئیات کامل و معیار تموم‌شدن هر کار تو [`ROADMAP.md`](ROADMAP.md) هست.
 
-## تقسیم مالکیت پیشنهادی
+## تقسیم کار پیشنهادی
 
-| بخش | مالک پیشنهادی | فایل‌های کلیدی |
+| بخش | کیا؟ | فایل‌های مهم |
 |---|---|---|
-| زیرساخت، eval harness، API/CLI، گزارش نهایی | امیر | `Makefile`, `govah/eval/run_eval.py`, `govah/govah/api`, `govah/govah/cli`, `docs/` |
-| ABSA نظرات (preprocessing، نفی، قطبیت) | نیما | `govah/govah/ie/claims.py`, `govah/govah/ml/prepare_review_data.py`, `govah/govah/ml/train_review_ie.py` |
-| استخراج مهارت (CRF، Entity Linking، gold آگهی) | پارسا | `govah/govah/ie/skills.py`, `govah/govah/ml/train_skill_crf.py`, `govah/eval/skill_gold_samples.json` |
+| زیرساخت، eval، API/CLI، مستندات | مسئول زیرساخت/eval | `Makefile`، `govah/eval/run_eval.py`، `govah/govah/api`، `govah/govah/cli`، `docs/` |
+| ABSA نظرات | مسئول بخش نظرات | `govah/govah/ie/claims.py`، `govah/govah/ml/prepare_review_data.py`، `govah/govah/ml/train_review_ie.py` |
+| مهارت‌ها | مسئول بخش مهارت‌ها | `govah/govah/ie/skills.py`، `govah/govah/ml/train_skill_crf.py`، `govah/eval/skill_gold_samples.json` |
 
-کار مشترک: برچسب‌گذاری gold و مرور PRها. یک نفر (پیشنهاد: امیر) مسئول merge به `main` باشد.
+برچسب‌زنی gold و مرور PRها کار همه‌ست. یکی هم مسئول merge به `main` باشه که کارها از هم نپاشه.
 
-## پرسش‌های متداول
+## سؤال‌های رایج
 
-- **چرا `make` با `python3` کار می‌کند؟** Makefile از `PYTHON ?= python3` استفاده می‌کند؛ بعد از `source .venv/bin/activate` همان `python3` داخل venv است.
-- **اگر مدل‌ها را پاک کنم چه می‌شود؟** تست‌های مدل skip می‌شوند و pipeline به heuristic برمی‌گردد؛ برای برگشت، `train` را اجرا کنید.
-- **داده از کجا آمده؟** `govah_data/*/README.md` و `docs/DATA.md`.
-- **گزارش HTML قدیمی کجاست؟** `docs/reports/NLP-S-Govah-Report-v5.html` و `docs/reports/govah_proposal.html` (صرفاً سابقه؛ اعداد قدیمی آن با eval جدید یکسان نیست).
+- **`make` ندارم؟** مشکلی نیست؛ `bash scripts/setup.sh` و `bash scripts/verify_handoff.sh` همه‌کار رو می‌کنن.
+- **اگه مدل‌ها رو پاک کنم؟** تست‌های مدل skip می‌شن و pipeline می‌ره رو heuristic؛ با `train` برمی‌گرده.
+- **داده‌ها از کجا اومدن؟** `govah_data/*/README.md` و `docs/DATA.md`.
+- **گزارش HTML قدیمی کجاست؟** `docs/reports/NLP-S-Govah-Report-v5.html` و `docs/reports/govah_proposal.html` (فقط برای سابقه).

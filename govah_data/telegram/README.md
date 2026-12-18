@@ -1,7 +1,5 @@
 # Telegram: اساتید بهشتی (@asatidebeheshti)
 
-> **Note:** the raw archive `asatidebeheshti_posts.jsonl` (3,708 posts, contains contact info such as emails / phone numbers in ads) is gitignored and **not committed** to the public repo. Only the filtered CS review rows (`cs_professor_reviews.jsonl` → `../combined_reviews/`) are included. To regenerate the archive locally, use the scraper/browser instructions below.
-
 ## Access
 - **Public preview works without login:** https://t.me/s/asatidebeheshti
 - Channel page: https://t.me/asatidebeheshti (~19.4K subscribers)

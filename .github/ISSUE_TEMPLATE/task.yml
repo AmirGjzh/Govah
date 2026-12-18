@@ -25,14 +25,10 @@ body:
     id: acceptance
     attributes:
       label: Acceptance criteria
-      description: از docs/ROADMAP.md کپی کنید یا دقیق بنویسید
+      description: از docs/ROADMAP.md کپی کن یا دقیق بنویس
     validations:
       required: true
   - type: input
     id: owner
     attributes:
-      label: مالک پیشنهادی
-  - type: input
-    id: deadline
-    attributes:
-      label: مهلت تقریبی
+      label: مالک پیشنهادی (اختیاری)

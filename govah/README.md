@@ -1,69 +1,69 @@
 # Govah
 
-IE-focused system for the Govah two-step proposal (**offline / non-cloud-LLM by default**):
+یه سیستم ساده برای پروژهٔ Govah که آفلاین کار می‌کنه (به LLM ابری نیاز نداره):
 
-1. **Step 1** — evidence about a CS professor/course from student reviews (Ostadio + Telegram), aligned to the official faculty roster
-2. **Step 2** — career alignment via learned + structured skills from JobVision ads
+1. **Step 1** — از نظرهای دانشجوها دربارهٔ استادهای کامپیوتر (Ostadio + تلگرام) شواهد درمیاره و با roster رسمی دانشکده تطبیق می‌ده
+2. **Step 2** — از آگهی‌های JobVision مهارت‌های هر نقش رو درمیاره و استاد رو به نقش‌ها نزدیک می‌کنه
 
-**Core IE is supervised ML**, not keyword if/else:
+**هستهٔ IE با مدل supervised آموزش‌دیده انجام می‌شه، نه if/else خالی:**
 
-- Reviews: sentence-level **TF-IDF (word+char) + LinearSVC** multi-label aspect + polarity classifiers (weak silver labels + gold)
-- Jobs: **CRF BIO** skill span tagger trained with distant supervision from `skills[]` aligned into job text
-- Heuristics remain only as silver-label generators / fallback if model files are missing
-- Optional cloud LLM path exists behind `build --llm` + API key but is unused by default
+- نظرات: `TF-IDF (word+char) + LinearSVC` برای تشخیص aspect و polarity در سطح جمله (برچسب‌های silver + gold)
+- آگهی‌ها: `CRF BIO` برای span مهارت‌ها (distant supervision از `skills[]` جاب‌ویژن)
+- هیوریستیک فقط برای ساختن برچسب silver و fallback وقتی مدل نیست استفاده می‌شه
+- یه مسیر LLM ابری هم پشت `build --llm` + API key هست، ولی تو مسیر عادی استفاده نمی‌شه
 
-> Package version: `0.2.0`. Handoff docs live in the repo root `docs/` folder; start with `../docs/HANDOFF.md`.
+> نسخهٔ پکیج: `0.2.0`. مستندات تحویل تو `../docs/`ه؛ از `../docs/HANDOFF.md` شروع کن.
 
-## Layout
+## ساختار
 
 ```
-govah/                 # this directory (Python project root)
-  govah/               # package: data, ie, ml, online, api, cli
+govah/                 # ریشهٔ پروژهٔ پایتون
+  govah/               # پکیج: data, ie, ml, online, api, cli
   artifacts/           # models/ + precomputed/ + metrics.json
   eval/                # gold_samples.json, skill_gold_samples.json, datasets/, run_eval.py, baseline_v0.2.0.json
-  tests/               # pytest suite (36 tests)
-  requirements.txt     # runtime + test dependencies (loose lower bounds)
-  requirements.lock    # tested pinned versions (snapshot from the handoff environment)
-../govah_data/         # scraped raw data + collection scripts
-../docs/               # handoff documentation, architecture, data, eval, roadmap
+  tests/               # تست‌های pytest (۳۶ تا)
+  requirements.txt     # وابستگی‌های اصلی + تست
+  requirements.lock    # نسخه‌های تست‌شده (snapshot محیط تحویل)
+../govah_data/         # دادهٔ خام + اسکریپت‌های جمع‌آوری
+../docs/               # مستندات تحویل: معماری، داده، eval، رودمپ
 ```
 
-## Setup
+## راه‌اندازی
 
 ```bash
-# from repo root (no make required)
+# از ریشهٔ ریپو (بدون نیاز به make)
 bash scripts/setup.sh
 source .venv/bin/activate
 ```
 
-Or manually:
+یا دستی:
 
 ```bash
 cd govah
 python -m pip install -r requirements.txt
 ```
 
-## Train IE models (CPU-friendly, deterministic)
+## train مدل‌ها (روی CPU، قطعی)
 
 ```bash
 python -m govah.cli.main train
-# or: python -m govah.ml.train_all
+# یا: python -m govah.ml.train_all
 ```
 
-Writes:
+خروجی‌ها:
 
 - `artifacts/models/review_ie.joblib`
 - `artifacts/models/skill_crf.joblib`
 - `artifacts/models/train_metrics.json`
-- `eval/datasets/*` train/val/test/silver splits + `review_split_manifest.json`
+- `eval/datasets/*` (train/val/test/silver + `review_split_manifest.json`)
 
-## Build (uses trained models by default)
+## build (پیش‌فرض با مدل‌های trainشده)
 
 ```bash
 python -m govah.cli.main build
-# force heuristics only:
+# فقط هیوریستیک:
 python -m govah.cli.main build --no-ml
-# cap jobs for a quick smoke run:
+# تست سریع با ۱۰ آگهی:
 python -m govah.cli.main build --job-limit 10
 ```
 
@@ -78,17 +78,17 @@ python -m govah.cli.main coverage
 python -m govah.cli.main serve
 ```
 
-## Tests & eval
+## تست و eval
 
 ```bash
 python -m pytest -q
 python eval/run_eval.py
 ```
 
-Model-path tests skip only if artifacts are missing. After one local `train`, artifacts work offline.
+تست‌های مربوط به مدل فقط وقتی artifactها نباشن skip می‌شن. بعد از یه بار `train` محلی، همه‌چیز آفلاین کار می‌کنه.
 
-Eval reports `ml_pure`, `hybrid` and `heuristic` separately on the held-out test split (`eval/datasets/review_test.jsonl`) and writes `eval/eval_report.json` + `artifacts/metrics.json`. See `../docs/EVAL.md` for definitions and baseline numbers, and `../docs/HANDOFF.md` for status, known issues and next priorities.
+Eval سه حالت `ml_pure`، `hybrid` و `heuristic` رو جدا روی test واقعی (`eval/datasets/review_test.jsonl`) گزارش می‌ده و `eval/eval_report.json` + `artifacts/metrics.json` رو می‌سازه. تعریف متریک‌ها و عددهای baseline تو `../docs/EVAL.md`ه و وضعیت/کارهای بعدی تو `../docs/HANDOFF.md` و `../docs/ROADMAP.md`.
 
-## Why not only heuristics?
+## چرا فقط هیوریستیک نه؟
 
-Regex cue lists are weak IE: they fire on keywords without learning decision boundaries, miss paraphrase, and over-produce neutral claims. The ML path learns from silver + gold sentence units and is evaluated with F1/accuracy on held-out gold. Note that on the current tiny test set the heuristic still beats `ml_pure` on aspect micro-F1 (0.7568 vs 0.7013) while trailing on polarity macro-F1 (0.4468 vs 0.5852); growing the gold set is the top priority (see `../docs/ROADMAP.md`).
+لیست cueهای regex IE ضعیفیه: روی کلمه‌ها بدون یادگیری مرز تصمیم گیر می‌کنه، paraphrase رو از دست می‌ده و claimهای neutral الکی زیاد می‌سازه. مسیر ML از silver + gold یاد می‌گیره و با F1/accuracy روی test واقعی سنجیده می‌شه. البته تو test کوچیک فعلی heuristic تو aspect micro-F1 هنوز جلوتره (0.7568 در برابر 0.7013) ولی تو polarity macro-F1 عقب‌تره (0.4468 در برابر 0.5852)؛ برای همین اولین اولویت تیم بزرگ‌کردن goldه (ببین `../docs/ROADMAP.md`).

@@ -1,21 +1,17 @@
-# راهنمای مشارکت (Git workflow)
+# چطور با هم کار کنیم؟
 
-## اصول
+خیلی ساده: `main` همیشه باید تمیز و قابل اجرا باشه. مستقیم روش commit نکن، هر کاری داری تو یه برنچ جدا انجام بده و PR بده. هر PR حداقل یه نفر رو ببینه و CI سبز بشه بعد merge بشه. یکی از بچه‌ها هم مسئول merge نهایی باشه که شاخه‌ها از هم دور نشن.
 
-- `main` همیشه سبز و قابل تحویل است. تغییر مستقیم روی `main` ممنوع؛ همه‌چیز با PR.
-- هر PR حداقل یک reviewer (پیشنهاد: امیر مسئول merge).
-- تصمیم‌های فنی مهم در Issue یا `docs/` ثبت شوند، نه فقط در تلگرام.
-- داده یا خروجی مدل جدید حتماً با eval روی test ثابت گزارش شود (`docs/EXPERIMENTS.md`).
-- هیچ‌کس هم‌زمان روی دو بخش نامرتبط PR بزرگ نمی‌دهد؛ PRها کوچک و متمرکز باشند.
+تصمیم‌های مهم رو تو Issue یا تو `docs/` بنویس تا بعداً معلوم باشه چرا این‌طوری کردیم. اگه مدل یا داده رو تغییر دادی، حتماً eval روی همون test ثابت رو بگیر و نتیجه رو تو `docs/EXPERIMENTS.md` ثبت کن.
 
-## نام‌گذاری برنچ
+## اسم برنچ‌ها
 
 ```text
-feat/<موضوع>      # قابلیت جدید، مثال: feat/negation-handling
-fix/<موضوع>       # رفع باگ، مثال: fix/split-determinism
-exp/<موضوع>       # آزمایش مدل/ویژگی، مثال: exp/clause-splitting
-docs/<موضوع>      # مستندات
-infra/<موضوع>     # CI، Makefile، اسکریپت‌ها
+feat/...    قابلیت جدید، مثلاً feat/negation
+fix/...     رفع باگ، مثلاً fix/split
+exp/...     آزمایش مدل یا ویژگی، مثلاً exp/clause-splitting
+docs/...    مستندات
+infra/...   CI، Makefile، اسکریپت‌ها
 ```
 
 ## چرخهٔ کار
@@ -31,41 +27,31 @@ git add -A && git commit -m "feat: توضیح کوتاه"
 git push -u origin feat/short-name
 ```
 
-بعد در GitHub یک PR باز کنید و چک‌لیست PR را پر کنید. بعد از approve و سبز شدن CI، Squash merge کنید و برنچ را حذف کنید.
+بعد تو GitHub یه PR باز کن و چک‌لیستش رو پر کن. بعد از approve و سبز شدن CI، squash merge کن و برنچ رو پاک کن.
 
 ## چک‌لیست PR
 
-- [ ] تست‌ها سبز است (`python -m pytest -q`).
-- [ ] اگر مدل/ویژگی تغییر کرده: `eval/run_eval.py` اجرا شده و متریک‌ها قبل/بعد در توضیح PR آمده.
-- [ ] اگر مدل یا split تغییر کرده: `docs/EXPERIMENTS.md` به‌روز شده.
-- [ ] اگر داده یا API تغییر کرده: `docs/DATA.md` / `docs/ARCHITECTURE.md` به‌روز شده.
-- [ ] مسیر مطلق، secret یا فایل زائد (`__pycache__`، `.pytest_cache`، `.venv`) اضافه نشده.
-- [ ] سازگاری با `main` وجود دارد (branch را rebase/merge کنید).
+- [ ] `pytest` سبزه
+- [ ] اگه مدل/ویژگی عوض شده: `eval/run_eval.py` اجرا شده و متریک‌های قبل/بعد تو توضیح PR هست
+- [ ] اگه مدل یا split عوض شده: `docs/EXPERIMENTS.md` به‌روزه
+- [ ] اگه داده یا API عوض شده: `docs/DATA.md` یا `docs/ARCHITECTURE.md` به‌روزه
+- [ ] مسیر مطلق، secret یا فایل زائد (`__pycache__`، `.pytest_cache`، `.venv`) اضافه نشده
+- [ ] برنچ با `main` همگامه
 
-## Issueها و برچسب‌ها
+## Issueها
 
 برچسب‌ها: `data`, `review-ie`, `skill-ie`, `eval`, `infra`, `docs`, `bug`, `good-first-issue`.
 
-هر Issue بهتر است داشته باشد: توضیح مسئله، ورودی/خروجی مورد انتظار، معیار پذیرش (acceptance criteria). تسک‌های `docs/ROADMAP.md` می‌توانند مستقیم به Issue تبدیل شوند.
-
-## کامیت‌ها
-
-- پیام کوتاه و انگلیسی یا فارسی، ترجیحاً Conventional Commits: `feat:`, `fix:`, `docs:`, `test:`, `chore:`, `refactor:`.
-- هر کامیت یک تغییر منطقی؛ از کامیت‌های غول‌آسا پرهیز کنید.
+هر Issue بهتره سه چیز داشته باشه: مسئله چیه، خروجی مورد انتظار چیه، از کجا بفهمیم تموم شده. کارهای `docs/ROADMAP.md` دقیقاً همین‌طوری نوشته شدن؛ می‌تونی مستقیم ازشون Issue بسازی.
 
 ## CI
 
-`.github/workflows/ci.yml` روی هر push/PR اجرا می‌شود:
-- نصب وابستگی‌ها
-- `pytest -q`
-- یک build کوچک با `--job-limit 10` برای اطمینان از سالم بودن pipeline
+`.github/workflows/ci.yml` روی هر push و PR این‌ها رو اجرا می‌کنه: نصب وابستگی‌ها، `pytest -q`، یه build کوچیک با `--job-limit 10`، و `eval/run_eval.py`.
 
-## مالکیت بخش‌ها
+## تقسیم کار
 
-جدول مالکیت در `docs/HANDOFF.md` آمده است. قبل از تغییر بخش متعلق به نفر دیگر، در Issue هماهنگ کنید.
+تو `docs/HANDOFF.md` نوشته شده کدوم بخش دست کیه. قبل از دست‌زدن به بخش بقیه، تو Issue هماهنگ کن.
 
-## اجرا روی Windows / WSL
+## ویندوز یا WSL؟
 
-- مسیر پیشنهادی: WSL Ubuntu یا Linux/macOS.
-- اگر روی Windows native اجرا می‌کنید، در PowerShell از `python` استفاده کنید و دستور `make` ممکن است نیاز به Git Bash/WSL داشته باشد.
-- مسیرهای داخل کد با `pathlib` و نسبت به ریشهٔ `govah/` هستند؛ مسیر مطلق hardcode نکنید.
+پیشنهاد ما WSL اوبونتو یا لینوکس/مک‌ئه. اگه native ویندوز کار می‌کنی، تو PowerShell از `python` استفاده کن؛ `make` شاید نباشه ولی `scripts/setup.sh` و `scripts/verify_handoff.sh` تو Git Bash/WSL کار می‌کنن. تو کد هم با `pathlib` کار کن و مسیر مطلق hardcode نکن.

@@ -1,173 +1,158 @@
-# Issueهای اولیهٔ پیشنهادی برای GitHub
+# Issueهای اولیه برای GitHub
 
-این فایل برای کپی‌کردن به Issue board است. بعد از ساخت ریپو در GitHub، این‌ها را با برچسب‌های مشخص بسازید و به milestoneها وصل کنید.
-
-پیشنهاد milestoneها:
-- `v0.2.0-handoff` (بستهٔ تحویل فعلی)
-- `v0.3.0-review-ie`
-- `v0.3.0-skill-ie`
-- `v0.4.0-final`
-
-برچسب‌ها: `data`, `review-ie`, `skill-ie`, `eval`, `infra`, `docs`, `bug`, `good-first-issue`.
+این‌ها رو می‌تونید مستقیم تو GitHub Issue کنید تا کارها از هم نپاشه. عجله‌ای هم نیست؛ هر کس هر بخشی رو که دوست داشت برداره. برچسب‌ها: `data`, `review-ie`, `skill-ie`, `eval`, `infra`, `docs`, `bug`, `good-first-issue`.
 
 ---
 
-## 1. [data] بزرگ‌کردن gold نظرات به ۱۲۰–۱۵۰ جملهٔ سخت
-**Labels:** `data`, `review-ie`
-**Milestone:** `v0.3.0-review-ie`
-**Owner پیشنهادی:** نیما + پارسا
+## 1. [data] gold نظرات رو بزرگ‌تر کنیم (حدود ۱۲۰–۱۵۰ جملهٔ سخت)
+**برچسب‌ها:** `data`, `review-ie`
+**کی انجامش بده؟** یکی از اعضای بخش نظرات + یکی از اعضای بخش مهارت‌ها
 
-**توضیح:** gold فعلی ۴۰ نظر / ۸۵ واحد جمله‌ای است (test=24، val=20) و برای تصمیم‌گیری آماری کافی نیست. نمونه‌های سخت (چندجنبه‌ای، نفی، جنبهٔ ضمنی، بدون cue، جملات مرکب با ولی/اما) اضافه شوند. ۲۰٪ داده دو برچسب‌زن داشته باشد و Cohen's kappa گزارش شود. test در `eval/test_ids.json` freeze شود.
+**ماجرا چیه؟** gold فعلی ۴۰ نظر / ۸۵ واحد جمله‌ایه (test=24، val=20) و برای تصمیم‌گیری آماری کافی نیست. باید نمونه‌های سخت (چندجنبه‌ای، نفی، جنبهٔ ضمنی، بدون cue، جمله‌های مرکب با ولی/اما) اضافه بشن. ۲۰٪ داده رو دو نفر جدا برچسب بزنن که Cohen's kappa هم دربیاد. test رو هم تو `eval/test_ids.json` freeze کنید.
 
-**Acceptance criteria:**
-- [ ] test حداقل ۸۰ واحد جمله‌ای
-- [ ] val حداقل ۴۰ واحد
+**تمومه وقتی که:**
+- [ ] test حداقل ۸۰ واحد جمله‌ای داره
+- [ ] val حداقل ۴۰ واحد داره
 - [ ] kappa روی ۲۰٪ داده گزارش شده
-- [ ] `review_split_manifest.json` بازتولید و commit شده
-- [ ] baseline جدید ثبت و در `docs/EXPERIMENTS.md` اضافه شده
+- [ ] `review_split_manifest.json` دوباره ساخته و commit شده
+- [ ] baseline جدید ثبت و تو `docs/EXPERIMENTS.md` اضافه شده
 
 ---
 
 ## 2. [eval] ارزیابی span-level مهارت‌ها
-**Labels:** `eval`, `skill-ie`
-**Milestone:** `v0.3.0-skill-ie`
-**Owner پیشنهادی:** امیر + پارسا
+**برچسب‌ها:** `eval`, `skill-ie`
+**کی انجامش بده؟** یکی از اعضای زیرساخت/eval + یکی از اعضای بخش مهارت‌ها
 
-**توضیح:** ارزیابی فعلی skills روی ۳ آگهی و set-level است. متریک span-level (مرز span + مهارت canonical) روی gold بزرگ‌تر اضافه شود.
+**ماجرا چیه؟** ارزیابی فعلی مهارت‌ها روی ۳ آگهی و فقط set-levelه. باید متریک span-level (مرز span + مهارت canonical) روی gold بزرگ‌تر اضافه بشه.
 
-**Acceptance criteria:**
-- [ ] `eval_report.json` شامل `skills_gold.span_metrics` (P/R/F1) باشد
-- [ ] gold مهارت حداقل ۲۰ آگهی داشته باشد (Issue ۸)
-- [ ] تست واحد برای محاسبهٔ span match اضافه شود
-
----
-
-## 3. [infra] فعال‌سازی محافظت از main و CI اجباری
-**Labels:** `infra`
-**Milestone:** `v0.2.0-handoff`
-**Owner پیشنهادی:** امیر
-
-**توضیح:** ریپوی GitHub خصوصی با branch protection روی `main`، حداقل یک reviewer، و اجرای CI روی PRها.
-
-**Acceptance criteria:**
-- [ ] `main` محافظت‌شده و merge مستقیم غیرفعال باشد
-- [ ] CI (`.github/workflows/ci.yml`) روی PR اجرا و اجباری شود
-- [ ] یک PR آزمایشی بدون CI سبز قابل merge نباشد
-- [ ] collaboratorها به ریپو اضافه شده باشند
+**تمومه وقتی که:**
+- [ ] `eval_report.json` یه بخش `skills_gold.span_metrics` (P/R/F1) داره
+- [ ] gold مهارت حداقل ۲۰ آگهی داره (Issue ۸)
+- [ ] تست واحد برای span match اضافه شده
 
 ---
 
-## 4. [review-ie] بندشکنی جمله بر اساس ولی/اما/هرچند/اگرچه
-**Labels:** `review-ie`
-**Milestone:** `v0.3.0-review-ie`
-**Owner پیشنهادی:** نیما
+## 3. [infra] محافظت از `main` و اجباری‌کردن CI
+**برچسب‌ها:** `infra`
+**کی انجامش بده؟** یکی از اعضای زیرساخت/eval
 
-**توضیح:** «تمرین زیاد بود ولی امتحان ساده بود» باید دو claim با aspect/polarity جدا بسازد. الآن یک جملهٔ مرکب با یک قطبیت/threshold می‌شود.
+**ماجرا چیه؟** `main` باید همیشه سبز و قابل اجرا بمونه. branch protection بذارید، حداقل یه reviewer برای PRها لازم باشه و CI روی PRها اجرا و اجباری بشه. collaboratorها رو هم به ریپو اضافه کنید.
 
-**Acceptance criteria:**
-- [ ] حداقل ۳ تست واحد جدید برای جملات مرکب
+**تمومه وقتی که:**
+- [ ] `main` محافظت‌شده و merge مستقیم روش غیرفعاله
+- [ ] CI (`.github/workflows/ci.yml`) روی PR اجرا و اجباری می‌شه
+- [ ] یه PR تستی بدون CI سبز قابل merge نیست
+- [ ] همهٔ اعضای تیم به ریپو دسترسی دارن
+
+---
+
+## 4. [review-ie] شکستن جمله روی ولی/اما/هرچند/اگرچه
+**برچسب‌ها:** `review-ie`
+**کی انجامش بده؟** یکی از اعضای بخش نظرات
+
+**ماجرا چیه؟** «تمرین زیاد بود ولی امتحان ساده بود» باید دو claim با aspect/polarity جدا بسازه. الان یه جملهٔ مرکب با یه قطبیت/threshold می‌شه.
+
+**تمومه وقتی که:**
+- [ ] حداقل ۳ تست واحد جدید برای جمله‌های مرکب داریم
 - [ ] `ml_pure` aspect micro-F1 روی test ≥ 0.74 (از 0.7013)
-- [ ] ردیف قبل/بعد در `docs/EXPERIMENTS.md`
+- [ ] ردیف قبل/بعد تو `docs/EXPERIMENTS.md` ثبت شده
 
 ---
 
 ## 5. [review-ie] مدیریت نفی و استثنا
-**Labels:** `review-ie`
-**Milestone:** `v0.3.0-review-ie`
-**Owner پیشنهادی:** نیما
+**برچسب‌ها:** `review-ie`
+**کی انجامش بده؟** یکی از اعضای بخش نظرات
 
-**توضیح:** الگوهای «بد نیست»، «سخت‌گیر نیست»، «توصیه نمی‌کنم»، «نمره کم نمی‌ده» و ترکیب‌های نفی/استثنا. regex فعلی گول می‌خورد.
+**ماجرا چیه؟** الگوهای «بد نیست»، «سخت‌گیر نیست»، «توصیه نمی‌کنم»، «نمره کم نمی‌ده» و ترکیب‌های نفی/استثنا. regex فعلی گول می‌خوره.
 
-**Acceptance criteria:**
-- [ ] حداقل ۸ تست واحد
+**تمومه وقتی که:**
+- [ ] حداقل ۸ تست واحد جدید داریم
 - [ ] polarity weighted-F1 روی test ≥ 0.65 (از 0.5907)
 - [ ] polarity macro-F1 روی test ≥ 0.62 (از 0.5852)
 
 ---
 
-## 6. [review-ie] مدل قطبیت وابسته به جنبه
-**Labels:** `review-ie`
-**Milestone:** `v0.3.0-review-ie`
-**Owner پیشنهادی:** نیما
+## 6. [review-ie] قطبیت وابسته به جنبه
+**برچسب‌ها:** `review-ie`
+**کی انجامش بده؟** یکی از اعضای بخش نظرات
 
-**توضیح:** یک classifier مشترک برای همهٔ جنبه‌ها باعث قاطی‌شدن معانی می‌شود («سخت» برای درس vs «سخت‌گیر» برای نمره). یا classifier جدا به ازای جنبه، یا feature جفت aspect-polarity.
+**ماجرا چیه؟** یه classifier مشترک برای همهٔ جنبه‌ها باعث قاطی‌شدن معنی‌ها می‌شه («سخت» برای درس در برابر «سخت‌گیر» برای نمره). یا برای هر جنبه classifier جدا بذارید، یا feature جفت aspect-polarity اضافه کنید.
 
-**Acceptance criteria:**
-- [ ] گزارش per-aspect polarity در eval
+**تمومه وقتی که:**
+- [ ] eval گزارش per-aspect polarity می‌ده
 - [ ] polarity macro-F1 روی test ≥ 0.65
-- [ ] افت aspect micro-F1 نداشته باشد
-- [ ] latency گزارش شود
+- [ ] aspect micro-F1 افت نکرده
+- [ ] latency هم گزارش شده
 
 ---
 
-## 7. [skill-ie] ساده‌سازی CRF به B-SKILL/I-SKILL/O + Entity Linking
-**Labels:** `skill-ie`
-**Milestone:** `v0.3.0-skill-ie`
-**Owner پیشنهادی:** پارسا
+## 7. [skill-ie] ساده‌کردن CRF به `B-SKILL / I-SKILL / O` + Entity Linking
+**برچسب‌ها:** `skill-ie`
+**کی انجامش بده؟** یکی از اعضای بخش مهارت‌ها
 
-**توضیح:** برچسب‌های `B-python`، `B-sql`، ... پراکنده‌اند و F1 صفر زیاد دارند. برچسب‌ها به ۳ حالت کاهش یابند و نگاشت به مهارت canonical با alias catalog انجام شود.
+**ماجرا چیه؟** برچسب‌های `B-python`، `B-sql` و ... خیلی پراکنده‌ان و کلی F1 صفر دارن. برچسب‌ها رو به ۳ حالت کاهش بدید و نگاشت به مهارت canonical رو با alias catalog انجام بدید.
 
-**Acceptance criteria:**
-- [ ] تعداد برچسب‌های CRF = ۳
-- [ ] span-level F1 روی gold ≥ 0.55 (پس از Issue ۸)
-- [ ] `pytest` سبز و مدل در همان مسیر artifact ذخیره شود
-- [ ] ردیف جدید در `docs/EXPERIMENTS.md`
+**تمومه وقتی که:**
+- [ ] تعداد برچسب‌های CRF شده ۳ تا
+- [ ] span-level F1 روی gold ≥ 0.55 (بعد از Issue ۸)
+- [ ] `pytest` سبزه و مدل جدید تو همون مسیر artifact ذخیره شده
+- [ ] ردیف جدید تو `docs/EXPERIMENTS.md` هست
 
 ---
 
 ## 8. [data] gold مهارت‌ها: ۳۰–۴۰ آگهی با span مهارت
-**Labels:** `data`, `skill-ie`
-**Milestone:** `v0.3.0-skill-ie`
-**Owner پیشنهادی:** پارسا
+**برچسب‌ها:** `data`, `skill-ie`
+**کی انجامش بده؟** یکی از اعضای بخش مهارت‌ها
 
-**توضیح:** gold فعلی ۳ آگهی است. حداقل ۳۰–۴۰ آگهی متنوع از `jobs.jsonl` با span کاراکتری/توکنی مهارت‌ها برچسب شوند.
+**ماجرا چیه؟** gold فعلی فقط ۳ آگهیه. حداقل ۳۰–۴۰ آگهی متنوع از `jobs.jsonl` رو با span کاراکتری/توکنی مهارت‌ها برچسب بزنید.
 
-**Acceptance criteria:**
-- [ ] حداقل ۳۰ آگهی gold
-- [ ] ۲۰٪ داده توسط دو نفر برچسب و توافق گزارش شود
-- [ ] فرمت gold در `eval/skill_gold_samples.json` مستند شود
+**تمومه وقتی که:**
+- [ ] حداقل ۳۰ آگهی gold داریم
+- [ ] ۲۰٪ داده رو دو نفر برچسب زدن و توافق گزارش شده
+- [ ] فرمت gold تو `eval/skill_gold_samples.json` مستنده
 
 ---
 
-## 9. [review-ie] استخراج پیش‌نیازهای غیررسمی دروس
-**Labels:** `review-ie`, `data`
-**Milestone:** `v0.4.0-final`
-**Owner پیشنهادی:** نیما
+## 9. [review-ie] استخراج پیش‌نیازهای غیررسمی درس‌ها
+**برچسب‌ها:** `review-ie`, `data`
+**کی انجامش بده؟** یکی از اعضای بخش نظرات (با مشورت بقیه)
 
-**توضیح:** این بخش در پروپوزال بود ولی پیاده نشده. الگوهای «برای این درس باید X بلد باشی»، «پیش‌نیازش Y است»، «بدون پیش‌زمینه هم می‌شود».
+**ماجرا چیه؟** این بخش تو پروپوزال بود ولی هنوز پیاده نشده. الگوهای «برای این درس باید X بلد باشی»، «پیش‌نیازش Y هست»، «بدون پیش‌زمینه هم می‌شه».
 
-**Acceptance criteria:**
-- [ ] حداقل ۱۵ نمونهٔ برچسب‌خورده
+**تمومه وقتی که:**
+- [ ] حداقل ۱۵ نمونهٔ برچسب‌خورده داریم
 - [ ] دقت ≥ 0.7 روی نمونهٔ دستی
-- [ ] خروجی در کارت استاد/درس نمایش داده شود
+- [ ] خروجی تو کارت استاد/درس دیده می‌شه
 
 ---
 
 ## 10. [docs/product] چت‌بات/Q&A محلی و بسته‌بندی نهایی
-**Labels:** `docs`, `infra`
-**Milestone:** `v0.4.0-final`
-**Owner پیشنهادی:** امیر
+**برچسب‌ها:** `docs`, `infra`
+**کی انجامش بده؟** یکی از اعضای زیرساخت/eval
 
-**توضیح:** Q&A روی `GovahIndex` بدون LLM ابری (retrieval + قالب‌بندی پاسخ با ارجاع به شواهد)، دموی محلی، Release نهایی با checksum، و جلسهٔ تحویل.
+**ماجرا چیه؟** Q&A روی `GovahIndex` بدون LLM ابری (retrieval + قالب‌بندی جواب با ارجاع به شواهد)، یه دموی محلی، Release نهایی با checksum و اینکه همهٔ اعضای تیم `bash scripts/verify_handoff.sh` رو روی سیستم خودشون اجرا کرده باشن.
 
-**Acceptance criteria:**
-- [ ] خروجی Q&A به claim/card ارجاع می‌دهد
-- [ ] تست + دموی محلی
-- [ ] تگ نهایی و Release با checksum
-- [ ] هر سه نفر `bash scripts/verify_handoff.sh` را روی ماشین خود اجرا کرده‌اند
+**تمومه وقتی که:**
+- [ ] جواب‌های Q&A به claim/card ارجاع می‌دن
+- [ ] تست + دموی محلی داریم
+- [ ] تگ نهایی و Release با checksum زده شده
+- [ ] `bash scripts/verify_handoff.sh` روی سیستم همه سبزه
 
 ---
 
-## نمونهٔ دستور با `gh` (بعد از نصب و `gh auth login`)
+## اگه خواستید با `gh` بسازید
 
 ```bash
-# در ریشهٔ ریپو
-gh repo create govah --private --source=. --remote=origin --push
+# ریپو از قبل هست؛ فقط Issueها و برچسب‌ها رو بسازید
 gh label create review-ie --color 1d76db --description "Review ABSA"
 gh label create skill-ie --color 0e8a16 --description "Skill extraction"
 gh label create eval --color d93f0b --description "Evaluation"
 gh label create data --color fbca04 --description "Datasets and annotation"
 gh label create infra --color 5319e7 --description "CI, repo, tooling"
 gh label create docs --color cccccc --description "Documentation"
-# سپس Issueها را از همین فایل با gh issue create بسازید.
+
+# نمونه: ساختن Issue اول از همین فایل
+gh issue create --title "[data] بزرگ‌تر کردن gold نظرات" \
+  --body-file docs/INITIAL_ISSUES.md \
+  --label data --label review-ie
 ```
